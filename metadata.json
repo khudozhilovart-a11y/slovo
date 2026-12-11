@@ -1,0 +1,6 @@
+{
+  "name": "Slovo — Academic English, Psychology & CET-6 Mastery",
+  "description": "Offline-first bilingual (zh-CN / ru-RU) Academic English (B1-C2), 5-major vocabulary (Psychology flagship), complete English grammar labs, authentic 4-part CET-6 (710) exam simulator, CET-SET6 oral studio, and autonomous Deep Research platform.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

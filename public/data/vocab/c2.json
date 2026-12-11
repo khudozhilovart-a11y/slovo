@@ -1,0 +1,2735 @@
+[
+  {
+    "id": "psy-ecological-validity",
+    "headword": "ecological validity",
+    "ipa": "/ˌiːkəˈlɒdʒɪkəl vəˈlɪdəti/",
+    "pos": "n. phr.",
+    "level": "C2",
+    "domain": "psychology",
+    "subdomain": "Psychometrics",
+    "meaningZh": "生态效度（实验室研究结果推广到真实自然生活情境的程度）",
+    "meaningRu": "экологическая валидность (переносимость лабораторных выводов в реальную жизнь)",
+    "registerVariants": {
+      "B1": "real-world usefulness of a test",
+      "B2": "real-life applicability",
+      "C1": "ecological validity",
+      "C2": "external and ecological validity trade-off"
+    },
+    "examples": [
+      {
+        "en": "Tightly controlled laboratory tasks often sacrifice ecological validity for internal precision.",
+        "zh": "高度受控的实验室任务常为了内部精确度而牺牲生态效度。",
+        "ru": "Строго контролируемые лабораторные задания нередко жертвуют экологической валидностью ради внутренней точности.",
+        "contextTag": "Research Methods"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "compromise ecological validity",
+        "zh": "损害生态效度",
+        "ru": "снижать экологическую валидность"
+      },
+      {
+        "phrase": "high ecological validity",
+        "zh": "高生态效度",
+        "ru": "высокая экологическая валидность"
+      }
+    ],
+    "wordFamily": {
+      "noun": "validity",
+      "verb": "validate",
+      "adj": "valid"
+    },
+    "audioPath": "/audio/psychology__ecological-validity.mp3"
+  },
+  {
+    "id": "psy-operationalize",
+    "headword": "operationalize",
+    "ipa": "/ˌɒpəˈreɪʃənəlaɪz/",
+    "pos": "v.",
+    "level": "C2",
+    "domain": "psychology",
+    "subdomain": "Research Methods",
+    "meaningZh": "操作化定义（将抽象心理构念转化为可测量指标）",
+    "meaningRu": "операционализировать (перевести абстрактный конструкт в измеряемые показатели)",
+    "registerVariants": {
+      "B1": "turn an idea into a score",
+      "B2": "define in measurable terms",
+      "C1": "operationalize a construct",
+      "C2": "psychometrically operationalize latent traits"
+    },
+    "examples": [
+      {
+        "en": "Researchers operationalized urban solitude using daily interaction logs and validated loneliness scales.",
+        "zh": "研究者通过日常互动日志与标准化孤独量表对“城市孤独感”进行了操作化界定。",
+        "ru": "Исследователи операционализировали городское одиночество через дневники контактов и валидированные шкалы.",
+        "contextTag": "Psychometrics"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "operationalize a variable",
+        "zh": "将变量操作化",
+        "ru": "операционализировать переменную"
+      },
+      {
+        "phrase": "operational definition",
+        "zh": "操作性定义",
+        "ru": "операциональное определение"
+      }
+    ],
+    "wordFamily": {
+      "verb": "operationalize",
+      "noun": "operationalization",
+      "adj": "operational"
+    },
+    "audioPath": "/audio/psychology__operationalize.mp3"
+  },
+  {
+    "id": "psy-comorbidity",
+    "headword": "comorbidity",
+    "ipa": "/ˌkoʊmɔːˈbɪdəti/",
+    "pos": "n.",
+    "level": "C2",
+    "domain": "psychology",
+    "subdomain": "Clinical Psychology",
+    "meaningZh": "共病性（两种或多种心理/生理障碍在同一患者身上同时存在）",
+    "meaningRu": "коморбидность (сосуществование двух и более расстройств у одного пациента)",
+    "registerVariants": {
+      "B1": "having two conditions together",
+      "B2": "co-occurring disorders",
+      "C1": "psychiatric comorbidity",
+      "C2": "high-prevalence affective comorbidity"
+    },
+    "examples": [
+      {
+        "en": "Clinical screening revealed substantial comorbidity between generalized anxiety and chronic insomnia.",
+        "zh": "临床筛查显示广泛性焦虑与慢性失眠之间存在显著共病性。",
+        "ru": "Клинический скрининг выявил выраженную коморбидность генерализованной тревоги и хронической бессонницы.",
+        "contextTag": "Clinical Psychology"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "comorbidity rate",
+        "zh": "共病率",
+        "ru": "уровень коморбидности"
+      },
+      {
+        "phrase": "comorbid symptoms",
+        "zh": "共病症状",
+        "ru": "коморбидные симптомы"
+      }
+    ],
+    "wordFamily": {
+      "noun": "comorbidity",
+      "adj": "comorbid"
+    },
+    "audioPath": "/audio/psychology__comorbidity.mp3"
+  },
+  {
+    "id": "psy-affective-flattening",
+    "headword": "affective flattening",
+    "ipa": "/əˈfektɪv ˈflætənɪŋ/",
+    "pos": "n. phr.",
+    "level": "C2",
+    "domain": "psychology",
+    "subdomain": "Clinical Psychology",
+    "meaningZh": "情感平淡（面部表情、语调与情绪反应范围显著减退）",
+    "meaningRu": "эмоциональное уплощение (резкое снижение выразительности эмоций и мимики)",
+    "registerVariants": {
+      "B1": "showing very little emotion",
+      "B2": "reduced emotional expression",
+      "C1": "blunted affect",
+      "C2": "clinically observed affective flattening"
+    },
+    "examples": [
+      {
+        "en": "Clinicians distinguish affective flattening from situational fatigue through structured interviews.",
+        "zh": "临床医师通过结构化访谈区分情感平淡与情境性疲倦。",
+        "ru": "Клиницисты отличают эмоциональное уплощение от ситуативной усталости с помощью структурированных интервью.",
+        "contextTag": "Clinical Psychology"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "exhibit affective flattening",
+        "zh": "表现出情感平淡",
+        "ru": "проявлять эмоциональное уплощение"
+      }
+    ],
+    "wordFamily": {
+      "noun": "affect",
+      "adj": "affective"
+    },
+    "audioPath": "/audio/psychology__affective-flattening.mp3"
+  },
+  {
+    "id": "psy-psychometrics",
+    "headword": "psychometrics",
+    "ipa": "/ˌsaɪkoʊˈmetrɪks/",
+    "pos": "n.",
+    "level": "C2",
+    "domain": "psychology",
+    "subdomain": "Psychometrics",
+    "meaningZh": "心理测量学（关于心理测验信度、效度与量表建构的定量学科）",
+    "meaningRu": "психометрика (теория и методика психологических измерений)",
+    "registerVariants": {
+      "B1": "mental testing math",
+      "B2": "psychometrics",
+      "C1": "psychometrics (academic register)",
+      "C2": "item-response theory in psychometrics"
+    },
+    "examples": [
+      {
+        "en": "Modern psychometrics calibrates test difficulty dynamically through item-response models.",
+        "zh": "现代心理测量学通过项目反应模型动态校准测试难度。",
+        "ru": "Современная психометрика калибрует сложность тестов через модели IRT.",
+        "contextTag": "Psychometrics"
+      }
+    ],
+    "collocations": [],
+    "audioPath": "/audio/psychology__psychometrics.mp3"
+  },
+  {
+    "id": "psychology::epigenetic",
+    "headword": "epigenetic",
+    "ipa": "/ˌepɪdʒəˈnetɪk/",
+    "pos": "adj.",
+    "level": "C2",
+    "domain": "psychology",
+    "subdomain": "Psychology Major · Batch 1",
+    "meaningZh": "表观遗传的（环境经历在不改变 DNA 序列的前提下调控基因表达）；行为遗传学前沿 C2 词",
+    "meaningRu": "эпигенетический (влияние среды на экспрессию генов без изменения последовательности ДНК)",
+    "registerVariants": {
+      "B1": "environmental changes that switch genes on or off",
+      "B2": "explore epigenetic links between early adversity and stress",
+      "C1": "identify epigenetic methylation patterns associated with childhood trauma",
+      "C2": "elucidate experience-dependent epigenetic remodeling of glucocorticoid receptor transcription"
+    },
+    "examples": [
+      {
+        "en": "Empirical researchers frequently identify epigenetic methylation patterns associated with childhood trauma.",
+        "zh": "epigenetic（表观遗传的（环境经历在不改变 DNA 序列的前提下调控基因表达）；行为遗传学前沿 C2 词）的学术语境示例。",
+        "ru": "Академический контекст употребления «epigenetic» (эпигенетический (влияние среды на экспрессию генов без изменения последовательности ДНК)).",
+        "contextTag": "PSYCHOLOGY · C2"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "epigenetic modification",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "epigenetic inheritance",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "epigenetic changes DNA sequence",
+        "correctForm": "epigenetic mechanisms regulate gene expression without altering DNA sequence",
+        "explanationZh": "科学概念纠错：表观遗传调控基因表达，并不改变 DNA 碱基序列本身。",
+        "explanationRu": "科学概念纠错：表观遗传调控基因表达，并不改变 DNA 碱基序列本身。"
+      },
+      {
+        "language": "ruslish",
+        "wrongForm": "epigenetical factor",
+        "correctForm": "epigenetic factor",
+        "explanationZh": "Стандартная форма прилагательного — epigenetic (без -al).",
+        "explanationRu": "Стандартная форма прилагательного — epigenetic (без -al)."
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/psychology__epigenetic.mp3"
+  },
+  {
+    "id": "psychology::salience",
+    "headword": "salience",
+    "ipa": "/ˈseɪliəns/",
+    "pos": "n.",
+    "level": "C2",
+    "domain": "psychology",
+    "subdomain": "Psychology Major · Batch 1",
+    "meaningZh": "显著性、凸显性（某刺激在注意与情感价值上脱颖而出的程度）；认知神经与奖赏网络核心 C2 词",
+    "meaningRu": "значимость, выделенность стимула (ключевое понятие нейронауки внимания и сети значимости)",
+    "registerVariants": {
+      "B1": "how strongly something grabs your attention",
+      "B2": "increase the visual salience of safety warnings",
+      "C1": "investigate aberrant incentive salience in compulsive reward-seeking",
+      "C2": "map insula-anterior-cingulate salience network gating between default and executive modes"
+    },
+    "examples": [
+      {
+        "en": "Empirical researchers frequently investigate aberrant incentive salience in compulsive reward-seeking.",
+        "zh": "salience（显著性、凸显性（某刺激在注意与情感价值上脱颖而出的程度）；认知神经与奖赏网络核心 C2 词）的学术语境示例。",
+        "ru": "Академический контекст употребления «salience» (значимость, выделенность стимула (ключевое понятие нейронауки внимания и сети значимости)).",
+        "contextTag": "PSYCHOLOGY · C2"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "incentive salience",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "salience network",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "salientness of the stimulus",
+        "correctForm": "salience of the stimulus",
+        "explanationZh": "学术英语标准名词是 salience，避免生造笨拙的 salientness。",
+        "explanationRu": "学术英语标准名词是 salience，避免生造笨拙的 salientness。"
+      },
+      {
+        "language": "ruslish",
+        "wrongForm": "high salience to attention",
+        "correctForm": "high perceptual / motivational salience",
+        "explanationZh": "Избегайте сочетания salience to attention; используйте perceptual/incentive salience.",
+        "explanationRu": "Избегайте сочетания salience to attention; используйте perceptual/incentive salience."
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/psychology__salience.mp3"
+  },
+  {
+    "id": "psychology::hedonic-adaptation",
+    "headword": "hedonic adaptation",
+    "ipa": "/hɪˌdɒnɪk ˌædæpˈteɪʃn/",
+    "pos": "n.",
+    "level": "C2",
+    "domain": "psychology",
+    "subdomain": "Psychology Major · Batch 1",
+    "meaningZh": "享乐适应（人们在经历重大喜事或挫折后幸福感迅速回落至基线的“享乐跑步机”现象）；积极心理 C2",
+    "meaningRu": "гедонистическая адаптация (возврат уровня счастья к базовой линии после взлётов и потерь)",
+    "registerVariants": {
+      "B1": "getting used to good news so the joy fades",
+      "B2": "explain why luxury purchases trigger rapid hedonic adaptation",
+      "C1": "mitigate hedonic adaptation through savoring, variety, and experiential spending",
+      "C2": "contrast asymmetric hedonic adaptation rates across material windfalls versus chronic bereavement"
+    },
+    "examples": [
+      {
+        "en": "Empirical researchers frequently mitigate hedonic adaptation through savoring, variety, and experiential spending.",
+        "zh": "hedonic adaptation（享乐适应（人们在经历重大喜事或挫折后幸福感迅速回落至基线的“享乐跑步机”现象）；积极心理 C2）的学术语境示例。",
+        "ru": "Академический контекст употребления «hedonic adaptation» (гедонистическая адаптация (возврат уровня счастья к базовой линии после взлётов и потерь)).",
+        "contextTag": "PSYCHOLOGY · C2"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "hedonic adaptation treadmill",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "slow hedonic adaptation",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "happiness adaptation effect",
+        "correctForm": "hedonic adaptation",
+        "explanationZh": "积极心理学与行为经济学经典术语为 hedonic adaptation，不用 happiness adaptation。",
+        "explanationRu": "积极心理学与行为经济学经典术语为 hedonic adaptation，不用 happiness adaptation。"
+      },
+      {
+        "language": "ruslish",
+        "wrongForm": "hedonistic adaptation",
+        "correctForm": "hedonic adaptation",
+        "explanationZh": "В научном термине используется hedonic (относящийся к удовольствию), а не hedonistic (гедонистический образ жизни).",
+        "explanationRu": "В научном термине используется hedonic (относящийся к удовольствию), а не hedonistic (гедонистический образ жизни)."
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/psychology__hedonic-adaptation.mp3"
+  },
+  {
+    "id": "psychology::eudaimonia",
+    "headword": "eudaimonia",
+    "ipa": "/ˌjuːdaɪˈməʊniə/",
+    "pos": "n.",
+    "level": "C2",
+    "domain": "psychology",
+    "subdomain": "Psychology Major · Batch 1",
+    "meaningZh": "实现论幸福、意义丰盈感（源于亚里士多德，强调潜能实现与人生意义，对应 hedonic 享乐幸福）",
+    "meaningRu": "эвдемония (благополучие через смысл, самореализацию и добродетель, в противовес гедонии)",
+    "registerVariants": {
+      "B1": "deep fulfillment from living with meaning",
+      "B2": "distinguish fleeting pleasure from lasting eudaimonia",
+      "C1": "operationalize eudaimonia via autonomy, mastery, and purposeful engagement",
+      "C2": "examine divergent leukocyte gene-expression profiles linked to hedonic versus eudaimonic well-being"
+    },
+    "examples": [
+      {
+        "en": "Empirical researchers frequently operationalize eudaimonia via autonomy, mastery, and purposeful engagement.",
+        "zh": "eudaimonia（实现论幸福、意义丰盈感（源于亚里士多德，强调潜能实现与人生意义，对应 hedonic 享乐幸福））的学术语境示例。",
+        "ru": "Академический контекст употребления «eudaimonia» (эвдемония (благополучие через смысл, самореализацию и добродетель, в противовес гедонии)).",
+        "contextTag": "PSYCHOLOGY · C2"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "eudaimonic well-being",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "pursue eudaimonia",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "eudaimonia means feeling excited",
+        "correctForm": "eudaimonia denotes flourishing grounded in meaning and virtue",
+        "explanationZh": "语义区分：短暂快感是 hedonia，长期意义与潜能实现才是 eudaimonia。",
+        "explanationRu": "语义区分：短暂快感是 hedonia，长期意义与潜能实现才是 eudaimonia。"
+      },
+      {
+        "language": "ruslish",
+        "wrongForm": "get a eudaimonia",
+        "correctForm": "cultivate eudaimonia / experience eudaimonic well-being",
+        "explanationZh": "Неисчисляемый философско-психологический термин, без артикля a и глагола get.",
+        "explanationRu": "Неисчисляемый философско-психологический термин, без артикля a и глагола get."
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/psychology__eudaimonia.mp3"
+  },
+  {
+    "id": "psychology::anosognosia",
+    "headword": "anosognosia",
+    "ipa": "/ˌænəˌsɒɡˈnəʊziə/",
+    "pos": "n.",
+    "level": "C2",
+    "domain": "psychology",
+    "subdomain": "Psychology Major · Batch 1",
+    "meaningZh": "病感失认症（因神经损伤而无法意识到自身偏瘫或认知障碍，非心理否认）；神经心理学 C2 词",
+    "meaningRu": "анозогнозия (нейрогенная неспособность осознавать собственный неврологический или психический дефект)",
+    "registerVariants": {
+      "B1": "a brain condition where patients cannot perceive their own deficit",
+      "B2": "distinguish neurological anosognosia from psychological denial",
+      "C1": "associate right-parietal stroke lesions with severe motor anosognosia",
+      "C2": "differentiate domain-specific anosognosia from impaired metacognitive error monitoring"
+    },
+    "examples": [
+      {
+        "en": "Empirical researchers frequently associate right-parietal stroke lesions with severe motor anosognosia.",
+        "zh": "anosognosia（病感失认症（因神经损伤而无法意识到自身偏瘫或认知障碍，非心理否认）；神经心理学 C2 词）的学术语境示例。",
+        "ru": "Академический контекст употребления «anosognosia» (анозогнозия (нейрогенная неспособность осознавать собственный неврологический или психический дефект)).",
+        "contextTag": "PSYCHOLOGY · C2"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "clinical anosognosia",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "anosognosia for hemiplegia",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "anosognosia is stubborn denial",
+        "correctForm": "anosognosia is a neurogenic lack of insight distinct from psychological denial",
+        "explanationZh": "关键辨析：anosognosia 源自脑区损伤导致的觉察缺失，并非防御性心理否认。",
+        "explanationRu": "关键辨析：anosognosia 源自脑区损伤导致的觉察缺失，并非防御性心理否认。"
+      },
+      {
+        "language": "ruslish",
+        "wrongForm": "anosognosia of disease",
+        "correctForm": "anosognosia for a deficit / illness",
+        "explanationZh": "В клинической неврологии принят предлог for (anosognosia for hemiplegia).",
+        "explanationRu": "В клинической неврологии принят предлог for (anosognosia for hemiplegia)."
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/psychology__anosognosia.mp3"
+  },
+  {
+    "id": "psychology::prosopagnosia",
+    "headword": "prosopagnosia",
+    "ipa": "/ˌprɒsəpæɡˈnəʊziə/",
+    "pos": "n.",
+    "level": "C2",
+    "domain": "psychology",
+    "subdomain": "Psychology Major · Batch 1",
+    "meaningZh": "面孔失认症、脸盲症（梭状回面孔区功能受损导致难以辨认熟悉面孔）；认知神经科学 C2 词",
+    "meaningRu": "прозопагнозия (нарушение способности узнавать знакомые лица при сохранном зрении)",
+    "registerVariants": {
+      "B1": "face blindness despite normal eyesight",
+      "B2": "study developmental prosopagnosia in everyday social life",
+      "C1": "link acquired prosopagnosia to focal fusiform face area damage",
+      "C2": "dissociate holistic configural face encoding from object recognition in congenital prosopagnosia"
+    },
+    "examples": [
+      {
+        "en": "Empirical researchers frequently link acquired prosopagnosia to focal fusiform face area damage.",
+        "zh": "prosopagnosia（面孔失认症、脸盲症（梭状回面孔区功能受损导致难以辨认熟悉面孔）；认知神经科学 C2 词）的学术语境示例。",
+        "ru": "Академический контекст употребления «prosopagnosia» (прозопагнозия (нарушение способности узнавать знакомые лица при сохранном зрении)).",
+        "contextTag": "PSYCHOLOGY · C2"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "developmental prosopagnosia",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "acquired prosopagnosia",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "face-blind disease",
+        "correctForm": "prosopagnosia / face blindness",
+        "explanationZh": "正式学术文本应使用神经心理学标准词 prosopagnosia。",
+        "explanationRu": "正式学术文本应使用神经心理学标准词 prosopagnosia。"
+      },
+      {
+        "language": "ruslish",
+        "wrongForm": "suffer from a prosopagnosia",
+        "correctForm": "have developmental prosopagnosia",
+        "explanationZh": "Термин неисчисляемый и употребляется без артикля a.",
+        "explanationRu": "Термин неисчисляемый и употребляется без артикля a."
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/psychology__prosopagnosia.mp3"
+  },
+  {
+    "id": "psychology::confabulation",
+    "headword": "confabulation",
+    "ipa": "/kənˌfæbjuˈleɪʃn/",
+    "pos": "n.",
+    "level": "C2",
+    "domain": "psychology",
+    "subdomain": "Psychology Major · Batch 1",
+    "meaningZh": "虚构记忆（患者无欺骗意图地自动填补记忆空白并信以为真）；神经与法医心理学 C2 词",
+    "meaningRu": "конфабуляция (непреднамеренное заполнение пробелов памяти вымышленными деталями)",
+    "registerVariants": {
+      "B1": "honestly inventing details to fill a memory gap",
+      "B2": "distinguish unintentional confabulation from deliberate lying",
+      "C1": "observe spontaneous confabulation in frontal-lobe and Korsakoff syndromes",
+      "C2": "attribute provoked confabulation to defective reality-monitoring and temporal-context filtering"
+    },
+    "examples": [
+      {
+        "en": "Empirical researchers frequently observe spontaneous confabulation in frontal-lobe and Korsakoff syndromes.",
+        "zh": "confabulation（虚构记忆（患者无欺骗意图地自动填补记忆空白并信以为真）；神经与法医心理学 C2 词）的学术语境示例。",
+        "ru": "Академический контекст употребления «confabulation» (конфабуляция (непреднамеренное заполнение пробелов памяти вымышленными деталями)).",
+        "contextTag": "PSYCHOLOGY · C2"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "spontaneous confabulation",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "memory confabulation",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "confabulation means telling lies",
+        "correctForm": "confabulation is unwitting memory fabrication without intent to deceive",
+        "explanationZh": "核心语义区分：confabulation 是无欺骗动机的记忆填补，绝不等同于撒谎（lying）。",
+        "explanationRu": "核心语义区分：confabulation 是无欺骗动机的记忆填补，绝不等同于撒谎（lying）。"
+      },
+      {
+        "language": "ruslish",
+        "wrongForm": "do confabulation during interview",
+        "correctForm": "confabulate / exhibit confabulation during recall",
+        "explanationZh": "Используйте глагол confabulate или устойчивое exhibit confabulation.",
+        "explanationRu": "Используйте глагол confabulate или устойчивое exhibit confabulation."
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/psychology__confabulation.mp3"
+  },
+  {
+    "id": "psychology::equifinality",
+    "headword": "equifinality",
+    "ipa": "/ˌekwɪfaɪˈnæləti/",
+    "pos": "n.",
+    "level": "C2",
+    "domain": "psychology",
+    "subdomain": "Psychology Major · Batch 1",
+    "meaningZh": "异途同归性（不同初始条件与风险路径最终导致相同心理结果）；发展精神病理学核心 C2 词",
+    "meaningRu": "эквифинальность (достижение одного и того же исхода из разных исходных траекторий развития)",
+    "registerVariants": {
+      "B1": "different life paths leading to the same outcome",
+      "B2": "illustrate equifinality across diverse pathways to depression",
+      "C1": "contrast developmental equifinality with multifinality in longitudinal cohorts",
+      "C2": "formalize equifinality within dynamic-systems models of heterogeneous etiology"
+    },
+    "examples": [
+      {
+        "en": "Empirical researchers frequently contrast developmental equifinality with multifinality in longitudinal cohorts.",
+        "zh": "equifinality（异途同归性（不同初始条件与风险路径最终导致相同心理结果）；发展精神病理学核心 C2 词）的学术语境示例。",
+        "ru": "Академический контекст употребления «equifinality» (эквифинальность (достижение одного и того же исхода из разных исходных траекторий развития)).",
+        "contextTag": "PSYCHOLOGY · C2"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "principle of equifinality",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "equifinality and multifinality",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "same-ending theory",
+        "correctForm": "the principle of equifinality",
+        "explanationZh": "发展系统理论标准词为 equifinality，常与 multifinality 成对考查。",
+        "explanationRu": "发展系统理论标准词为 equifinality，常与 multifinality 成对考查。"
+      },
+      {
+        "language": "ruslish",
+        "wrongForm": "equifinality to one disorder",
+        "correctForm": "equifinality in developmental outcomes",
+        "explanationZh": "Термин не управляет предлогом to; используйте in + область исходов.",
+        "explanationRu": "Термин не управляет предлогом to; используйте in + область исходов."
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/psychology__equifinality.mp3"
+  },
+  {
+    "id": "psychology::multifinality",
+    "headword": "multifinality",
+    "ipa": "/ˌmʌltɪfaɪˈnæləti/",
+    "pos": "n.",
+    "level": "C2",
+    "domain": "psychology",
+    "subdomain": "Psychology Major · Batch 1",
+    "meaningZh": "同因异果性（相同早期逆境因保护因素不同而分化出截然不同的心理结局）；发展心理学 C2 词",
+    "meaningRu": "мультифинальность (различные исходы развития при сходном исходном факторе риска)",
+    "registerVariants": {
+      "B1": "one shared early experience leading to very different outcomes",
+      "B2": "explain resilient versus clinical outcomes via multifinality",
+      "C1": "invoke multifinality to demonstrate why single risk factors rarely dictate destiny",
+      "C2": "model contextual moderators governing developmental multifinality after early adversity"
+    },
+    "examples": [
+      {
+        "en": "Empirical researchers frequently invoke multifinality to demonstrate why single risk factors rarely dictate destiny.",
+        "zh": "multifinality（同因异果性（相同早期逆境因保护因素不同而分化出截然不同的心理结局）；发展心理学 C2 词）的学术语境示例。",
+        "ru": "Академический контекст употребления «multifinality» (мультифинальность (различные исходы развития при сходном исходном факторе риска)).",
+        "contextTag": "PSYCHOLOGY · C2"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "developmental multifinality",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "demonstrate multifinality",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "multi-ending effect",
+        "correctForm": "multifinality",
+        "explanationZh": "发展心理学专有名词为合写词 multifinality，不可拆分直译。",
+        "explanationRu": "发展心理学专有名词为合写词 multifinality，不可拆分直译。"
+      },
+      {
+        "language": "ruslish",
+        "wrongForm": "multifinality of results from trauma",
+        "correctForm": "multifinality following early trauma",
+        "explanationZh": "Естественная академическая связка — multifinality following / in response to.",
+        "explanationRu": "Естественная академическая связка — multifinality following / in response to."
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/psychology__multifinality.mp3"
+  },
+  {
+    "id": "psychology::diathesis-stress-model",
+    "headword": "diathesis-stress model",
+    "ipa": "/daɪˈæθəsɪs stres ˈmɒdl/",
+    "pos": "n.",
+    "level": "C2",
+    "domain": "psychology",
+    "subdomain": "Psychology Major · Batch 1",
+    "meaningZh": "素质-应激模型（内在遗传/认知易感性与外部环境压力交互触发心理障碍）；临床心理学核心 C2",
+    "meaningRu": "модель диатез-стресс (взаимодействие врождённой уязвимости и средового стресса в генезе расстройств)",
+    "registerVariants": {
+      "B1": "genes and life stress combining to trigger illness",
+      "B2": "apply the diathesis-stress model to explain depression onset",
+      "C1": "contrast the classic diathesis-stress model with differential-susceptibility frameworks",
+      "C2": "test polygenic-by-environment interactions predicted by the diathesis-stress model"
+    },
+    "examples": [
+      {
+        "en": "Empirical researchers frequently contrast the classic diathesis-stress model with differential-susceptibility frameworks.",
+        "zh": "diathesis-stress model（素质-应激模型（内在遗传/认知易感性与外部环境压力交互触发心理障碍）；临床心理学核心 C2）的学术语境示例。",
+        "ru": "Академический контекст употребления «diathesis-stress model» (модель диатез-стресс (взаимодействие врождённой уязвимости и средового стресса в генезе расстройств)).",
+        "contextTag": "PSYCHOLOGY · C2"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "the diathesis-stress model",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "vulnerability in the diathesis-stress model",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "quality-stress model",
+        "correctForm": "the diathesis-stress model",
+        "explanationZh": "中文“素质”在此指医学/心理易感倾向（diathesis），切不可误译为 quality。",
+        "explanationRu": "中文“素质”在此指医学/心理易感倾向（diathesis），切不可误译为 quality。"
+      },
+      {
+        "language": "ruslish",
+        "wrongForm": "diathesis and stress theory",
+        "correctForm": "the diathesis-stress model",
+        "explanationZh": "Каноническое название — the diathesis-stress model (через дефис).",
+        "explanationRu": "Каноническое название — the diathesis-stress model (через дефис)."
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/psychology__diathesis-stress-model.mp3"
+  },
+  {
+    "id": "psychology::neurogenesis",
+    "headword": "neurogenesis",
+    "ipa": "/ˌnjʊərəʊˈdʒenəsɪs/",
+    "pos": "n.",
+    "level": "C2",
+    "domain": "psychology",
+    "subdomain": "Psychology Major · Batch 1",
+    "meaningZh": "神经发生（成年大脑特定区域如海马齿状回持续生成新神经元的过程）；神经科学前沿 C2 词",
+    "meaningRu": "нейрогенез (процесс образования новых нейронов, в частности в гиппокампе взрослого мозга)",
+    "registerVariants": {
+      "B1": "the birth of new brain cells in adulthood",
+      "B2": "link aerobic exercise to enhanced hippocampal neurogenesis",
+      "C1": "debate the extent and functional role of adult human neurogenesis",
+      "C2": "investigate neurotrophic BDNF signaling mediating dentate-gyrus neurogenesis"
+    },
+    "examples": [
+      {
+        "en": "Empirical researchers frequently debate the extent and functional role of adult human neurogenesis.",
+        "zh": "neurogenesis（神经发生（成年大脑特定区域如海马齿状回持续生成新神经元的过程）；神经科学前沿 C2 词）的学术语境示例。",
+        "ru": "Академический контекст употребления «neurogenesis» (нейрогенез (процесс образования новых нейронов, в частности в гиппокампе взрослого мозга)).",
+        "contextTag": "PSYCHOLOGY · C2"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "adult hippocampal neurogenesis",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "promote neurogenesis",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "neurogenesis is the same as neuroplasticity",
+        "correctForm": "neurogenesis specifically denotes generating new neurons, whereas neuroplasticity covers synaptic rewiring",
+        "explanationZh": "概念辨析：neurogenesis 特指新生神经元生成，范围窄于神经可塑性（neuroplasticity）。",
+        "explanationRu": "概念辨析：neurogenesis 特指新生神经元生成，范围窄于神经可塑性（neuroplasticity）。"
+      },
+      {
+        "language": "ruslish",
+        "wrongForm": "growth of neurogenesis",
+        "correctForm": "enhanced / increased neurogenesis",
+        "explanationZh": "Избегайте плеоназма growth of neurogenesis; верно enhanced/stimulated neurogenesis.",
+        "explanationRu": "Избегайте плеоназма growth of neurogenesis; верно enhanced/stimulated neurogenesis."
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/psychology__neurogenesis.mp3"
+  },
+  {
+    "id": "psychology::psychoneuroimmunology",
+    "headword": "psychoneuroimmunology",
+    "ipa": "/ˌsaɪkəʊˌnjʊərəʊˌɪmjuˈnɒlədʒi/",
+    "pos": "n.",
+    "level": "C2",
+    "domain": "psychology",
+    "subdomain": "Psychology Major · Batch 1",
+    "meaningZh": "心理神经免疫学（研究心理压力、中枢神经与免疫系统双向交互的前沿交叉学科）；健康心理 C2",
+    "meaningRu": "психонейроиммунология (наука о взаимодействии психических процессов, нервной и иммунной систем)",
+    "registerVariants": {
+      "B1": "studying how mind stress affects immune health",
+      "B2": "explore psychoneuroimmunology in chronic-stress research",
+      "C1": "highlight pro-inflammatory cytokine pathways studied in psychoneuroimmunology",
+      "C2": "integrate psychoneuroimmunology findings into biobehavioral models of depressive inflammation"
+    },
+    "examples": [
+      {
+        "en": "Empirical researchers frequently highlight pro-inflammatory cytokine pathways studied in psychoneuroimmunology.",
+        "zh": "psychoneuroimmunology（心理神经免疫学（研究心理压力、中枢神经与免疫系统双向交互的前沿交叉学科）；健康心理 C2）的学术语境示例。",
+        "ru": "Академический контекст употребления «psychoneuroimmunology» (психонейроиммунология (наука о взаимодействии психических процессов, нервной и иммунной систем)).",
+        "contextTag": "PSYCHOLOGY · C2"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "research in psychoneuroimmunology",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "psychoneuroimmunology pathways",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "psycho-neuro-immune study",
+        "correctForm": "psychoneuroimmunology",
+        "explanationZh": "合成学科名须连写为单一词 psychoneuroimmunology，不加连字符拆分。",
+        "explanationRu": "合成学科名须连写为单一词 psychoneuroimmunology，不加连字符拆分。"
+      },
+      {
+        "language": "ruslish",
+        "wrongForm": "psychoneuroimmunological science",
+        "correctForm": "psychoneuroimmunology",
+        "explanationZh": "Суффикс -logy уже означает науку, добавление science избыточно.",
+        "explanationRu": "Суффикс -logy уже означает науку, добавление science избыточно."
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/psychology__psychoneuroimmunology.mp3"
+  },
+  {
+    "id": "psychology::transdiagnostic",
+    "headword": "transdiagnostic",
+    "ipa": "/ˌtrænzdaɪəɡˈnɒstɪk/",
+    "pos": "adj.",
+    "level": "C2",
+    "domain": "psychology",
+    "subdomain": "Psychology Major · Batch 1",
+    "meaningZh": "跨诊断的（跨越多种传统精神疾病分类的共同致病机制或干预方案）；当代临床心理学前沿 C2 词",
+    "meaningRu": "трансдиагностический (механизм или терапия, общие для разных нозологических категорий)",
+    "registerVariants": {
+      "B1": "working across several related mental-health issues",
+      "B2": "adopt a transdiagnostic approach to anxiety and depression",
+      "C1": "identify repetitive negative thinking as a core transdiagnostic risk process",
+      "C2": "validate unified transdiagnostic protocols targeting shared emotion-regulation deficits"
+    },
+    "examples": [
+      {
+        "en": "Empirical researchers frequently identify repetitive negative thinking as a core transdiagnostic risk process.",
+        "zh": "transdiagnostic（跨诊断的（跨越多种传统精神疾病分类的共同致病机制或干预方案）；当代临床心理学前沿 C2 词）的学术语境示例。",
+        "ru": "Академический контекст употребления «transdiagnostic» (трансдиагностический (механизм или терапия, общие для разных нозологических категорий)).",
+        "contextTag": "PSYCHOLOGY · C2"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "transdiagnostic mechanism",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "transdiagnostic intervention",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "cross-diagnosis therapy",
+        "correctForm": "transdiagnostic therapy / intervention",
+        "explanationZh": "当代临床心理学（如 RDoC 与 Unified Protocol）规范术语为 transdiagnostic。",
+        "explanationRu": "当代临床心理学（如 RDoC 与 Unified Protocol）规范术语为 transdiagnostic。"
+      },
+      {
+        "language": "ruslish",
+        "wrongForm": "trans-diagnose process",
+        "correctForm": "transdiagnostic process",
+        "explanationZh": "Используйте слитное прилагательное transdiagnostic, а не глагол diagnose.",
+        "explanationRu": "Используйте слитное прилагательное transdiagnostic, а не глагол diagnose."
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/psychology__transdiagnostic.mp3"
+  },
+  {
+    "id": "psychology::chronotype",
+    "headword": "chronotype",
+    "ipa": "/ˈkrɒnətaɪp/",
+    "pos": "n.",
+    "level": "C2",
+    "domain": "psychology",
+    "subdomain": "Psychology Major · Batch 1",
+    "meaningZh": "昼夜节律型、生物钟类型（个体生理偏好早起“云雀型”或晚睡“猫头鹰型”）；睡眠认知 C2 词",
+    "meaningRu": "хронотип (индивидуальный профиль циркадных ритмов — утренний, вечерний или промежуточный)",
+    "registerVariants": {
+      "B1": "being naturally a morning lark or a night owl",
+      "B2": "align work schedules with individual chronotypes",
+      "C1": "measure social jetlag resulting from misalignment between chronotype and school hours",
+      "C2": "control for endogenous circadian chronotype when testing time-of-day executive peaks"
+    },
+    "examples": [
+      {
+        "en": "Empirical researchers frequently measure social jetlag resulting from misalignment between chronotype and school hours.",
+        "zh": "chronotype（昼夜节律型、生物钟类型（个体生理偏好早起“云雀型”或晚睡“猫头鹰型”）；睡眠认知 C2 词）的学术语境示例。",
+        "ru": "Академический контекст употребления «chronotype» (хронотип (индивидуальный профиль циркадных ритмов — утренний, вечерний или промежуточный)).",
+        "contextTag": "PSYCHOLOGY · C2"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "evening chronotype",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "circadian chronotype",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "time-type of sleeping",
+        "correctForm": "chronotype",
+        "explanationZh": "生物节律心理学标准术语为 chronotype，不可直译为 time-type。",
+        "explanationRu": "生物节律心理学标准术语为 chronotype，不可直译为 time-type。"
+      },
+      {
+        "language": "ruslish",
+        "wrongForm": "night chronotype person",
+        "correctForm": "an individual with an evening chronotype",
+        "explanationZh": "В научном стиле используют morning/evening chronotype, а не бытовое night.",
+        "explanationRu": "В научном стиле используют morning/evening chronotype, а не бытовое night."
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/psychology__chronotype.mp3"
+  },
+  {
+    "id": "psychology::subliminally",
+    "headword": "subliminally",
+    "ipa": "/sʌbˈlɪmɪnəli/",
+    "pos": "adv.",
+    "level": "C2",
+    "domain": "psychology",
+    "subdomain": "Psychology Major · Batch 1",
+    "meaningZh": "阈下地、潜意识刺激地（呈现时间低于有意识觉察阈限）；认知启动实验高频副词",
+    "meaningRu": "сублиминально, подпорогово (ниже порога осознанного восприятия в когнитивных экспериментах)",
+    "registerVariants": {
+      "B1": "shown too briefly to notice consciously",
+      "B2": "flash emotional words subliminally in lab trials",
+      "C1": "test whether affective primes presented subliminally bias subsequent evaluations",
+      "C2": "scrutinize strict objective awareness thresholds before claiming stimuli were processed subliminally"
+    },
+    "examples": [
+      {
+        "en": "Empirical researchers frequently test whether affective primes presented subliminally bias subsequent evaluations.",
+        "zh": "subliminally（阈下地、潜意识刺激地（呈现时间低于有意识觉察阈限）；认知启动实验高频副词）的学术语境示例。",
+        "ru": "Академический контекст употребления «subliminally» (сублиминально, подпорогово (ниже порога осознанного восприятия в когнитивных экспериментах)).",
+        "contextTag": "PSYCHOLOGY · C2"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "presented subliminally",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "subliminally primed",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "influence subliminally to buyers",
+        "correctForm": "influence consumers subliminally",
+        "explanationZh": "influence 为及物零介词动词，副词 subliminally 修饰动词，不可加介词 to。",
+        "explanationRu": "influence 为及物零介词动词，副词 subliminally 修饰动词，不可加介词 to。"
+      },
+      {
+        "language": "ruslish",
+        "wrongForm": "subliminally perceive the word",
+        "correctForm": "process a word presented subliminally",
+        "explanationZh": "В экспериментальной психологии точнее говорить stimuli presented/processed subliminally.",
+        "explanationRu": "В экспериментальной психологии точнее говорить stimuli presented/processed subliminally."
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/psychology__subliminally.mp3"
+  },
+  {
+    "id": "c2::interoception",
+    "headword": "interoception",
+    "ipa": "/ˌɪntərəˈsepʃn/",
+    "pos": "n.",
+    "level": "C2",
+    "domain": "psychology",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "内感受；感知身体内部状态",
+    "meaningRu": "интероцепция",
+    "registerVariants": {
+      "B1": "Sensing the internal state of the body.",
+      "B2": "In everyday use, it describes sensing the internal state of the body.",
+      "C1": "In academic psychology contexts, it denotes sensing the internal state of the body.",
+      "C2": "Within psychology discourse, it refers precisely to sensing the internal state of the body."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines interoception as a central construct across empirical investigations.",
+        "zh": "核心语境：内感受；感知身体内部状态",
+        "ru": "Контекст: интероцепция",
+        "contextTag": "PSYCHOLOGY · C2"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "interoceptive awareness",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "interoceptive signals",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "interoceptive accuracy",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "This is very interoception so we should know it.",
+        "correctForm": "This concept is interoception.",
+        "explanationZh": "避免口语松散句式，学术表达直接陈述概念",
+        "explanationRu": "避免口语松散句式，学术表达直接陈述概念"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/psychology__interoception.mp3"
+  },
+  {
+    "id": "c2::proprioception",
+    "headword": "proprioception",
+    "ipa": "/ˌprəʊpriəˈsepʃn/",
+    "pos": "n.",
+    "level": "C2",
+    "domain": "psychology",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "本体感觉",
+    "meaningRu": "проприоцепция",
+    "registerVariants": {
+      "B1": "Sense of body position and movement.",
+      "B2": "In everyday use, it describes sense of body position and movement.",
+      "C1": "In academic psychology contexts, it denotes sense of body position and movement.",
+      "C2": "Within psychology discourse, it refers precisely to sense of body position and movement."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines proprioception as a central construct across empirical investigations.",
+        "zh": "核心语境：本体感觉",
+        "ru": "Контекст: проприоцепция",
+        "contextTag": "PSYCHOLOGY · C2"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "proprioceptive feedback",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "impaired proprioception",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "proprioceptive training",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "ruslish",
+        "wrongForm": "this allows to understand proprioception",
+        "correctForm": "this enables us to understand proprioception",
+        "explanationZh": "allow/enable 后接宾语 + to do",
+        "explanationRu": "allow/enable 后接宾语 + to do"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/psychology__proprioception.mp3"
+  },
+  {
+    "id": "c2::allostasis",
+    "headword": "allostasis",
+    "ipa": "/ˌæləˈsteɪsɪs/",
+    "pos": "n.",
+    "level": "C2",
+    "domain": "psychology",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "稳态应变；通过变化维持稳定",
+    "meaningRu": "аллостаз",
+    "registerVariants": {
+      "B1": "Stability through physiological change.",
+      "B2": "In everyday use, it describes stability through physiological change.",
+      "C1": "In academic psychology contexts, it denotes stability through physiological change.",
+      "C2": "Within psychology discourse, it refers precisely to stability through physiological change."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines allostasis as a central construct across empirical investigations.",
+        "zh": "核心语境：稳态应变；通过变化维持稳定",
+        "ru": "Контекст: аллостаз",
+        "contextTag": "PSYCHOLOGY · C2"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "allostatic load",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "allostatic regulation",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "chronic allostasis",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "The situation is more and more allostasis.",
+        "correctForm": "The situation is becoming increasingly allostasis.",
+        "explanationZh": "比较级渐进变化用 becoming increasingly，不用 more and more",
+        "explanationRu": "比较级渐进变化用 becoming increasingly，不用 more and more"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/psychology__allostasis.mp3"
+  },
+  {
+    "id": "c2::zone of proximal development",
+    "headword": "zone of proximal development",
+    "ipa": "/zəʊn əv ˈprɒksɪməl dɪˈveləpmənt/",
+    "pos": "n.",
+    "level": "C2",
+    "domain": "psychology",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "最近发展区",
+    "meaningRu": "зона ближайшего развития",
+    "registerVariants": {
+      "B1": "Gap between independent and assisted performance.",
+      "B2": "In everyday use, it describes gap between independent and assisted performance.",
+      "C1": "In academic psychology contexts, it denotes gap between independent and assisted performance.",
+      "C2": "Within psychology discourse, it refers precisely to gap between independent and assisted performance."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines zone of proximal development as a central construct across empirical investigations.",
+        "zh": "核心语境：最近发展区",
+        "ru": "Контекст: зона ближайшего развития",
+        "contextTag": "PSYCHOLOGY · C2"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "Vygotsky's zone of proximal development",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "work within the ZPD",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "ZPD and scaffolding",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "ruslish",
+        "wrongForm": "in despite of zone of proximal development",
+        "correctForm": "despite zone of proximal development / in spite of zone of proximal development",
+        "explanationZh": "despite 不加 of，或固定用 in spite of",
+        "explanationRu": "despite 不加 of，或固定用 in spite of"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/psychology__zone-of-proximal-development.mp3"
+  },
+  {
+    "id": "c2::proactive interference",
+    "headword": "proactive interference",
+    "ipa": "/ˌprəʊˈæktɪv ˌɪntəˈfɪərəns/",
+    "pos": "n.",
+    "level": "C2",
+    "domain": "psychology",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "前摄干扰",
+    "meaningRu": "проактивная интерференция",
+    "registerVariants": {
+      "B1": "Old memories disrupting new learning.",
+      "B2": "In everyday use, it describes old memories disrupting new learning.",
+      "C1": "In academic psychology contexts, it denotes old memories disrupting new learning.",
+      "C2": "Within psychology discourse, it refers precisely to old memories disrupting new learning."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines proactive interference as a central construct across empirical investigations.",
+        "zh": "核心语境：前摄干扰",
+        "ru": "Контекст: проактивная интерференция",
+        "contextTag": "PSYCHOLOGY · C2"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "proactive interference effect",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "reduce proactive interference",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "proactive vs retroactive interference",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "ruslish",
+        "wrongForm": "this allows to understand proactive interference",
+        "correctForm": "this enables us to understand proactive interference",
+        "explanationZh": "allow/enable 后接宾语 + to do",
+        "explanationRu": "allow/enable 后接宾语 + to do"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/psychology__proactive-interference.mp3"
+  },
+  {
+    "id": "c2::retroactive interference",
+    "headword": "retroactive interference",
+    "ipa": "/ˌretrəʊˈæktɪv ˌɪntəˈfɪərəns/",
+    "pos": "n.",
+    "level": "C2",
+    "domain": "psychology",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "倒摄干扰",
+    "meaningRu": "ретроактивная интерференция",
+    "registerVariants": {
+      "B1": "New learning disrupting old memories.",
+      "B2": "In everyday use, it describes new learning disrupting old memories.",
+      "C1": "In academic psychology contexts, it denotes new learning disrupting old memories.",
+      "C2": "Within psychology discourse, it refers precisely to new learning disrupting old memories."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines retroactive interference as a central construct across empirical investigations.",
+        "zh": "核心语境：倒摄干扰",
+        "ru": "Контекст: ретроактивная интерференция",
+        "contextTag": "PSYCHOLOGY · C2"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "retroactive interference in recall",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "susceptible to retroactive interference",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "retroactive interference paradigm",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "The situation is more and more retroactive interference.",
+        "correctForm": "The situation is becoming increasingly retroactive interference.",
+        "explanationZh": "比较级渐进变化用 becoming increasingly，不用 more and more",
+        "explanationRu": "比较级渐进变化用 becoming increasingly，不用 more and more"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/psychology__retroactive-interference.mp3"
+  },
+  {
+    "id": "cet6-notwithstanding",
+    "headword": "notwithstanding",
+    "ipa": "/ˌnɒtwɪθˈstændɪŋ/",
+    "pos": "prep. / adv.",
+    "level": "C2",
+    "domain": "cet6",
+    "subdomain": "Academic Connectors",
+    "meaningZh": "尽管，虽然（高阶正式让步介词，可前置或后置）",
+    "meaningRu": "несмотря на, вопреки (высокий академический предлог уступки)",
+    "registerVariants": {
+      "B1": "even with",
+      "B2": "despite / in spite of",
+      "C1": "notwithstanding initial skepticism",
+      "C2": "methodological caveats notwithstanding"
+    },
+    "examples": [
+      {
+        "en": "Notwithstanding short-term fiscal pressures, green grid investments yielded rapid productivity dividends.",
+        "zh": "尽管存在短期财政压力，绿色电网投资仍带来了迅速的生产率红利。",
+        "ru": "Несмотря на краткосрочное бюджетное давление, инвестиции в «зелёные» сети быстро повысили производительность.",
+        "contextTag": "CET-6 C1/C2 Concession"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "notwithstanding these limitations",
+        "zh": "尽管存在这些局限",
+        "ru": "несмотря на эти ограничения"
+      }
+    ],
+    "wordFamily": {
+      "prep": "notwithstanding"
+    },
+    "audioPath": "/audio/cet6__notwithstanding.mp3"
+  },
+  {
+    "id": "cet-corroborate",
+    "headword": "corroborate",
+    "ipa": "/kəˈrɒbəreɪt/",
+    "pos": "v.",
+    "level": "C2",
+    "domain": "cet6",
+    "subdomain": "High-Frequency Verbs",
+    "meaningZh": "佐证，证实（以独立证据支持既有假说）",
+    "meaningRu": "подтверждать, подкреплять доказательствами",
+    "registerVariants": {
+      "B1": "back up",
+      "B2": "corroborate",
+      "C1": "corroborate (academic register)",
+      "C2": "independently corroborate experimental findings"
+    },
+    "examples": [
+      {
+        "en": "Archival trade records corroborate the archaeologists’ dating of the maritime route.",
+        "zh": "档案贸易记录佐证了考古学家对该海运航线的断代。",
+        "ru": "Архивные записи подтверждают датировку торгового маршрута.",
+        "contextTag": "High-Frequency Verbs"
+      }
+    ],
+    "collocations": [],
+    "audioPath": "/audio/cet6__corroborate.mp3"
+  },
+  {
+    "id": "cet-ephemeral",
+    "headword": "ephemeral",
+    "ipa": "/ɪˈfemərəl/",
+    "pos": "adj.",
+    "level": "C2",
+    "domain": "cet6",
+    "subdomain": "Attitude & Description",
+    "meaningZh": "短暂的，转瞬即逝的",
+    "meaningRu": "эфемерный, мимолетный",
+    "registerVariants": {
+      "B1": "short-lived",
+      "B2": "ephemeral",
+      "C1": "ephemeral (academic register)",
+      "C2": "ephemeral viral attention cycles"
+    },
+    "examples": [
+      {
+        "en": "Scholars contrast ephemeral short-video trends with enduring literary traditions.",
+        "zh": "学者们将转瞬即逝的短视频风潮与历久弥新的文学传统相对照。",
+        "ru": "Исследователи противопоставляют мимолётные тренды устойчивым традициям.",
+        "contextTag": "Attitude & Description"
+      }
+    ],
+    "collocations": [],
+    "audioPath": "/audio/cet6__ephemeral.mp3"
+  },
+  {
+    "id": "c2::augment",
+    "headword": "augment",
+    "ipa": "/ɔːɡˈment/",
+    "pos": "n.",
+    "level": "C2",
+    "domain": "cet6",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "增加，增强",
+    "meaningRu": "увеличивать",
+    "registerVariants": {
+      "B1": "To increase or enlarge.",
+      "B2": "In everyday use, it describes to increase or enlarge.",
+      "C1": "In academic cet6 contexts, it denotes to increase or enlarge.",
+      "C2": "Within cet6 discourse, it refers precisely to to increase or enlarge."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines augment as a central construct across empirical investigations.",
+        "zh": "核心语境：增加，增强",
+        "ru": "Контекст: увеличивать",
+        "contextTag": "CET6 · C2"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "augment income",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "augment the data",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "augment staff",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "The situation is more and more augment.",
+        "correctForm": "The situation is becoming increasingly augment.",
+        "explanationZh": "比较级渐进变化用 becoming increasingly，不用 more and more",
+        "explanationRu": "比较级渐进变化用 becoming increasingly，不用 more and more"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/cet6__augment.mp3"
+  },
+  {
+    "id": "c2::corrode",
+    "headword": "corrode",
+    "ipa": "/kəˈrəʊd/",
+    "pos": "n.",
+    "level": "C2",
+    "domain": "cet6",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "腐蚀，侵蚀",
+    "meaningRu": "разъедать, корродировать",
+    "registerVariants": {
+      "B1": "To gradually destroy.",
+      "B2": "In everyday use, it describes to gradually destroy.",
+      "C1": "In academic cet6 contexts, it denotes to gradually destroy.",
+      "C2": "Within cet6 discourse, it refers precisely to to gradually destroy."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines corrode as a central construct across empirical investigations.",
+        "zh": "核心语境：腐蚀，侵蚀",
+        "ru": "Контекст: разъедать, корродировать",
+        "contextTag": "CET6 · C2"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "corrode metal",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "corrode trust",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "corroding influence",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "ruslish",
+        "wrongForm": "in despite of corrode",
+        "correctForm": "despite corrode / in spite of corrode",
+        "explanationZh": "despite 不加 of，或固定用 in spite of",
+        "explanationRu": "despite 不加 of，或固定用 in spite of"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/cet6__corrode.mp3"
+  },
+  {
+    "id": "eco-fiscal-austerity",
+    "headword": "fiscal austerity",
+    "ipa": "/ˈfɪskəl ɔːˈsterəti/",
+    "pos": "n. phr.",
+    "level": "C2",
+    "domain": "economics",
+    "subdomain": "Macroeconomics",
+    "meaningZh": "财政紧缩（政府通过削减公共开支或增税以压缩预算赤字的政策）",
+    "meaningRu": "бюджетная жёсткая экономия (сокращение госрасходов для снижения дефицита)",
+    "registerVariants": {
+      "B1": "government budget cuts",
+      "B2": "tight public spending",
+      "C1": "fiscal austerity measures",
+      "C2": "pro-cyclical fiscal austerity"
+    },
+    "examples": [
+      {
+        "en": "Critics contend that premature fiscal austerity during a downturn suppresses aggregate demand.",
+        "zh": "批评者认为在经济下行期过早实施财政紧缩会抑制总需求。",
+        "ru": "Критики утверждают, что преждевременная жёсткая экономия в спад подавляет совокупный спрос.",
+        "contextTag": "Macroeconomics"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "impose fiscal austerity",
+        "zh": "实施财政紧缩",
+        "ru": "вводить режим жёсткой экономии"
+      }
+    ],
+    "wordFamily": {
+      "adj": "austere",
+      "noun": "austerity"
+    },
+    "audioPath": "/audio/economics__fiscal-austerity.mp3"
+  },
+  {
+    "id": "eco-arbitrage",
+    "headword": "arbitrage",
+    "ipa": "/ˈɑːrbɪtrɑːʒ/",
+    "pos": "n. / v.",
+    "level": "C2",
+    "domain": "economics",
+    "subdomain": "Finance & Strategy",
+    "meaningZh": "套利（利用不同市场间的价格差进行低买高卖以获取无风险收益）",
+    "meaningRu": "арбитраж (извлечение прибыли из ценовой разницы на разных рынках)",
+    "registerVariants": {
+      "B1": "buying cheap and selling high elsewhere",
+      "B2": "price-gap trading",
+      "C1": "cross-market arbitrage",
+      "C2": "regulatory and statistical arbitrage"
+    },
+    "examples": [
+      {
+        "en": "High-frequency algorithms erase cross-exchange arbitrage opportunities within milliseconds.",
+        "zh": "高频交易算法在数毫秒内便会抹平跨交易所的套利空间。",
+        "ru": "Высокочастотные алгоритмы устраняют межбиржевой арбитраж за миллисекунды.",
+        "contextTag": "Financial Markets"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "regulatory arbitrage",
+        "zh": "监管套利",
+        "ru": "регуляторный арбитраж"
+      }
+    ],
+    "wordFamily": {
+      "noun": "arbitrage",
+      "noun2": "arbitrageur"
+    },
+    "audioPath": "/audio/economics__arbitrage.mp3"
+  },
+  {
+    "id": "phi-epistemology",
+    "headword": "epistemology",
+    "ipa": "/ɪˌpɪstəˈmɒlədʒi/",
+    "pos": "n.",
+    "level": "C2",
+    "domain": "philosophy",
+    "subdomain": "Epistemology",
+    "meaningZh": "认识论（研究知识的本质、来源、证成标准与认知边界的哲学分支）",
+    "meaningRu": "эпистемология (раздел философии о природе, источниках и границах знания)",
+    "registerVariants": {
+      "B1": "study of how we know things",
+      "B2": "theory of knowledge",
+      "C1": "epistemology",
+      "C2": "social and naturalized epistemology"
+    },
+    "examples": [
+      {
+        "en": "Algorithmic curation raises urgent questions in social epistemology about epistemic trust and bias.",
+        "zh": "算法推荐在社会认识论领域引发了关于认识信任与偏见的紧迫追问。",
+        "ru": "Алгоритмическая выдача ставит перед социальной эпистемологией острые вопросы о доверии к знанию.",
+        "contextTag": "Philosophy of Technology"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "epistemic humility",
+        "zh": "认知谦逊",
+        "ru": "эпистемическая скромность"
+      },
+      {
+        "phrase": "epistemological framework",
+        "zh": "认识论框架",
+        "ru": "эпистемологическая рамка"
+      }
+    ],
+    "wordFamily": {
+      "noun": "epistemology",
+      "adj": "epistemological"
+    },
+    "audioPath": "/audio/philosophy__epistemology.mp3"
+  },
+  {
+    "id": "phi-falsifiability",
+    "headword": "falsifiability",
+    "ipa": "/ˌfɔːlsɪfaɪəˈbɪləti/",
+    "pos": "n.",
+    "level": "C2",
+    "domain": "philosophy",
+    "subdomain": "Philosophy of Science",
+    "meaningZh": "可证伪性（波普尔提出的科学与非科学划界标准：理论须能被经验反驳）",
+    "meaningRu": "фальсифицируемость (критерий Поппера: принципиальная опровержимость научной теории)",
+    "registerVariants": {
+      "B1": "being able to prove wrong",
+      "B2": "testable against evidence",
+      "C1": "empirical falsifiability",
+      "C2": "Popperian falsifiability criterion"
+    },
+    "examples": [
+      {
+        "en": "Popper argued that genuine scientific hypotheses must risk falsifiability through clear empirical predictions.",
+        "zh": "波普尔主张，真正的科学假说必须通过明确的经验预测承担被证伪的风险。",
+        "ru": "Поппер утверждал, что подлинная научная гипотеза должна допускать фальсифицируемость через проверяемые прогнозы.",
+        "contextTag": "Philosophy of Science"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "criterion of falsifiability",
+        "zh": "可证伪性标准",
+        "ru": "критерий фальсифицируемости"
+      }
+    ],
+    "wordFamily": {
+      "verb": "falsify",
+      "noun": "falsifiability",
+      "adj": "falsifiable"
+    },
+    "audioPath": "/audio/philosophy__falsifiability.mp3"
+  },
+  {
+    "id": "phi-categorical-imperative",
+    "headword": "categorical imperative",
+    "ipa": "/ˌkætəˈɡɒrɪkəl ɪmˈperətɪv/",
+    "pos": "n. phr.",
+    "level": "C2",
+    "domain": "philosophy",
+    "subdomain": "Ethics",
+    "meaningZh": "绝对命令（康德伦理学核心：无条件适用于所有理性存在者的普遍道德律）",
+    "meaningRu": "категорический императив (безусловный всеобщий нравственный закон по Канту)",
+    "registerVariants": {
+      "B1": "universal moral rule",
+      "B2": "unconditional moral duty",
+      "C1": "Kantian categorical imperative",
+      "C2": "universalizability under the categorical imperative"
+    },
+    "examples": [
+      {
+        "en": "Kant’s categorical imperative forbids treating human beings merely as instruments for external ends.",
+        "zh": "康德的绝对命令禁止仅将人视作实现外部目的的工具。",
+        "ru": "Категорический императив Канта запрещает относиться к человеку лишь как к средству.",
+        "contextTag": "Deontological Ethics"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "moral imperative",
+        "zh": "道德律令",
+        "ru": "нравственный императив"
+      }
+    ],
+    "wordFamily": {
+      "adj": "categorical",
+      "noun": "imperative"
+    },
+    "audioPath": "/audio/philosophy__categorical-imperative.mp3"
+  },
+  {
+    "id": "phi-qualia",
+    "headword": "qualia",
+    "ipa": "/ˈkwɑːliə/",
+    "pos": "n. (pl.)",
+    "level": "C2",
+    "domain": "philosophy",
+    "subdomain": "Philosophy of Mind",
+    "meaningZh": "感受质（主观意识体验的直接质性特征，如“看到红色的感受”）",
+    "meaningRu": "квалиа (субъективные чувственные качества сознательного опыта)",
+    "registerVariants": {
+      "B1": "personal inner feelings",
+      "B2": "subjective sensory experience",
+      "C1": "phenomenal qualia",
+      "C2": "irreducible phenomenal qualia"
+    },
+    "examples": [
+      {
+        "en": "Philosophers of mind debate whether purely computational models can ever account for subjective qualia.",
+        "zh": "心灵哲学家争论纯计算模型是否终有一天能解释主观感受质。",
+        "ru": "Философы сознания спорят, способны ли чисто вычислительные модели объяснить субъективные квалиа.",
+        "contextTag": "Philosophy of Mind"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "phenomenal consciousness",
+        "zh": "现象意识",
+        "ru": "феноменальное сознание"
+      }
+    ],
+    "wordFamily": {
+      "noun": "quale"
+    },
+    "audioPath": "/audio/philosophy__qualia.mp3"
+  },
+  {
+    "id": "phi-dialectics",
+    "headword": "dialectics",
+    "ipa": "/ˌdaɪəˈlektɪks/",
+    "pos": "n.",
+    "level": "C2",
+    "domain": "philosophy",
+    "subdomain": "Logic & Method",
+    "meaningZh": "辩证法（通过矛盾对立与综合扬弃逼近真理的推理与演变方法）",
+    "meaningRu": "диалектика (метод познания через разрешение противоречий и синтез)",
+    "registerVariants": {
+      "B1": "back-and-forth debate",
+      "B2": "reasoning through opposites",
+      "C1": "dialectical synthesis",
+      "C2": "Hegelian dialectics"
+    },
+    "examples": [
+      {
+        "en": "A dialectical approach balances rapid technological innovation against cultural preservation.",
+        "zh": "辩证视角在高速技术创新与文化传承保护之间寻求动态平衡。",
+        "ru": "Диалектический подход уравновешивает стремительные инновации и сохранение культурного наследия.",
+        "contextTag": "CET-6 Dual-Perspective Essay"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "dialectical tension",
+        "zh": "辩证张力",
+        "ru": "диалектическое напряжение"
+      }
+    ],
+    "wordFamily": {
+      "noun": "dialectics",
+      "adj": "dialectical",
+      "adv": "dialectically"
+    },
+    "audioPath": "/audio/philosophy__dialectics.mp3"
+  },
+  {
+    "id": "phi-ontology",
+    "headword": "ontology",
+    "ipa": "/ɒnˈtɒlədʒi/",
+    "pos": "n.",
+    "level": "C2",
+    "domain": "philosophy",
+    "subdomain": "Metaphysics",
+    "meaningZh": "本体论（探究“存在”之本质及实体分类的哲学分支）",
+    "meaningRu": "онтология (учение о бытии и структуре сущего)",
+    "registerVariants": {
+      "B1": "study of what exists",
+      "B2": "ontology",
+      "C1": "ontology (academic register)",
+      "C2": "social and computational ontology"
+    },
+    "examples": [
+      {
+        "en": "Computer scientists borrowed the term ontology to formalize structured knowledge graphs.",
+        "zh": "计算机科学家借用“本体论”一词来形式化结构化知识图谱。",
+        "ru": "Информатика заимствовала понятие онтологии для формализации графов знаний.",
+        "contextTag": "Metaphysics"
+      }
+    ],
+    "collocations": [],
+    "audioPath": "/audio/philosophy__ontology.mp3"
+  },
+  {
+    "id": "phi-hermeneutics",
+    "headword": "hermeneutics",
+    "ipa": "/ˌhɜːrməˈnjuːtɪks/",
+    "pos": "n.",
+    "level": "C2",
+    "domain": "philosophy",
+    "subdomain": "Philosophy of Language",
+    "meaningZh": "诠释学（文本理解、语境解读与意义生成的哲学方法论）",
+    "meaningRu": "герменевтика (теория и искусство толкования текстов)",
+    "registerVariants": {
+      "B1": "art of interpretation",
+      "B2": "hermeneutics",
+      "C1": "hermeneutics (academic register)",
+      "C2": "critical philosophical hermeneutics"
+    },
+    "examples": [
+      {
+        "en": "Legal scholars rely on hermeneutics to interpret constitutional principles across eras.",
+        "zh": "法学家依托诠释学跨越时代阐释宪法原则。",
+        "ru": "Юристы опираются на герменевтику при толковании норм в новых эпохах.",
+        "contextTag": "Philosophy of Language"
+      }
+    ],
+    "collocations": [],
+    "audioPath": "/audio/philosophy__hermeneutics.mp3"
+  },
+  {
+    "id": "phi-deontology",
+    "headword": "deontology",
+    "ipa": "/ˌdiːɒnˈtɒlədʒi/",
+    "pos": "n.",
+    "level": "C2",
+    "domain": "philosophy",
+    "subdomain": "Ethics",
+    "meaningZh": "义务论（依据行为本身是否合乎道德义务而非结果判断善恶）",
+    "meaningRu": "деонтология (этика долга)",
+    "registerVariants": {
+      "B1": "duty-based ethics",
+      "B2": "deontology",
+      "C1": "deontology (academic register)",
+      "C2": "Kantian deontology"
+    },
+    "examples": [
+      {
+        "en": "Medical privacy codes reflect deontology by safeguarding consent regardless of efficiency.",
+        "zh": "医疗隐私规范体现了义务论精神，无论效率如何皆须守护知情同意。",
+        "ru": "Кодексы медицинской тайны отражают деонтологию, защищая согласие пациента.",
+        "contextTag": "Ethics"
+      }
+    ],
+    "collocations": [],
+    "audioPath": "/audio/philosophy__deontology.mp3"
+  },
+  {
+    "id": "phi-phenomenology",
+    "headword": "phenomenology",
+    "ipa": "/fəˌnɒmɪˈnɒlədʒi/",
+    "pos": "n.",
+    "level": "C2",
+    "domain": "philosophy",
+    "subdomain": "Philosophy of Mind",
+    "meaningZh": "现象学（从第一人称视角严格描述意识体验结构的哲学传统）",
+    "meaningRu": "феноменология (исследование структур сознательного опыта)",
+    "registerVariants": {
+      "B1": "study of lived experience",
+      "B2": "phenomenology",
+      "C1": "phenomenology (academic register)",
+      "C2": "Husserlian phenomenology"
+    },
+    "examples": [
+      {
+        "en": "Clinical phenomenology captures how patients subjectively experience time during depression.",
+        "zh": "临床现象学刻画患者在抑郁状态下对时间流逝的主观体验。",
+        "ru": "Клиническая феноменология описывает субъективное переживание времени.",
+        "contextTag": "Philosophy of Mind"
+      }
+    ],
+    "collocations": [],
+    "audioPath": "/audio/philosophy__phenomenology.mp3"
+  },
+  {
+    "id": "c2::belittle",
+    "headword": "belittle",
+    "ipa": "/bɪˈlɪt.əl/",
+    "pos": "v.",
+    "level": "C2",
+    "domain": "philosophy",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "贬低、轻视（他人论点或贡献）",
+    "meaningRu": "умалять, принижать (значимость аргумента или вклада)",
+    "registerVariants": {
+      "B1": "make seem small",
+      "B2": "downplay someone's work",
+      "C1": "belittle empirical contributions",
+      "C2": "disparage foundational scholarship"
+    },
+    "examples": [
+      {
+        "en": "Empirical researchers frequently belittle empirical contributions.",
+        "zh": "belittle（贬低、轻视（他人论点或贡献））的学术语境示例。",
+        "ru": "Академический контекст употребления «belittle» (умалять, принижать (значимость аргумента или вклада)).",
+        "contextTag": "PHILOSOPHY · C2"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "belittle qualitative findings",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/philosophy__belittle.mp3"
+  },
+  {
+    "id": "philosophy::normative",
+    "headword": "normative",
+    "ipa": "/ˈnɔː.mə.tɪv/",
+    "pos": "adj.",
+    "level": "C2",
+    "domain": "philosophy",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "规范性的（涉及「应当如何」的价值判断，与描述性相对）",
+    "meaningRu": "нормативный (задающий должный стандарт, в отличие от описательного)",
+    "registerVariants": {
+      "B1": "about what should happen",
+      "B2": "value-based standard",
+      "C1": "normative ethical framework",
+      "C2": "normative justification of institutional power"
+    },
+    "examples": [
+      {
+        "en": "Empirical researchers frequently normative ethical framework.",
+        "zh": "normative（规范性的（涉及「应当如何」的价值判断，与描述性相对））的学术语境示例。",
+        "ru": "Академический контекст употребления «normative» (нормативный (задающий должный стандарт, в отличие от описательного)).",
+        "contextTag": "PHILOSOPHY · C2"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "normative implications",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/philosophy__normative.mp3"
+  },
+  {
+    "id": "c2::reductio ad absurdum",
+    "headword": "reductio ad absurdum",
+    "ipa": "/rɪˌdʌktiəʊ æd æbˈsɜːdəm/",
+    "pos": "n.",
+    "level": "C2",
+    "domain": "philosophy",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "归谬法",
+    "meaningRu": "reductio ad absurdum",
+    "registerVariants": {
+      "B1": "Disproving by absurd consequence.",
+      "B2": "In everyday use, it describes disproving by absurd consequence.",
+      "C1": "In academic philosophy contexts, it denotes disproving by absurd consequence.",
+      "C2": "Within philosophy discourse, it refers precisely to disproving by absurd consequence."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines reductio ad absurdum as a central construct across empirical investigations.",
+        "zh": "核心语境：归谬法",
+        "ru": "Контекст: reductio ad absurdum",
+        "contextTag": "PHILOSOPHY · C2"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "argue by reductio ad absurdum",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "construct a reductio",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "reductio ad absurdum argument",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "He is a reductio ad absurdum man.",
+        "correctForm": "The data show a reductio ad absurdum pattern.",
+        "explanationZh": "reductio ad absurdum 为抽象概念，不可直接修饰人",
+        "explanationRu": "reductio ad absurdum 为抽象概念，不可直接修饰人"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/philosophy__reductio-ad-absurdum.mp3"
+  },
+  {
+    "id": "c2::naturalistic fallacy",
+    "headword": "naturalistic fallacy",
+    "ipa": "/ˌnætʃrəˈlɪstɪk ˈfæləsi/",
+    "pos": "n.",
+    "level": "C2",
+    "domain": "philosophy",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "自然主义谬误",
+    "meaningRu": "натуралистическая ошибка",
+    "registerVariants": {
+      "B1": "Deriving ought from is.",
+      "B2": "In everyday use, it describes deriving ought from is.",
+      "C1": "In academic philosophy contexts, it denotes deriving ought from is.",
+      "C2": "Within philosophy discourse, it refers precisely to deriving ought from is."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines naturalistic fallacy as a central construct across empirical investigations.",
+        "zh": "核心语境：自然主义谬误",
+        "ru": "Контекст: натуралистическая ошибка",
+        "contextTag": "PHILOSOPHY · C2"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "commit the naturalistic fallacy",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "moore's naturalistic fallacy",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "naturalistic fallacy in ethics",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "The situation is more and more naturalistic fallacy.",
+        "correctForm": "The situation is becoming increasingly naturalistic fallacy.",
+        "explanationZh": "比较级渐进变化用 becoming increasingly，不用 more and more",
+        "explanationRu": "比较级渐进变化用 becoming increasingly，不用 more and more"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/philosophy__naturalistic-fallacy.mp3"
+  },
+  {
+    "id": "c2::is-ought problem",
+    "headword": "is-ought problem",
+    "ipa": "/ɪz ɔːt ˈprɒbləm/",
+    "pos": "n.",
+    "level": "C2",
+    "domain": "philosophy",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "是与应当问题",
+    "meaningRu": "проблема «быть и должно»",
+    "registerVariants": {
+      "B1": "Gap between facts and values.",
+      "B2": "In everyday use, it describes gap between facts and values.",
+      "C1": "In academic philosophy contexts, it denotes gap between facts and values.",
+      "C2": "Within philosophy discourse, it refers precisely to gap between facts and values."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines is-ought problem as a central construct across empirical investigations.",
+        "zh": "核心语境：是与应当问题",
+        "ru": "Контекст: проблема «быть и должно»",
+        "contextTag": "PHILOSOPHY · C2"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "hume's is-ought problem",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "is-ought distinction",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "bridge the is-ought gap",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "ruslish",
+        "wrongForm": "it is very is-ought problem important",
+        "correctForm": "it is of is-ought problem importance",
+        "explanationZh": "正式语体用 of + 名词结构",
+        "explanationRu": "正式语体用 of + 名词结构"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/philosophy__is-ought-problem.mp3"
+  },
+  {
+    "id": "c2::hard problem of consciousness",
+    "headword": "hard problem of consciousness",
+    "ipa": "/hɑːd ˈprɒbləm əv ˈkɒnʃəsnəs/",
+    "pos": "n.",
+    "level": "C2",
+    "domain": "philosophy",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "意识难题",
+    "meaningRu": "трудная проблема сознания",
+    "registerVariants": {
+      "B1": "Explaining subjective experience.",
+      "B2": "In everyday use, it describes explaining subjective experience.",
+      "C1": "In academic philosophy contexts, it denotes explaining subjective experience.",
+      "C2": "Within philosophy discourse, it refers precisely to explaining subjective experience."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines hard problem of consciousness as a central construct across empirical investigations.",
+        "zh": "核心语境：意识难题",
+        "ru": "Контекст: трудная проблема сознания",
+        "contextTag": "PHILOSOPHY · C2"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "solve the hard problem",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "hard problem of consciousness",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "the hard problem debate",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "ruslish",
+        "wrongForm": "in despite of hard problem of consciousness",
+        "correctForm": "despite hard problem of consciousness / in spite of hard problem of consciousness",
+        "explanationZh": "despite 不加 of，或固定用 in spite of",
+        "explanationRu": "despite 不加 of，或固定用 in spite of"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/philosophy__hard-problem-of-consciousness.mp3"
+  },
+  {
+    "id": "c2::phenomenal consciousness",
+    "headword": "phenomenal consciousness",
+    "ipa": "/fɪˈnɒmɪnl ˈkɒnʃəsnəs/",
+    "pos": "n.",
+    "level": "C2",
+    "domain": "philosophy",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "现象意识",
+    "meaningRu": "феноменальное сознание",
+    "registerVariants": {
+      "B1": "Experience as it feels.",
+      "B2": "In everyday use, it describes experience as it feels.",
+      "C1": "In academic philosophy contexts, it denotes experience as it feels.",
+      "C2": "Within philosophy discourse, it refers precisely to experience as it feels."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines phenomenal consciousness as a central construct across empirical investigations.",
+        "zh": "核心语境：现象意识",
+        "ru": "Контекст: феноменальное сознание",
+        "contextTag": "PHILOSOPHY · C2"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "phenomenal vs access consciousness",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "phenomenal character",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "phenomenal consciousness debate",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "This is very phenomenal consciousness so we should know it.",
+        "correctForm": "This concept is phenomenal consciousness.",
+        "explanationZh": "避免口语松散句式，学术表达直接陈述概念",
+        "explanationRu": "避免口语松散句式，学术表达直接陈述概念"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/philosophy__phenomenal-consciousness.mp3"
+  },
+  {
+    "id": "c2::aporia",
+    "headword": "aporia",
+    "ipa": "/əˈpɔːriə/",
+    "pos": "n.",
+    "level": "C2",
+    "domain": "philosophy",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "疑难；困窘",
+    "meaningRu": "апория",
+    "registerVariants": {
+      "B1": "A philosophical puzzle or impasse.",
+      "B2": "In everyday use, it describes a philosophical puzzle or impasse.",
+      "C1": "In academic philosophy contexts, it denotes a philosophical puzzle or impasse.",
+      "C2": "Within philosophy discourse, it refers precisely to a philosophical puzzle or impasse."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines aporia as a central construct across empirical investigations.",
+        "zh": "核心语境：疑难；困窘",
+        "ru": "Контекст: апория",
+        "contextTag": "PHILOSOPHY · C2"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "reach aporia",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "socratic aporia",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "aporia of freedom",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "The situation is more and more aporia.",
+        "correctForm": "The situation is becoming increasingly aporia.",
+        "explanationZh": "比较级渐进变化用 becoming increasingly，不用 more and more",
+        "explanationRu": "比较级渐进变化用 becoming increasingly，不用 more and more"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/philosophy__aporia.mp3"
+  },
+  {
+    "id": "c2::doxastic",
+    "headword": "doxastic",
+    "ipa": "/dɒkˈsæstɪk/",
+    "pos": "n.",
+    "level": "C2",
+    "domain": "philosophy",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "信念的",
+    "meaningRu": "доксастический",
+    "registerVariants": {
+      "B1": "Relating to belief.",
+      "B2": "In everyday use, it describes relating to belief.",
+      "C1": "In academic philosophy contexts, it denotes relating to belief.",
+      "C2": "Within philosophy discourse, it refers precisely to relating to belief."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines doxastic as a central construct across empirical investigations.",
+        "zh": "核心语境：信念的",
+        "ru": "Контекст: доксастический",
+        "contextTag": "PHILOSOPHY · C2"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "doxastic voluntarism",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "doxastic attitudes",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "doxastic justification",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "ruslish",
+        "wrongForm": "it is very doxastic important",
+        "correctForm": "it is of doxastic importance",
+        "explanationZh": "正式语体用 of + 名词结构",
+        "explanationRu": "正式语体用 of + 名词结构"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/philosophy__doxastic.mp3"
+  },
+  {
+    "id": "c2::soundness",
+    "headword": "soundness",
+    "ipa": "/ˈsaʊndnəs/",
+    "pos": "n.",
+    "level": "C2",
+    "domain": "philosophy",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "可靠性（逻辑）",
+    "meaningRu": "звучность",
+    "registerVariants": {
+      "B1": "Validity plus true premises.",
+      "B2": "In everyday use, it describes validity plus true premises.",
+      "C1": "In academic philosophy contexts, it denotes validity plus true premises.",
+      "C2": "Within philosophy discourse, it refers precisely to validity plus true premises."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines soundness as a central construct across empirical investigations.",
+        "zh": "核心语境：可靠性（逻辑）",
+        "ru": "Контекст: звучность",
+        "contextTag": "PHILOSOPHY · C2"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "argument soundness",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "check soundness",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "validity and soundness",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "This is very soundness so we should know it.",
+        "correctForm": "This concept is soundness.",
+        "explanationZh": "避免口语松散句式，学术表达直接陈述概念",
+        "explanationRu": "避免口语松散句式，学术表达直接陈述概念"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/philosophy__soundness.mp3"
+  },
+  {
+    "id": "c2::modus ponens",
+    "headword": "modus ponens",
+    "ipa": "/ˌməʊdəs ˈpəʊnenz/",
+    "pos": "n.",
+    "level": "C2",
+    "domain": "philosophy",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "肯定前件",
+    "meaningRu": "modus ponens",
+    "registerVariants": {
+      "B1": "If p then q; p; therefore q.",
+      "B2": "In everyday use, it describes if p then q; p; therefore q.",
+      "C1": "In academic philosophy contexts, it denotes if p then q; p; therefore q.",
+      "C2": "Within philosophy discourse, it refers precisely to if p then q; p; therefore q."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines modus ponens as a central construct across empirical investigations.",
+        "zh": "核心语境：肯定前件",
+        "ru": "Контекст: modus ponens",
+        "contextTag": "PHILOSOPHY · C2"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "apply modus ponens",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "modus ponens rule",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "affirm by modus ponens",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "ruslish",
+        "wrongForm": "this allows to understand modus ponens",
+        "correctForm": "this enables us to understand modus ponens",
+        "explanationZh": "allow/enable 后接宾语 + to do",
+        "explanationRu": "allow/enable 后接宾语 + to do"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/philosophy__modus-ponens.mp3"
+  },
+  {
+    "id": "phy-asymptotic",
+    "headword": "asymptotic",
+    "ipa": "/ˌæsɪmpˈtɒtɪk/",
+    "pos": "adj.",
+    "level": "C2",
+    "domain": "physics",
+    "subdomain": "Calculus & Analysis",
+    "meaningZh": "渐近的（无限趋近某一极限曲线或数值但永不相交/重合）",
+    "meaningRu": "асимптотический (бесконечно приближающийся к пределу, не достигая его)",
+    "registerVariants": {
+      "B1": "getting endlessly closer",
+      "B2": "approaching a fixed limit",
+      "C1": "asymptotic convergence",
+      "C2": "asymptotic stability in dynamical systems"
+    },
+    "examples": [
+      {
+        "en": "Algorithmic error exhibits asymptotic decay as the training sample size approaches infinity.",
+        "zh": "随着训练样本量趋于无穷，算法误差呈现渐近衰减特性。",
+        "ru": "Ошибка алгоритма демонстрирует асимптотическое затухание при росте объёма выборки.",
+        "contextTag": "Applied Mathematics"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "asymptotic behavior",
+        "zh": "渐近行为",
+        "ru": "асимптотическое поведение"
+      },
+      {
+        "phrase": "asymptotic bound",
+        "zh": "渐近界",
+        "ru": "асимптотическая оценка"
+      }
+    ],
+    "wordFamily": {
+      "noun": "asymptote",
+      "adj": "asymptotic",
+      "adv": "asymptotically"
+    },
+    "audioPath": "/audio/physics__asymptotic.mp3"
+  },
+  {
+    "id": "phy-stochastic",
+    "headword": "stochastic",
+    "ipa": "/stəˈkæstɪk/",
+    "pos": "adj.",
+    "level": "C2",
+    "domain": "physics",
+    "subdomain": "Probability & Statistics",
+    "meaningZh": "随机过程的（具有概率分布特征、可统计分析但不可精确单次预测的）",
+    "meaningRu": "стохастический (вероятностный, подчиняющийся статистическим законам)",
+    "registerVariants": {
+      "B1": "random",
+      "B2": "probabilistic",
+      "C1": "stochastic process",
+      "C2": "stochastic differential modeling"
+    },
+    "examples": [
+      {
+        "en": "Financial volatility and Brownian motion are both modeled as continuous-time stochastic processes.",
+        "zh": "金融波动率与布朗运动均被建模为连续时间随机过程。",
+        "ru": "Финансовая волатильность и броуновское движение моделируются как непрерывные стохастические процессы.",
+        "contextTag": "Statistics & Physics"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "stochastic resonance",
+        "zh": "随机共振",
+        "ru": "стохастический резонанс"
+      },
+      {
+        "phrase": "stochastic gradient",
+        "zh": "随机梯度",
+        "ru": "стохастический градиент"
+      }
+    ],
+    "wordFamily": {
+      "adj": "stochastic",
+      "adv": "stochastically"
+    },
+    "audioPath": "/audio/physics__stochastic.mp3"
+  },
+  {
+    "id": "phy-orthogonal",
+    "headword": "orthogonal",
+    "ipa": "/ɔːrˈθɒɡənəl/",
+    "pos": "adj.",
+    "level": "C2",
+    "domain": "physics",
+    "subdomain": "Linear Algebra",
+    "meaningZh": "正交的；统计上彼此独立、互不相关的",
+    "meaningRu": "ортогональный (перпендикулярный; статистически независимый)",
+    "registerVariants": {
+      "B1": "at right angles / unrelated",
+      "B2": "perpendicular or independent",
+      "C1": "orthogonal dimensions",
+      "C2": "mutually orthogonal eigenvectors"
+    },
+    "examples": [
+      {
+        "en": "Factor analysis rotates personality dimensions to ensure that core traits remain statistically orthogonal.",
+        "zh": "因素分析通过旋转人格维度以确保核心特质在统计上保持正交独立。",
+        "ru": "Факторный анализ вращает оси черт личности, чтобы базовые факторы оставались статистически ортогональными.",
+        "contextTag": "Linear Algebra & Psychometrics"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "orthogonal basis",
+        "zh": "正交基",
+        "ru": "ортогональный базис"
+      },
+      {
+        "phrase": "orthogonal to the issue",
+        "zh": "与该问题正交无关",
+        "ru": "ортогонален данной проблеме"
+      }
+    ],
+    "wordFamily": {
+      "noun": "orthogonality",
+      "adj": "orthogonal",
+      "adv": "orthogonally"
+    },
+    "audioPath": "/audio/physics__orthogonal.mp3"
+  },
+  {
+    "id": "phy-eigenvalue",
+    "headword": "eigenvalue",
+    "ipa": "/ˈaɪɡənˌvæljuː/",
+    "pos": "n.",
+    "level": "C2",
+    "domain": "physics",
+    "subdomain": "Linear Algebra & Quantum",
+    "meaningZh": "特征值（线性变换下特征向量伸缩的比例因子，亦用于量子观测量）",
+    "meaningRu": "собственное значение (коэффициент растяжения собственного вектора; спектр оператора)",
+    "registerVariants": {
+      "B1": "scaling factor of a matrix",
+      "B2": "characteristic root",
+      "C1": "principal eigenvalue",
+      "C2": "Hamiltonian energy eigenvalue"
+    },
+    "examples": [
+      {
+        "en": "Principal component analysis ranks latent variables according to the magnitude of their eigenvalues.",
+        "zh": "主成分分析依据特征值的大小对潜在变量进行排序。",
+        "ru": "Метод главных компонент ранжирует латентные факторы по величине их собственных значений.",
+        "contextTag": "Linear Algebra"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "eigenvalue decomposition",
+        "zh": "特征值分解",
+        "ru": "спектральное разложение"
+      }
+    ],
+    "wordFamily": {
+      "noun": "eigenvector"
+    },
+    "audioPath": "/audio/physics__eigenvalue.mp3"
+  },
+  {
+    "id": "phy-isotropic",
+    "headword": "isotropic",
+    "ipa": "/ˌaɪsəˈtrɒpɪk/",
+    "pos": "adj.",
+    "level": "C2",
+    "domain": "physics",
+    "subdomain": "Materials & Cosmology",
+    "meaningZh": "各向同性的（在所有空间方向上物理性质完全相同的）",
+    "meaningRu": "изотропный (обладающий одинаковыми физическими свойствами во всех направлениях)",
+    "registerVariants": {
+      "B1": "the same in every direction",
+      "B2": "directionally uniform",
+      "C1": "isotropic medium",
+      "C2": "homogeneous and isotropic cosmological principle"
+    },
+    "examples": [
+      {
+        "en": "Optical glass such as BK7 is manufactured to be optically isotropic, avoiding birefringence.",
+        "zh": "诸如 BK7 的光学玻璃经过精密工艺制成各向同性介质，以避免双折射现象。",
+        "ru": "Оптическое стекло BK7 изготавливается изотропным, чтобы исключить двойное лучепреломление.",
+        "contextTag": "Optics & Physics"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "isotropic radiation",
+        "zh": "各向同性辐射",
+        "ru": "изотропное излучение"
+      }
+    ],
+    "wordFamily": {
+      "noun": "isotropy",
+      "adj": "isotropic",
+      "adj2": "anisotropic"
+    },
+    "audioPath": "/audio/physics__isotropic.mp3"
+  },
+  {
+    "id": "phy-quantum-decoherence",
+    "headword": "quantum decoherence",
+    "ipa": "/ˈkwɒntəm ˌdiːkoʊˈhɪərəns/",
+    "pos": "n. phr.",
+    "level": "C2",
+    "domain": "physics",
+    "subdomain": "Quantum Physics",
+    "meaningZh": "量子退相干（量子系统因与环境相互作用而丧失相干叠加性的过程）",
+    "meaningRu": "квантовая декогеренция",
+    "registerVariants": {
+      "B1": "loss of quantum state",
+      "B2": "quantum decoherence",
+      "C1": "quantum decoherence (academic register)",
+      "C2": "environment-induced quantum decoherence"
+    },
+    "examples": [
+      {
+        "en": "Cryogenic shielding slows quantum decoherence inside superconducting processors.",
+        "zh": "极低温屏蔽可延缓超导量子处理器内部的量子退相干过程。",
+        "ru": "Криогенное экранирование замедляет квантовую декогеренцию процессоров.",
+        "contextTag": "Quantum Physics"
+      }
+    ],
+    "collocations": [],
+    "audioPath": "/audio/physics__quantum-decoherence.mp3"
+  },
+  {
+    "id": "c2::fermion",
+    "headword": "fermion",
+    "ipa": "/ˈfɜːmiɒn/",
+    "pos": "n.",
+    "level": "C2",
+    "domain": "physics",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "费米子",
+    "meaningRu": "фермион",
+    "registerVariants": {
+      "B1": "Matter particle with half-integer spin.",
+      "B2": "In everyday use, it describes matter particle with half-integer spin.",
+      "C1": "In academic physics contexts, it denotes matter particle with half-integer spin.",
+      "C2": "Within physics discourse, it refers precisely to matter particle with half-integer spin."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines fermion as a central construct across empirical investigations.",
+        "zh": "核心语境：费米子",
+        "ru": "Контекст: фермион",
+        "contextTag": "PHYSICS · C2"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "fermion statistics",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "fermions and bosons",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "elementary fermion",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "He is a fermion man.",
+        "correctForm": "The data show a fermion pattern.",
+        "explanationZh": "fermion 为抽象概念，不可直接修饰人",
+        "explanationRu": "fermion 为抽象概念，不可直接修饰人"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/physics__fermion.mp3"
+  }
+]

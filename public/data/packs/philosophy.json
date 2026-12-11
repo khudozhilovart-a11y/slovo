@@ -1,0 +1,2170 @@
+[
+  {
+    "id": "phi-epistemology",
+    "headword": "epistemology",
+    "ipa": "/ɪˌpɪstəˈmɒlədʒi/",
+    "pos": "n.",
+    "level": "C2",
+    "domain": "philosophy",
+    "subdomain": "Epistemology",
+    "meaningZh": "认识论（研究知识的本质、来源、证成标准与认知边界的哲学分支）",
+    "meaningRu": "эпистемология (раздел философии о природе, источниках и границах знания)",
+    "registerVariants": {
+      "B1": "study of how we know things",
+      "B2": "theory of knowledge",
+      "C1": "epistemology",
+      "C2": "social and naturalized epistemology"
+    },
+    "examples": [
+      {
+        "en": "Algorithmic curation raises urgent questions in social epistemology about epistemic trust and bias.",
+        "zh": "算法推荐在社会认识论领域引发了关于认识信任与偏见的紧迫追问。",
+        "ru": "Алгоритмическая выдача ставит перед социальной эпистемологией острые вопросы о доверии к знанию.",
+        "contextTag": "Philosophy of Technology"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "epistemic humility",
+        "zh": "认知谦逊",
+        "ru": "эпистемическая скромность"
+      },
+      {
+        "phrase": "epistemological framework",
+        "zh": "认识论框架",
+        "ru": "эпистемологическая рамка"
+      }
+    ],
+    "wordFamily": {
+      "noun": "epistemology",
+      "adj": "epistemological"
+    },
+    "audioPath": "/audio/philosophy__epistemology.mp3"
+  },
+  {
+    "id": "phi-falsifiability",
+    "headword": "falsifiability",
+    "ipa": "/ˌfɔːlsɪfaɪəˈbɪləti/",
+    "pos": "n.",
+    "level": "C2",
+    "domain": "philosophy",
+    "subdomain": "Philosophy of Science",
+    "meaningZh": "可证伪性（波普尔提出的科学与非科学划界标准：理论须能被经验反驳）",
+    "meaningRu": "фальсифицируемость (критерий Поппера: принципиальная опровержимость научной теории)",
+    "registerVariants": {
+      "B1": "being able to prove wrong",
+      "B2": "testable against evidence",
+      "C1": "empirical falsifiability",
+      "C2": "Popperian falsifiability criterion"
+    },
+    "examples": [
+      {
+        "en": "Popper argued that genuine scientific hypotheses must risk falsifiability through clear empirical predictions.",
+        "zh": "波普尔主张，真正的科学假说必须通过明确的经验预测承担被证伪的风险。",
+        "ru": "Поппер утверждал, что подлинная научная гипотеза должна допускать фальсифицируемость через проверяемые прогнозы.",
+        "contextTag": "Philosophy of Science"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "criterion of falsifiability",
+        "zh": "可证伪性标准",
+        "ru": "критерий фальсифицируемости"
+      }
+    ],
+    "wordFamily": {
+      "verb": "falsify",
+      "noun": "falsifiability",
+      "adj": "falsifiable"
+    },
+    "audioPath": "/audio/philosophy__falsifiability.mp3"
+  },
+  {
+    "id": "phi-empiricism",
+    "headword": "empiricism",
+    "ipa": "/ɪmˈpɪrɪsɪzəm/",
+    "pos": "n.",
+    "level": "C1",
+    "domain": "philosophy",
+    "subdomain": "Epistemology",
+    "meaningZh": "经验主义（主张知识主要源自感官观察与实证实验的哲学立场）",
+    "meaningRu": "эмпиризм (учение о том, что знание опирается прежде всего на чувственный опыт)",
+    "registerVariants": {
+      "B1": "learning from observation",
+      "B2": "evidence-based inquiry",
+      "C1": "methodological empiricism",
+      "C2": "logical empiricism"
+    },
+    "examples": [
+      {
+        "en": "Modern experimental psychology merges rigorous empiricism with mathematical modeling of latent states.",
+        "zh": "现代实验心理学将严谨的经验主义与潜在心理状态的数学建模融为一体。",
+        "ru": "Современная экспериментальная психология соединяет строгий эмпиризм с математическим моделированием.",
+        "contextTag": "Philosophy & Psychology"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "empirical evidence",
+        "zh": "实证证据",
+        "ru": "эмпирические данные"
+      }
+    ],
+    "wordFamily": {
+      "noun": "empiricism",
+      "adj": "empirical",
+      "adv": "empirically"
+    },
+    "audioPath": "/audio/philosophy__empiricism.mp3"
+  },
+  {
+    "id": "phi-utilitarianism",
+    "headword": "utilitarianism",
+    "ipa": "/juːˌtɪlɪˈteəriənɪzəm/",
+    "pos": "n.",
+    "level": "C1",
+    "domain": "philosophy",
+    "subdomain": "Ethics",
+    "meaningZh": "功利主义（以最大化整体福祉/效用作为道德判断最高准则的伦理学派）",
+    "meaningRu": "утилитаризм (этическая теория, оценивающая поступки по максимизации общего блага)",
+    "registerVariants": {
+      "B1": "greatest good for the most people",
+      "B2": "outcome-based ethics",
+      "C1": "classical utilitarianism",
+      "C2": "rule versus act utilitarianism"
+    },
+    "examples": [
+      {
+        "en": "Public health triage often exposes tensions between utilitarianism and individual rights-based ethics.",
+        "zh": "公共卫生分诊往往凸显功利主义与个体权利伦理之间的张力。",
+        "ru": "Сортировка в здравоохранении часто обнажает конфликт между утилитаризмом и этикой прав личности.",
+        "contextTag": "Applied Ethics"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "utilitarian calculus",
+        "zh": "功利计算",
+        "ru": "утилитаристский расчёт"
+      }
+    ],
+    "wordFamily": {
+      "noun": "utility",
+      "adj": "utilitarian"
+    },
+    "audioPath": "/audio/philosophy__utilitarianism.mp3"
+  },
+  {
+    "id": "phi-categorical-imperative",
+    "headword": "categorical imperative",
+    "ipa": "/ˌkætəˈɡɒrɪkəl ɪmˈperətɪv/",
+    "pos": "n. phr.",
+    "level": "C2",
+    "domain": "philosophy",
+    "subdomain": "Ethics",
+    "meaningZh": "绝对命令（康德伦理学核心：无条件适用于所有理性存在者的普遍道德律）",
+    "meaningRu": "категорический императив (безусловный всеобщий нравственный закон по Канту)",
+    "registerVariants": {
+      "B1": "universal moral rule",
+      "B2": "unconditional moral duty",
+      "C1": "Kantian categorical imperative",
+      "C2": "universalizability under the categorical imperative"
+    },
+    "examples": [
+      {
+        "en": "Kant’s categorical imperative forbids treating human beings merely as instruments for external ends.",
+        "zh": "康德的绝对命令禁止仅将人视作实现外部目的的工具。",
+        "ru": "Категорический императив Канта запрещает относиться к человеку лишь как к средству.",
+        "contextTag": "Deontological Ethics"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "moral imperative",
+        "zh": "道德律令",
+        "ru": "нравственный императив"
+      }
+    ],
+    "wordFamily": {
+      "adj": "categorical",
+      "noun": "imperative"
+    },
+    "audioPath": "/audio/philosophy__categorical-imperative.mp3"
+  },
+  {
+    "id": "phi-qualia",
+    "headword": "qualia",
+    "ipa": "/ˈkwɑːliə/",
+    "pos": "n. (pl.)",
+    "level": "C2",
+    "domain": "philosophy",
+    "subdomain": "Philosophy of Mind",
+    "meaningZh": "感受质（主观意识体验的直接质性特征，如“看到红色的感受”）",
+    "meaningRu": "квалиа (субъективные чувственные качества сознательного опыта)",
+    "registerVariants": {
+      "B1": "personal inner feelings",
+      "B2": "subjective sensory experience",
+      "C1": "phenomenal qualia",
+      "C2": "irreducible phenomenal qualia"
+    },
+    "examples": [
+      {
+        "en": "Philosophers of mind debate whether purely computational models can ever account for subjective qualia.",
+        "zh": "心灵哲学家争论纯计算模型是否终有一天能解释主观感受质。",
+        "ru": "Философы сознания спорят, способны ли чисто вычислительные модели объяснить субъективные квалиа.",
+        "contextTag": "Philosophy of Mind"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "phenomenal consciousness",
+        "zh": "现象意识",
+        "ru": "феноменальное сознание"
+      }
+    ],
+    "wordFamily": {
+      "noun": "quale"
+    },
+    "audioPath": "/audio/philosophy__qualia.mp3"
+  },
+  {
+    "id": "phi-determinism",
+    "headword": "determinism",
+    "ipa": "/dɪˈtɜːrmɪnɪzəm/",
+    "pos": "n.",
+    "level": "C1",
+    "domain": "philosophy",
+    "subdomain": "Metaphysics & Logic",
+    "meaningZh": "决定论（主张一切事件包括人类选择皆由先在因果律必然决定的观点）",
+    "meaningRu": "детерминизм (концепция причинной обусловленности всех событий и выборов)",
+    "registerVariants": {
+      "B1": "fixed cause and effect",
+      "B2": "causal inevitability",
+      "C1": "causal determinism",
+      "C2": "hard determinism versus compatibilism"
+    },
+    "examples": [
+      {
+        "en": "Neuroscience findings on preparatory brain potentials have reignited debates over determinism and agency.",
+        "zh": "神经科学关于准备电位的发现重新点燃了决定论与主体能动性之争。",
+        "ru": "Открытия нейронауки о потенциалах готовности вновь обострили спор о детерминизме и свободе воли.",
+        "contextTag": "Mind & Agency"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "technological determinism",
+        "zh": "技术决定论",
+        "ru": "технологический детерминизм"
+      }
+    ],
+    "wordFamily": {
+      "verb": "determine",
+      "noun": "determinism",
+      "adj": "deterministic"
+    },
+    "audioPath": "/audio/philosophy__determinism.mp3"
+  },
+  {
+    "id": "phi-dialectics",
+    "headword": "dialectics",
+    "ipa": "/ˌdaɪəˈlektɪks/",
+    "pos": "n.",
+    "level": "C2",
+    "domain": "philosophy",
+    "subdomain": "Logic & Method",
+    "meaningZh": "辩证法（通过矛盾对立与综合扬弃逼近真理的推理与演变方法）",
+    "meaningRu": "диалектика (метод познания через разрешение противоречий и синтез)",
+    "registerVariants": {
+      "B1": "back-and-forth debate",
+      "B2": "reasoning through opposites",
+      "C1": "dialectical synthesis",
+      "C2": "Hegelian dialectics"
+    },
+    "examples": [
+      {
+        "en": "A dialectical approach balances rapid technological innovation against cultural preservation.",
+        "zh": "辩证视角在高速技术创新与文化传承保护之间寻求动态平衡。",
+        "ru": "Диалектический подход уравновешивает стремительные инновации и сохранение культурного наследия.",
+        "contextTag": "CET-6 Dual-Perspective Essay"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "dialectical tension",
+        "zh": "辩证张力",
+        "ru": "диалектическое напряжение"
+      }
+    ],
+    "wordFamily": {
+      "noun": "dialectics",
+      "adj": "dialectical",
+      "adv": "dialectically"
+    },
+    "audioPath": "/audio/philosophy__dialectics.mp3"
+  },
+  {
+    "id": "phi-ontology",
+    "headword": "ontology",
+    "ipa": "/ɒnˈtɒlədʒi/",
+    "pos": "n.",
+    "level": "C2",
+    "domain": "philosophy",
+    "subdomain": "Metaphysics",
+    "meaningZh": "本体论（探究“存在”之本质及实体分类的哲学分支）",
+    "meaningRu": "онтология (учение о бытии и структуре сущего)",
+    "registerVariants": {
+      "B1": "study of what exists",
+      "B2": "ontology",
+      "C1": "ontology (academic register)",
+      "C2": "social and computational ontology"
+    },
+    "examples": [
+      {
+        "en": "Computer scientists borrowed the term ontology to formalize structured knowledge graphs.",
+        "zh": "计算机科学家借用“本体论”一词来形式化结构化知识图谱。",
+        "ru": "Информатика заимствовала понятие онтологии для формализации графов знаний.",
+        "contextTag": "Metaphysics"
+      }
+    ],
+    "collocations": [],
+    "audioPath": "/audio/philosophy__ontology.mp3"
+  },
+  {
+    "id": "phi-hermeneutics",
+    "headword": "hermeneutics",
+    "ipa": "/ˌhɜːrməˈnjuːtɪks/",
+    "pos": "n.",
+    "level": "C2",
+    "domain": "philosophy",
+    "subdomain": "Philosophy of Language",
+    "meaningZh": "诠释学（文本理解、语境解读与意义生成的哲学方法论）",
+    "meaningRu": "герменевтика (теория и искусство толкования текстов)",
+    "registerVariants": {
+      "B1": "art of interpretation",
+      "B2": "hermeneutics",
+      "C1": "hermeneutics (academic register)",
+      "C2": "critical philosophical hermeneutics"
+    },
+    "examples": [
+      {
+        "en": "Legal scholars rely on hermeneutics to interpret constitutional principles across eras.",
+        "zh": "法学家依托诠释学跨越时代阐释宪法原则。",
+        "ru": "Юристы опираются на герменевтику при толковании норм в новых эпохах.",
+        "contextTag": "Philosophy of Language"
+      }
+    ],
+    "collocations": [],
+    "audioPath": "/audio/philosophy__hermeneutics.mp3"
+  },
+  {
+    "id": "phi-deontology",
+    "headword": "deontology",
+    "ipa": "/ˌdiːɒnˈtɒlədʒi/",
+    "pos": "n.",
+    "level": "C2",
+    "domain": "philosophy",
+    "subdomain": "Ethics",
+    "meaningZh": "义务论（依据行为本身是否合乎道德义务而非结果判断善恶）",
+    "meaningRu": "деонтология (этика долга)",
+    "registerVariants": {
+      "B1": "duty-based ethics",
+      "B2": "deontology",
+      "C1": "deontology (academic register)",
+      "C2": "Kantian deontology"
+    },
+    "examples": [
+      {
+        "en": "Medical privacy codes reflect deontology by safeguarding consent regardless of efficiency.",
+        "zh": "医疗隐私规范体现了义务论精神，无论效率如何皆须守护知情同意。",
+        "ru": "Кодексы медицинской тайны отражают деонтологию, защищая согласие пациента.",
+        "contextTag": "Ethics"
+      }
+    ],
+    "collocations": [],
+    "audioPath": "/audio/philosophy__deontology.mp3"
+  },
+  {
+    "id": "phi-phenomenology",
+    "headword": "phenomenology",
+    "ipa": "/fəˌnɒmɪˈnɒlədʒi/",
+    "pos": "n.",
+    "level": "C2",
+    "domain": "philosophy",
+    "subdomain": "Philosophy of Mind",
+    "meaningZh": "现象学（从第一人称视角严格描述意识体验结构的哲学传统）",
+    "meaningRu": "феноменология (исследование структур сознательного опыта)",
+    "registerVariants": {
+      "B1": "study of lived experience",
+      "B2": "phenomenology",
+      "C1": "phenomenology (academic register)",
+      "C2": "Husserlian phenomenology"
+    },
+    "examples": [
+      {
+        "en": "Clinical phenomenology captures how patients subjectively experience time during depression.",
+        "zh": "临床现象学刻画患者在抑郁状态下对时间流逝的主观体验。",
+        "ru": "Клиническая феноменология описывает субъективное переживание времени.",
+        "contextTag": "Philosophy of Mind"
+      }
+    ],
+    "collocations": [],
+    "audioPath": "/audio/philosophy__phenomenology.mp3"
+  },
+  {
+    "id": "phi-fallacy",
+    "headword": "fallacy",
+    "ipa": "/ˈfæləsi/",
+    "pos": "n.",
+    "level": "C1",
+    "domain": "philosophy",
+    "subdomain": "Logic",
+    "meaningZh": "逻辑谬误（看似合理但推理结构无效的论证缺陷）",
+    "meaningRu": "логическая ошибка, софизм",
+    "registerVariants": {
+      "B1": "broken logic",
+      "B2": "fallacy",
+      "C1": "fallacy (academic register)",
+      "C2": "informal ad hominem fallacy"
+    },
+    "examples": [
+      {
+        "en": "Identifying the straw-man fallacy sharpens analytical precision in CET-6 reading.",
+        "zh": "识别稻草人谬误能敏锐提升六级阅读的逻辑判别力。",
+        "ru": "Распознавание логических ошибок повышает точность анализа в CET-6.",
+        "contextTag": "Logic"
+      }
+    ],
+    "collocations": [],
+    "audioPath": "/audio/philosophy__fallacy.mp3"
+  },
+  {
+    "id": "b2::stoicism",
+    "headword": "stoicism",
+    "ipa": "/ˈstəʊɪsɪzəm/",
+    "pos": "n.",
+    "level": "B2",
+    "domain": "philosophy",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "斯多葛主义",
+    "meaningRu": "стоицизм",
+    "registerVariants": {
+      "B1": "Endurance without complaint.",
+      "B2": "In everyday use, it describes endurance without complaint.",
+      "C1": "In academic philosophy contexts, it denotes endurance without complaint.",
+      "C2": "Within philosophy discourse, it refers precisely to endurance without complaint."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines stoicism as a central construct across empirical investigations.",
+        "zh": "核心语境：斯多葛主义",
+        "ru": "Контекст: стоицизм",
+        "contextTag": "PHILOSOPHY · B2"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "stoic philosophy",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "practice stoicism",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "modern stoicism",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "ruslish",
+        "wrongForm": "it is very stoicism important",
+        "correctForm": "it is of stoicism importance",
+        "explanationZh": "正式语体用 of + 名词结构",
+        "explanationRu": "正式语体用 of + 名词结构"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/philosophy__stoicism.mp3"
+  },
+  {
+    "id": "b2::thought experiment",
+    "headword": "thought experiment",
+    "ipa": "/θɔːt ɪkˈsperɪmənt/",
+    "pos": "n.",
+    "level": "B2",
+    "domain": "philosophy",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "思想实验",
+    "meaningRu": "мысленный эксперимент",
+    "registerVariants": {
+      "B1": "Hypothetical scenario testing ideas.",
+      "B2": "In everyday use, it describes hypothetical scenario testing ideas.",
+      "C1": "In academic philosophy contexts, it denotes hypothetical scenario testing ideas.",
+      "C2": "Within philosophy discourse, it refers precisely to hypothetical scenario testing ideas."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines thought experiment as a central construct across empirical investigations.",
+        "zh": "核心语境：思想实验",
+        "ru": "Контекст: мысленный эксперимент",
+        "contextTag": "PHILOSOPHY · B2"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "famous thought experiment",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "run a thought experiment",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "thought experiment in ethics",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "The situation is more and more thought experiment.",
+        "correctForm": "The situation is becoming increasingly thought experiment.",
+        "explanationZh": "比较级渐进变化用 becoming increasingly，不用 more and more",
+        "explanationRu": "比较级渐进变化用 becoming increasingly，不用 more and more"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/philosophy__thought-experiment.mp3"
+  },
+  {
+    "id": "b2::straw man",
+    "headword": "straw man",
+    "ipa": "/strɔː mæn/",
+    "pos": "n.",
+    "level": "B2",
+    "domain": "philosophy",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "稻草人谬误",
+    "meaningRu": "чучело",
+    "registerVariants": {
+      "B1": "Misrepresenting an argument to attack it.",
+      "B2": "In everyday use, it describes misrepresenting an argument to attack it.",
+      "C1": "In academic philosophy contexts, it denotes misrepresenting an argument to attack it.",
+      "C2": "Within philosophy discourse, it refers precisely to misrepresenting an argument to attack it."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines straw man as a central construct across empirical investigations.",
+        "zh": "核心语境：稻草人谬误",
+        "ru": "Контекст: чучело",
+        "contextTag": "PHILOSOPHY · B2"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "straw man fallacy",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "attack a straw man",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "commit a straw man",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "ruslish",
+        "wrongForm": "in despite of straw man",
+        "correctForm": "despite straw man / in spite of straw man",
+        "explanationZh": "despite 不加 of，或固定用 in spite of",
+        "explanationRu": "despite 不加 of，或固定用 in spite of"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/philosophy__straw-man.mp3"
+  },
+  {
+    "id": "b2::false dilemma",
+    "headword": "false dilemma",
+    "ipa": "/fɔːls dɪˈlemə/",
+    "pos": "n.",
+    "level": "B2",
+    "domain": "philosophy",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "假两难",
+    "meaningRu": "ложная дилемма",
+    "registerVariants": {
+      "B1": "Presenting only two options.",
+      "B2": "In everyday use, it describes presenting only two options.",
+      "C1": "In academic philosophy contexts, it denotes presenting only two options.",
+      "C2": "Within philosophy discourse, it refers precisely to presenting only two options."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines false dilemma as a central construct across empirical investigations.",
+        "zh": "核心语境：假两难",
+        "ru": "Контекст: ложная дилемма",
+        "contextTag": "PHILOSOPHY · B2"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "false dilemma fallacy",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "commit a false dilemma",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "avoid false dilemmas",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "ruslish",
+        "wrongForm": "this allows to understand false dilemma",
+        "correctForm": "this enables us to understand false dilemma",
+        "explanationZh": "allow/enable 后接宾语 + to do",
+        "explanationRu": "allow/enable 后接宾语 + to do"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/philosophy__false-dilemma.mp3"
+  },
+  {
+    "id": "b2::trolley problem",
+    "headword": "trolley problem",
+    "ipa": "/ˈtrɒli ˈprɒbləm/",
+    "pos": "n.",
+    "level": "B2",
+    "domain": "philosophy",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "电车难题",
+    "meaningRu": "проблема вагонетки",
+    "registerVariants": {
+      "B1": "Ethical dilemma about sacrificing one to save many.",
+      "B2": "In everyday use, it describes ethical dilemma about sacrificing one to save many.",
+      "C1": "In academic philosophy contexts, it denotes ethical dilemma about sacrificing one to save many.",
+      "C2": "Within philosophy discourse, it refers precisely to ethical dilemma about sacrificing one to save many."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines trolley problem as a central construct across empirical investigations.",
+        "zh": "核心语境：电车难题",
+        "ru": "Контекст: проблема вагонетки",
+        "contextTag": "PHILOSOPHY · B2"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "the trolley problem",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "trolley problem variant",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "solve the trolley problem",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "The situation is more and more trolley problem.",
+        "correctForm": "The situation is becoming increasingly trolley problem.",
+        "explanationZh": "比较级渐进变化用 becoming increasingly，不用 more and more",
+        "explanationRu": "比较级渐进变化用 becoming increasingly，不用 more and more"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/philosophy__trolley-problem.mp3"
+  },
+  {
+    "id": "philosophy::a priori",
+    "headword": "a priori",
+    "ipa": "/ˌeɪ praɪˈɔːraɪ/",
+    "pos": "n.",
+    "level": "C1",
+    "domain": "philosophy",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "先验的；不依赖经验即可知的",
+    "meaningRu": "априорный; познаваемый независимо от опыта",
+    "registerVariants": {
+      "B1": "known before or without needing experience",
+      "B2": "knowable independently of empirical observation",
+      "C1": "justifiable without recourse to experience, as opposed to a posteriori knowledge",
+      "C2": "epistemic warrant obtained independently of sensory evidence, grounding necessity and universality in judgments"
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines a priori as a central construct across empirical investigations.",
+        "zh": "核心语境：先验的；不依赖经验即可知的",
+        "ru": "Контекст: априорный; познаваемый независимо от опыта",
+        "contextTag": "PHILOSOPHY · C1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "a priori knowledge",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "a priori vs a posteriori",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "reason a priori",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "a priori justification",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "ruslish",
+        "wrongForm": "a priori facts of the world",
+        "correctForm": "a priori truths",
+        "explanationZh": "固定搭配为 a priori knowledge/truths，非经验事实",
+        "explanationRu": "固定搭配为 a priori knowledge/truths，非经验事实"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/philosophy__a-priori.mp3"
+  },
+  {
+    "id": "philosophy::moral relativism",
+    "headword": "moral relativism",
+    "ipa": "/ˈmɒrəl ˈrelətɪvɪzəm/",
+    "pos": "n.",
+    "level": "C1",
+    "domain": "philosophy",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "道德相对主义；道德判断随文化/立场而变，无绝对标准",
+    "meaningRu": "моральный релятивизм; мысль, что моральные оценки зависят от культуры и не абсолютны",
+    "registerVariants": {
+      "B1": "the idea that what's right or wrong depends on your culture or beliefs",
+      "B2": "the view that moral judgments are valid only relative to a culture or framework",
+      "C1": "the metaethical thesis that moral truth is not absolute but indexed to social or individual standpoints",
+      "C2": "a metaethical position denying mind-independent moral facts, grounding normativity in culturally or subjectively indexed frameworks"
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines moral relativism as a central construct across empirical investigations.",
+        "zh": "核心语境：道德相对主义；道德判断随文化/立场而变，无绝对标准",
+        "ru": "Контекст: моральный релятивизм; мысль, что моральные оценки зависят от культуры и не абсолютны",
+        "contextTag": "PHILOSOPHY · C1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "defend moral relativism",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "moral relativism and tolerance",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "challenge moral relativism",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "descriptive vs normative relativism",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "Moral relativism means there is no right or wrong.",
+        "correctForm": "Moral relativism denies that moral judgments hold universally.",
+        "explanationZh": "相对主义否认普遍性，不等于否认一切对错",
+        "explanationRu": "相对主义否认普遍性，不等于否认一切对错"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/philosophy__moral-relativism.mp3"
+  },
+  {
+    "id": "philosophy::dialectic",
+    "headword": "dialectic",
+    "ipa": "/ˌdaɪəˈlektɪk/",
+    "pos": "n.",
+    "level": "C1",
+    "domain": "philosophy",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "辩证法；经对立观点的冲突与扬弃推进思想",
+    "meaningRu": "диалектика; развитие мысли через столкновение противоположностей",
+    "registerVariants": {
+      "B1": "discussion through opposing views to reach a better answer",
+      "B2": "a method of reasoning through the conflict and reconciliation of opposing ideas",
+      "C1": "a mode of inquiry progressing through thesis, antithesis, and their synthetic resolution",
+      "C2": "the systematic logic of contradiction, whereby conceptual oppositions are aufgehoben in progressively richer syntheses"
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines dialectic as a central construct across empirical investigations.",
+        "zh": "核心语境：辩证法；经对立观点的冲突与扬弃推进思想",
+        "ru": "Контекст: диалектика; развитие мысли через столкновение противоположностей",
+        "contextTag": "PHILOSOPHY · C1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "Hegelian dialectic",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "dialectic of master and slave",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "engage in dialectic",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "dialectic method in Plato",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "They made dialectic about the issue.",
+        "correctForm": "They engaged in dialectic about the issue.",
+        "explanationZh": "“进行辩证讨论”固定用 engage in dialectic",
+        "explanationRu": "“进行辩证讨论”固定用 engage in dialectic"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/philosophy__dialectic.mp3"
+  },
+  {
+    "id": "c1::metaphysics",
+    "headword": "metaphysics",
+    "ipa": "/ˌmetəˈfɪzɪks/",
+    "pos": "n.",
+    "level": "C1",
+    "domain": "philosophy",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "形而上学",
+    "meaningRu": "метафизика",
+    "registerVariants": {
+      "B1": "Inquiry into the nature of reality.",
+      "B2": "In everyday use, it describes inquiry into the nature of reality.",
+      "C1": "In academic philosophy contexts, it denotes inquiry into the nature of reality.",
+      "C2": "Within philosophy discourse, it refers precisely to inquiry into the nature of reality."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines metaphysics as a central construct across empirical investigations.",
+        "zh": "核心语境：形而上学",
+        "ru": "Контекст: метафизика",
+        "contextTag": "PHILOSOPHY · C1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "metaphysical question",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "first metaphysics",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "metaphysics of mind",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "ruslish",
+        "wrongForm": "in despite of metaphysics",
+        "correctForm": "despite metaphysics / in spite of metaphysics",
+        "explanationZh": "despite 不加 of，或固定用 in spite of",
+        "explanationRu": "despite 不加 of，或固定用 in spite of"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/philosophy__metaphysics.mp3"
+  },
+  {
+    "id": "c1::rationalism",
+    "headword": "rationalism",
+    "ipa": "/ˈræʃnəlɪzəm/",
+    "pos": "n.",
+    "level": "C1",
+    "domain": "philosophy",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "理性主义",
+    "meaningRu": "рационализм",
+    "registerVariants": {
+      "B1": "Knowledge through reason.",
+      "B2": "In everyday use, it describes knowledge through reason.",
+      "C1": "In academic philosophy contexts, it denotes knowledge through reason.",
+      "C2": "Within philosophy discourse, it refers precisely to knowledge through reason."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines rationalism as a central construct across empirical investigations.",
+        "zh": "核心语境：理性主义",
+        "ru": "Контекст: рационализм",
+        "contextTag": "PHILOSOPHY · C1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "continental rationalism",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "rationalism vs empiricism",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "descartes rationalism",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "This is very rationalism so we should know it.",
+        "correctForm": "This concept is rationalism.",
+        "explanationZh": "避免口语松散句式，学术表达直接陈述概念",
+        "explanationRu": "避免口语松散句式，学术表达直接陈述概念"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/philosophy__rationalism.mp3"
+  },
+  {
+    "id": "c1::skepticism",
+    "headword": "skepticism",
+    "ipa": "/ˈskeptɪsɪzəm/",
+    "pos": "n.",
+    "level": "C1",
+    "domain": "philosophy",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "怀疑论",
+    "meaningRu": "скептицизм",
+    "registerVariants": {
+      "B1": "Doubting claims to knowledge.",
+      "B2": "In everyday use, it describes doubting claims to knowledge.",
+      "C1": "In academic philosophy contexts, it denotes doubting claims to knowledge.",
+      "C2": "Within philosophy discourse, it refers precisely to doubting claims to knowledge."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines skepticism as a central construct across empirical investigations.",
+        "zh": "核心语境：怀疑论",
+        "ru": "Контекст: скептицизм",
+        "contextTag": "PHILOSOPHY · C1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "philosophical skepticism",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "radical skepticism",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "methodological skepticism",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "ruslish",
+        "wrongForm": "this allows to understand skepticism",
+        "correctForm": "this enables us to understand skepticism",
+        "explanationZh": "allow/enable 后接宾语 + to do",
+        "explanationRu": "allow/enable 后接宾语 + to do"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/philosophy__skepticism.mp3"
+  },
+  {
+    "id": "c1::nihilism",
+    "headword": "nihilism",
+    "ipa": "/ˈnaɪɪlɪzəm/",
+    "pos": "n.",
+    "level": "C1",
+    "domain": "philosophy",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "虚无主义",
+    "meaningRu": "нигилизм",
+    "registerVariants": {
+      "B1": "Rejection of meaning and values.",
+      "B2": "In everyday use, it describes rejection of meaning and values.",
+      "C1": "In academic philosophy contexts, it denotes rejection of meaning and values.",
+      "C2": "Within philosophy discourse, it refers precisely to rejection of meaning and values."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines nihilism as a central construct across empirical investigations.",
+        "zh": "核心语境：虚无主义",
+        "ru": "Контекст: нигилизм",
+        "contextTag": "PHILOSOPHY · C1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "moral nihilism",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "nihilism about values",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "existential nihilism",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "The situation is more and more nihilism.",
+        "correctForm": "The situation is becoming increasingly nihilism.",
+        "explanationZh": "比较级渐进变化用 becoming increasingly，不用 more and more",
+        "explanationRu": "比较级渐进变化用 becoming increasingly，不用 more and more"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/philosophy__nihilism.mp3"
+  },
+  {
+    "id": "c1::existentialism",
+    "headword": "existentialism",
+    "ipa": "/ˌeɡzɪˈstenʃəlɪzəm/",
+    "pos": "n.",
+    "level": "C1",
+    "domain": "philosophy",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "存在主义",
+    "meaningRu": "экзистенциализм",
+    "registerVariants": {
+      "B1": "Philosophy of freedom and authentic existence.",
+      "B2": "In everyday use, it describes philosophy of freedom and authentic existence.",
+      "C1": "In academic philosophy contexts, it denotes philosophy of freedom and authentic existence.",
+      "C2": "Within philosophy discourse, it refers precisely to philosophy of freedom and authentic existence."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines existentialism as a central construct across empirical investigations.",
+        "zh": "核心语境：存在主义",
+        "ru": "Контекст: экзистенциализм",
+        "contextTag": "PHILOSOPHY · C1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "sartre existentialism",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "existentialist angst",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "existentialism and absurdity",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "He is a existentialism man.",
+        "correctForm": "The data show a existentialism pattern.",
+        "explanationZh": "existentialism 为抽象概念，不可直接修饰人",
+        "explanationRu": "existentialism 为抽象概念，不可直接修饰人"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/philosophy__existentialism.mp3"
+  },
+  {
+    "id": "c1::consequentialism",
+    "headword": "consequentialism",
+    "ipa": "/ˌkɒnsɪˈkwenʃəlɪzəm/",
+    "pos": "n.",
+    "level": "C1",
+    "domain": "philosophy",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "后果主义",
+    "meaningRu": "консеквенциализм",
+    "registerVariants": {
+      "B1": "Ethics judged by outcomes.",
+      "B2": "In everyday use, it describes ethics judged by outcomes.",
+      "C1": "In academic philosophy contexts, it denotes ethics judged by outcomes.",
+      "C2": "Within philosophy discourse, it refers precisely to ethics judged by outcomes."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines consequentialism as a central construct across empirical investigations.",
+        "zh": "核心语境：后果主义",
+        "ru": "Контекст: консеквенциализм",
+        "contextTag": "PHILOSOPHY · C1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "act consequentialism",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "rule consequentialism",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "consequentialist reasoning",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "This is very consequentialism so we should know it.",
+        "correctForm": "This concept is consequentialism.",
+        "explanationZh": "避免口语松散句式，学术表达直接陈述概念",
+        "explanationRu": "避免口语松散句式，学术表达直接陈述概念"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/philosophy__consequentialism.mp3"
+  },
+  {
+    "id": "c1::virtue ethics",
+    "headword": "virtue ethics",
+    "ipa": "/ˈvɜːtʃuː ˈeθɪks/",
+    "pos": "n.",
+    "level": "C1",
+    "domain": "philosophy",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "德性伦理学",
+    "meaningRu": "этика добродетели",
+    "registerVariants": {
+      "B1": "Ethics centered on character.",
+      "B2": "In everyday use, it describes ethics centered on character.",
+      "C1": "In academic philosophy contexts, it denotes ethics centered on character.",
+      "C2": "Within philosophy discourse, it refers precisely to ethics centered on character."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines virtue ethics as a central construct across empirical investigations.",
+        "zh": "核心语境：德性伦理学",
+        "ru": "Контекст: этика добродетели",
+        "contextTag": "PHILOSOPHY · C1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "aristotelian virtue ethics",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "cultivate virtue",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "virtue ethics tradition",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "ruslish",
+        "wrongForm": "this allows to understand virtue ethics",
+        "correctForm": "this enables us to understand virtue ethics",
+        "explanationZh": "allow/enable 后接宾语 + to do",
+        "explanationRu": "allow/enable 后接宾语 + to do"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/philosophy__virtue-ethics.mp3"
+  },
+  {
+    "id": "c1::occam's razor",
+    "headword": "occam's razor",
+    "ipa": "/ˈɒkəmz ˈreɪzə/",
+    "pos": "n.",
+    "level": "C1",
+    "domain": "philosophy",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "奥卡姆剃刀",
+    "meaningRu": "бритва Оккама",
+    "registerVariants": {
+      "B1": "Prefer the simplest explanation.",
+      "B2": "In everyday use, it describes prefer the simplest explanation.",
+      "C1": "In academic philosophy contexts, it denotes prefer the simplest explanation.",
+      "C2": "Within philosophy discourse, it refers precisely to prefer the simplest explanation."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines occam's razor as a central construct across empirical investigations.",
+        "zh": "核心语境：奥卡姆剃刀",
+        "ru": "Контекст: бритва Оккама",
+        "contextTag": "PHILOSOPHY · C1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "apply occam's razor",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "occam's razor principle",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "parsimony of occam's razor",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "ruslish",
+        "wrongForm": "it is very occam's razor important",
+        "correctForm": "it is of occam's razor importance",
+        "explanationZh": "正式语体用 of + 名词结构",
+        "explanationRu": "正式语体用 of + 名词结构"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/philosophy__occam-s-razor.mp3"
+  },
+  {
+    "id": "c1::ad hominem",
+    "headword": "ad hominem",
+    "ipa": "/ˌæd ˈhɒmɪnem/",
+    "pos": "n.",
+    "level": "C1",
+    "domain": "philosophy",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "人身攻击（谬误）",
+    "meaningRu": "ad hominem",
+    "registerVariants": {
+      "B1": "Attacking the person, not the argument.",
+      "B2": "In everyday use, it describes attacking the person, not the argument.",
+      "C1": "In academic philosophy contexts, it denotes attacking the person, not the argument.",
+      "C2": "Within philosophy discourse, it refers precisely to attacking the person, not the argument."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines ad hominem as a central construct across empirical investigations.",
+        "zh": "核心语境：人身攻击（谬误）",
+        "ru": "Контекст: ad hominem",
+        "contextTag": "PHILOSOPHY · C1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "ad hominem attack",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "fall into ad hominem",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "avoid ad hominem",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "This is very ad hominem so we should know it.",
+        "correctForm": "This concept is ad hominem.",
+        "explanationZh": "避免口语松散句式，学术表达直接陈述概念",
+        "explanationRu": "避免口语松散句式，学术表达直接陈述概念"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/philosophy__ad-hominem.mp3"
+  },
+  {
+    "id": "c1::counterfactual",
+    "headword": "counterfactual",
+    "ipa": "/ˌkaʊntəˈfæktʃuəl/",
+    "pos": "n.",
+    "level": "C1",
+    "domain": "philosophy",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "反事实的",
+    "meaningRu": "контрфактический",
+    "registerVariants": {
+      "B1": "Concerning what could have been.",
+      "B2": "In everyday use, it describes concerning what could have been.",
+      "C1": "In academic philosophy contexts, it denotes concerning what could have been.",
+      "C2": "Within philosophy discourse, it refers precisely to concerning what could have been."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines counterfactual as a central construct across empirical investigations.",
+        "zh": "核心语境：反事实的",
+        "ru": "Контекст: контрфактический",
+        "contextTag": "PHILOSOPHY · C1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "counterfactual reasoning",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "counterfactual conditional",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "counterfactual thinking",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "ruslish",
+        "wrongForm": "this allows to understand counterfactual",
+        "correctForm": "this enables us to understand counterfactual",
+        "explanationZh": "allow/enable 后接宾语 + to do",
+        "explanationRu": "allow/enable 后接宾语 + to do"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/philosophy__counterfactual.mp3"
+  },
+  {
+    "id": "c1::epistemic",
+    "headword": "epistemic",
+    "ipa": "/ˌepɪˈstiːmɪk/",
+    "pos": "n.",
+    "level": "C1",
+    "domain": "philosophy",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "认知的",
+    "meaningRu": "эпистемический",
+    "registerVariants": {
+      "B1": "Relating to knowledge.",
+      "B2": "In everyday use, it describes relating to knowledge.",
+      "C1": "In academic philosophy contexts, it denotes relating to knowledge.",
+      "C2": "Within philosophy discourse, it refers precisely to relating to knowledge."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines epistemic as a central construct across empirical investigations.",
+        "zh": "核心语境：认知的",
+        "ru": "Контекст: эпистемический",
+        "contextTag": "PHILOSOPHY · C1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "epistemic status",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "epistemic justification",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "epistemic humility",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "He is a epistemic man.",
+        "correctForm": "The data show a epistemic pattern.",
+        "explanationZh": "epistemic 为抽象概念，不可直接修饰人",
+        "explanationRu": "epistemic 为抽象概念，不可直接修饰人"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/philosophy__epistemic.mp3"
+  },
+  {
+    "id": "c1::validity",
+    "headword": "validity",
+    "ipa": "/vəˈlɪdəti/",
+    "pos": "n.",
+    "level": "C1",
+    "domain": "philosophy",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "有效性（逻辑）",
+    "meaningRu": "валидность",
+    "registerVariants": {
+      "B1": "Formal correctness of inference.",
+      "B2": "In everyday use, it describes formal correctness of inference.",
+      "C1": "In academic philosophy contexts, it denotes formal correctness of inference.",
+      "C2": "Within philosophy discourse, it refers precisely to formal correctness of inference."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines validity as a central construct across empirical investigations.",
+        "zh": "核心语境：有效性（逻辑）",
+        "ru": "Контекст: валидность",
+        "contextTag": "PHILOSOPHY · C1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "logical validity",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "argument validity",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "test for validity",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "ruslish",
+        "wrongForm": "in despite of validity",
+        "correctForm": "despite validity / in spite of validity",
+        "explanationZh": "despite 不加 of，或固定用 in spite of",
+        "explanationRu": "despite 不加 of，或固定用 in spite of"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/philosophy__validity.mp3"
+  },
+  {
+    "id": "c1::ship of theseus",
+    "headword": "ship of theseus",
+    "ipa": "/ʃɪp əv ˈθiːsiəs/",
+    "pos": "n.",
+    "level": "C1",
+    "domain": "philosophy",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "忒修斯之船",
+    "meaningRu": "корабль Тесея",
+    "registerVariants": {
+      "B1": "Identity paradox of gradual replacement.",
+      "B2": "In everyday use, it describes identity paradox of gradual replacement.",
+      "C1": "In academic philosophy contexts, it denotes identity paradox of gradual replacement.",
+      "C2": "Within philosophy discourse, it refers precisely to identity paradox of gradual replacement."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines ship of theseus as a central construct across empirical investigations.",
+        "zh": "核心语境：忒修斯之船",
+        "ru": "Контекст: корабль Тесея",
+        "contextTag": "PHILOSOPHY · C1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "the ship of theseus",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "ship of theseus paradox",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "identity and the ship of theseus",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "ruslish",
+        "wrongForm": "it is very ship of theseus important",
+        "correctForm": "it is of ship of theseus importance",
+        "explanationZh": "正式语体用 of + 名词结构",
+        "explanationRu": "正式语体用 of + 名词结构"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/philosophy__ship-of-theseus.mp3"
+  },
+  {
+    "id": "philosophy::autonomy",
+    "headword": "autonomy",
+    "ipa": "/ɔːˈtɒnəmi/",
+    "pos": "n.",
+    "level": "C1",
+    "domain": "philosophy",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "自主权；自治；自律",
+    "meaningRu": "автономия; самостоятельность",
+    "registerVariants": {
+      "B1": "freedom",
+      "B2": "independence",
+      "C1": "autonomy",
+      "C2": "self-determination"
+    },
+    "examples": [
+      {
+        "en": "Empirical researchers frequently autonomy.",
+        "zh": "autonomy（自主权；自治；自律）的学术语境示例。",
+        "ru": "Академический контекст употребления «autonomy» (автономия; самостоятельность).",
+        "contextTag": "PHILOSOPHY · C1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "personal autonomy",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "erode moral autonomy",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "institutional autonomy",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "ruslish",
+        "wrongForm": "Algorithms may reduce an autonomy of citizens.",
+        "correctForm": "Algorithms may reduce the autonomy of citizens.",
+        "explanationZh": "Russian lacks definite and indefinite articles, making article selection ('a/an/the') one of the most frequent Ruslish errors.",
+        "explanationRu": "Russian lacks definite and indefinite articles, making article selection ('a/an/the') one of the most frequent Ruslish errors."
+      }
+    ],
+    "zeroPrepFlag": false,
+    "fixedPrepRule": "Uncountable in general philosophical sense ('personal autonomy'); takes 'from' when expressing independence from external control.",
+    "audioPath": "/audio/philosophy__autonomy.mp3"
+  },
+  {
+    "id": "c2::belittle",
+    "headword": "belittle",
+    "ipa": "/bɪˈlɪt.əl/",
+    "pos": "v.",
+    "level": "C2",
+    "domain": "philosophy",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "贬低、轻视（他人论点或贡献）",
+    "meaningRu": "умалять, принижать (значимость аргумента или вклада)",
+    "registerVariants": {
+      "B1": "make seem small",
+      "B2": "downplay someone's work",
+      "C1": "belittle empirical contributions",
+      "C2": "disparage foundational scholarship"
+    },
+    "examples": [
+      {
+        "en": "Empirical researchers frequently belittle empirical contributions.",
+        "zh": "belittle（贬低、轻视（他人论点或贡献））的学术语境示例。",
+        "ru": "Академический контекст употребления «belittle» (умалять, принижать (значимость аргумента или вклада)).",
+        "contextTag": "PHILOSOPHY · C2"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "belittle qualitative findings",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/philosophy__belittle.mp3"
+  },
+  {
+    "id": "philosophy::normative",
+    "headword": "normative",
+    "ipa": "/ˈnɔː.mə.tɪv/",
+    "pos": "adj.",
+    "level": "C2",
+    "domain": "philosophy",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "规范性的（涉及「应当如何」的价值判断，与描述性相对）",
+    "meaningRu": "нормативный (задающий должный стандарт, в отличие от описательного)",
+    "registerVariants": {
+      "B1": "about what should happen",
+      "B2": "value-based standard",
+      "C1": "normative ethical framework",
+      "C2": "normative justification of institutional power"
+    },
+    "examples": [
+      {
+        "en": "Empirical researchers frequently normative ethical framework.",
+        "zh": "normative（规范性的（涉及「应当如何」的价值判断，与描述性相对））的学术语境示例。",
+        "ru": "Академический контекст употребления «normative» (нормативный (задающий должный стандарт, в отличие от описательного)).",
+        "contextTag": "PHILOSOPHY · C2"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "normative implications",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/philosophy__normative.mp3"
+  },
+  {
+    "id": "c2::reductio ad absurdum",
+    "headword": "reductio ad absurdum",
+    "ipa": "/rɪˌdʌktiəʊ æd æbˈsɜːdəm/",
+    "pos": "n.",
+    "level": "C2",
+    "domain": "philosophy",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "归谬法",
+    "meaningRu": "reductio ad absurdum",
+    "registerVariants": {
+      "B1": "Disproving by absurd consequence.",
+      "B2": "In everyday use, it describes disproving by absurd consequence.",
+      "C1": "In academic philosophy contexts, it denotes disproving by absurd consequence.",
+      "C2": "Within philosophy discourse, it refers precisely to disproving by absurd consequence."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines reductio ad absurdum as a central construct across empirical investigations.",
+        "zh": "核心语境：归谬法",
+        "ru": "Контекст: reductio ad absurdum",
+        "contextTag": "PHILOSOPHY · C2"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "argue by reductio ad absurdum",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "construct a reductio",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "reductio ad absurdum argument",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "He is a reductio ad absurdum man.",
+        "correctForm": "The data show a reductio ad absurdum pattern.",
+        "explanationZh": "reductio ad absurdum 为抽象概念，不可直接修饰人",
+        "explanationRu": "reductio ad absurdum 为抽象概念，不可直接修饰人"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/philosophy__reductio-ad-absurdum.mp3"
+  },
+  {
+    "id": "c2::naturalistic fallacy",
+    "headword": "naturalistic fallacy",
+    "ipa": "/ˌnætʃrəˈlɪstɪk ˈfæləsi/",
+    "pos": "n.",
+    "level": "C2",
+    "domain": "philosophy",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "自然主义谬误",
+    "meaningRu": "натуралистическая ошибка",
+    "registerVariants": {
+      "B1": "Deriving ought from is.",
+      "B2": "In everyday use, it describes deriving ought from is.",
+      "C1": "In academic philosophy contexts, it denotes deriving ought from is.",
+      "C2": "Within philosophy discourse, it refers precisely to deriving ought from is."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines naturalistic fallacy as a central construct across empirical investigations.",
+        "zh": "核心语境：自然主义谬误",
+        "ru": "Контекст: натуралистическая ошибка",
+        "contextTag": "PHILOSOPHY · C2"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "commit the naturalistic fallacy",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "moore's naturalistic fallacy",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "naturalistic fallacy in ethics",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "The situation is more and more naturalistic fallacy.",
+        "correctForm": "The situation is becoming increasingly naturalistic fallacy.",
+        "explanationZh": "比较级渐进变化用 becoming increasingly，不用 more and more",
+        "explanationRu": "比较级渐进变化用 becoming increasingly，不用 more and more"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/philosophy__naturalistic-fallacy.mp3"
+  },
+  {
+    "id": "c2::is-ought problem",
+    "headword": "is-ought problem",
+    "ipa": "/ɪz ɔːt ˈprɒbləm/",
+    "pos": "n.",
+    "level": "C2",
+    "domain": "philosophy",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "是与应当问题",
+    "meaningRu": "проблема «быть и должно»",
+    "registerVariants": {
+      "B1": "Gap between facts and values.",
+      "B2": "In everyday use, it describes gap between facts and values.",
+      "C1": "In academic philosophy contexts, it denotes gap between facts and values.",
+      "C2": "Within philosophy discourse, it refers precisely to gap between facts and values."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines is-ought problem as a central construct across empirical investigations.",
+        "zh": "核心语境：是与应当问题",
+        "ru": "Контекст: проблема «быть и должно»",
+        "contextTag": "PHILOSOPHY · C2"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "hume's is-ought problem",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "is-ought distinction",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "bridge the is-ought gap",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "ruslish",
+        "wrongForm": "it is very is-ought problem important",
+        "correctForm": "it is of is-ought problem importance",
+        "explanationZh": "正式语体用 of + 名词结构",
+        "explanationRu": "正式语体用 of + 名词结构"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/philosophy__is-ought-problem.mp3"
+  },
+  {
+    "id": "c2::hard problem of consciousness",
+    "headword": "hard problem of consciousness",
+    "ipa": "/hɑːd ˈprɒbləm əv ˈkɒnʃəsnəs/",
+    "pos": "n.",
+    "level": "C2",
+    "domain": "philosophy",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "意识难题",
+    "meaningRu": "трудная проблема сознания",
+    "registerVariants": {
+      "B1": "Explaining subjective experience.",
+      "B2": "In everyday use, it describes explaining subjective experience.",
+      "C1": "In academic philosophy contexts, it denotes explaining subjective experience.",
+      "C2": "Within philosophy discourse, it refers precisely to explaining subjective experience."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines hard problem of consciousness as a central construct across empirical investigations.",
+        "zh": "核心语境：意识难题",
+        "ru": "Контекст: трудная проблема сознания",
+        "contextTag": "PHILOSOPHY · C2"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "solve the hard problem",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "hard problem of consciousness",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "the hard problem debate",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "ruslish",
+        "wrongForm": "in despite of hard problem of consciousness",
+        "correctForm": "despite hard problem of consciousness / in spite of hard problem of consciousness",
+        "explanationZh": "despite 不加 of，或固定用 in spite of",
+        "explanationRu": "despite 不加 of，或固定用 in spite of"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/philosophy__hard-problem-of-consciousness.mp3"
+  },
+  {
+    "id": "c2::phenomenal consciousness",
+    "headword": "phenomenal consciousness",
+    "ipa": "/fɪˈnɒmɪnl ˈkɒnʃəsnəs/",
+    "pos": "n.",
+    "level": "C2",
+    "domain": "philosophy",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "现象意识",
+    "meaningRu": "феноменальное сознание",
+    "registerVariants": {
+      "B1": "Experience as it feels.",
+      "B2": "In everyday use, it describes experience as it feels.",
+      "C1": "In academic philosophy contexts, it denotes experience as it feels.",
+      "C2": "Within philosophy discourse, it refers precisely to experience as it feels."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines phenomenal consciousness as a central construct across empirical investigations.",
+        "zh": "核心语境：现象意识",
+        "ru": "Контекст: феноменальное сознание",
+        "contextTag": "PHILOSOPHY · C2"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "phenomenal vs access consciousness",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "phenomenal character",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "phenomenal consciousness debate",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "This is very phenomenal consciousness so we should know it.",
+        "correctForm": "This concept is phenomenal consciousness.",
+        "explanationZh": "避免口语松散句式，学术表达直接陈述概念",
+        "explanationRu": "避免口语松散句式，学术表达直接陈述概念"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/philosophy__phenomenal-consciousness.mp3"
+  },
+  {
+    "id": "c2::aporia",
+    "headword": "aporia",
+    "ipa": "/əˈpɔːriə/",
+    "pos": "n.",
+    "level": "C2",
+    "domain": "philosophy",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "疑难；困窘",
+    "meaningRu": "апория",
+    "registerVariants": {
+      "B1": "A philosophical puzzle or impasse.",
+      "B2": "In everyday use, it describes a philosophical puzzle or impasse.",
+      "C1": "In academic philosophy contexts, it denotes a philosophical puzzle or impasse.",
+      "C2": "Within philosophy discourse, it refers precisely to a philosophical puzzle or impasse."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines aporia as a central construct across empirical investigations.",
+        "zh": "核心语境：疑难；困窘",
+        "ru": "Контекст: апория",
+        "contextTag": "PHILOSOPHY · C2"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "reach aporia",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "socratic aporia",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "aporia of freedom",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "The situation is more and more aporia.",
+        "correctForm": "The situation is becoming increasingly aporia.",
+        "explanationZh": "比较级渐进变化用 becoming increasingly，不用 more and more",
+        "explanationRu": "比较级渐进变化用 becoming increasingly，不用 more and more"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/philosophy__aporia.mp3"
+  },
+  {
+    "id": "c2::doxastic",
+    "headword": "doxastic",
+    "ipa": "/dɒkˈsæstɪk/",
+    "pos": "n.",
+    "level": "C2",
+    "domain": "philosophy",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "信念的",
+    "meaningRu": "доксастический",
+    "registerVariants": {
+      "B1": "Relating to belief.",
+      "B2": "In everyday use, it describes relating to belief.",
+      "C1": "In academic philosophy contexts, it denotes relating to belief.",
+      "C2": "Within philosophy discourse, it refers precisely to relating to belief."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines doxastic as a central construct across empirical investigations.",
+        "zh": "核心语境：信念的",
+        "ru": "Контекст: доксастический",
+        "contextTag": "PHILOSOPHY · C2"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "doxastic voluntarism",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "doxastic attitudes",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "doxastic justification",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "ruslish",
+        "wrongForm": "it is very doxastic important",
+        "correctForm": "it is of doxastic importance",
+        "explanationZh": "正式语体用 of + 名词结构",
+        "explanationRu": "正式语体用 of + 名词结构"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/philosophy__doxastic.mp3"
+  },
+  {
+    "id": "c2::soundness",
+    "headword": "soundness",
+    "ipa": "/ˈsaʊndnəs/",
+    "pos": "n.",
+    "level": "C2",
+    "domain": "philosophy",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "可靠性（逻辑）",
+    "meaningRu": "звучность",
+    "registerVariants": {
+      "B1": "Validity plus true premises.",
+      "B2": "In everyday use, it describes validity plus true premises.",
+      "C1": "In academic philosophy contexts, it denotes validity plus true premises.",
+      "C2": "Within philosophy discourse, it refers precisely to validity plus true premises."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines soundness as a central construct across empirical investigations.",
+        "zh": "核心语境：可靠性（逻辑）",
+        "ru": "Контекст: звучность",
+        "contextTag": "PHILOSOPHY · C2"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "argument soundness",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "check soundness",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "validity and soundness",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "This is very soundness so we should know it.",
+        "correctForm": "This concept is soundness.",
+        "explanationZh": "避免口语松散句式，学术表达直接陈述概念",
+        "explanationRu": "避免口语松散句式，学术表达直接陈述概念"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/philosophy__soundness.mp3"
+  },
+  {
+    "id": "c2::modus ponens",
+    "headword": "modus ponens",
+    "ipa": "/ˌməʊdəs ˈpəʊnenz/",
+    "pos": "n.",
+    "level": "C2",
+    "domain": "philosophy",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "肯定前件",
+    "meaningRu": "modus ponens",
+    "registerVariants": {
+      "B1": "If p then q; p; therefore q.",
+      "B2": "In everyday use, it describes if p then q; p; therefore q.",
+      "C1": "In academic philosophy contexts, it denotes if p then q; p; therefore q.",
+      "C2": "Within philosophy discourse, it refers precisely to if p then q; p; therefore q."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines modus ponens as a central construct across empirical investigations.",
+        "zh": "核心语境：肯定前件",
+        "ru": "Контекст: modus ponens",
+        "contextTag": "PHILOSOPHY · C2"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "apply modus ponens",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "modus ponens rule",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "affirm by modus ponens",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "ruslish",
+        "wrongForm": "this allows to understand modus ponens",
+        "correctForm": "this enables us to understand modus ponens",
+        "explanationZh": "allow/enable 后接宾语 + to do",
+        "explanationRu": "allow/enable 后接宾语 + to do"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/philosophy__modus-ponens.mp3"
+  }
+]

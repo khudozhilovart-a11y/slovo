@@ -1,0 +1,2396 @@
+[
+  {
+    "id": "eco-externalities",
+    "headword": "externalities",
+    "ipa": "/ˌekstɜːrˈnælətiz/",
+    "pos": "n. (pl.)",
+    "level": "C1",
+    "domain": "economics",
+    "subdomain": "Microeconomics & Policy",
+    "meaningZh": "外部性（经济活动未反映在市场价格中却强加于第三方的成本或收益）",
+    "meaningRu": "экстерналии, внешние эффекты (издержки или выгоды для третьих лиц вне цены)",
+    "registerVariants": {
+      "B1": "side effects on outsiders",
+      "B2": "unpriced spillover effects",
+      "C1": "negative environmental externalities",
+      "C2": "internalizing Pigouvian externalities"
+    },
+    "examples": [
+      {
+        "en": "Carbon pricing mechanisms compel heavy emitters to internalize negative environmental externalities.",
+        "zh": "碳定价机制迫使高排放企业将负环境外部性内部化。",
+        "ru": "Механизмы углеродного ценообразования заставляют загрязнителей интернализировать негативные экстерналии.",
+        "contextTag": "Green Transition Policy"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "internalize externalities",
+        "zh": "将外部性内部化",
+        "ru": "интернализировать внешние эффекты"
+      },
+      {
+        "phrase": "positive network externalities",
+        "zh": "正向网络外部性",
+        "ru": "положительные сетевые экстерналии"
+      }
+    ],
+    "wordFamily": {
+      "noun": "externality",
+      "adj": "external",
+      "verb": "externalize"
+    },
+    "audioPath": "/audio/economics__externalities.mp3"
+  },
+  {
+    "id": "eco-moral-hazard",
+    "headword": "moral hazard",
+    "ipa": "/ˈmɒrəl ˈhæzərd/",
+    "pos": "n. phr.",
+    "level": "C1",
+    "domain": "economics",
+    "subdomain": "Behavioral Finance",
+    "meaningZh": "道德风险（因风险由他人兜底而产生更激进、不审慎行为的倾向）",
+    "meaningRu": "моральный риск (склонность к избыточному риску при перекладывании убытков на других)",
+    "registerVariants": {
+      "B1": "taking extra risks when protected",
+      "B2": "reckless risk-taking under insurance",
+      "C1": "systemic moral hazard",
+      "C2": "bailout-induced institutional moral hazard"
+    },
+    "examples": [
+      {
+        "en": "Unconditional bailouts risk creating moral hazard among over-leveraged financial institutions.",
+        "zh": "无条件救助可能会在过度加杠杆的金融机构中滋生道德风险。",
+        "ru": "Безусловное спасение банков создаёт моральный риск среди чрезмерно закредитованных структур.",
+        "contextTag": "Financial Economics"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "curb moral hazard",
+        "zh": "抑制道德风险",
+        "ru": "сдерживать моральный риск"
+      }
+    ],
+    "wordFamily": {
+      "noun": "hazard",
+      "adj": "hazardous"
+    },
+    "audioPath": "/audio/economics__moral-hazard.mp3"
+  },
+  {
+    "id": "eco-diminishing-returns",
+    "headword": "diminishing returns",
+    "ipa": "/dɪˈmɪnɪʃɪŋ rɪˈtɜːrnz/",
+    "pos": "n. phr.",
+    "level": "C1",
+    "domain": "economics",
+    "subdomain": "Microeconomics",
+    "meaningZh": "边际报酬递减（单一要素持续追加投入时，新增产出逐步下降的规律）",
+    "meaningRu": "убывающая предельная отдача (снижение прироста выпуска при росте одного фактора)",
+    "registerVariants": {
+      "B1": "getting less back for extra effort",
+      "B2": "shrinking marginal gains",
+      "C1": "law of diminishing marginal returns",
+      "C2": "asymptotic diminishing returns to scale"
+    },
+    "examples": [
+      {
+        "en": "Rote memorization without active retrieval quickly hits diminishing returns after the first hour.",
+        "zh": "缺乏主动提取的机械死记在首小时后便会迅速遭遇边际报酬递减。",
+        "ru": "Механическая зубрёжка без активного извлечения быстро сталкивается с убывающей отдачей.",
+        "contextTag": "Economics & Learning Science"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "hit diminishing returns",
+        "zh": "遭遇报酬递减",
+        "ru": "достичь убывающей отдачи"
+      }
+    ],
+    "wordFamily": {
+      "verb": "diminish",
+      "adj": "diminishing"
+    },
+    "audioPath": "/audio/economics__diminishing-returns.mp3"
+  },
+  {
+    "id": "eco-elasticity",
+    "headword": "elasticity",
+    "ipa": "/ˌiːlæˈstɪsəti/",
+    "pos": "n.",
+    "level": "B2",
+    "domain": "economics",
+    "subdomain": "Microeconomics",
+    "meaningZh": "弹性（需求或供给对价格、收入变动的敏感程度）",
+    "meaningRu": "эластичность (чувствительность спроса или предложения к изменению цены)",
+    "registerVariants": {
+      "B1": "price sensitivity",
+      "B2": "demand elasticity",
+      "C1": "price elasticity of demand",
+      "C2": "cross-price demand elasticity"
+    },
+    "examples": [
+      {
+        "en": "Essential medicines exhibit low price elasticity because patients cannot easily defer treatment.",
+        "zh": "基本药物呈现低价格弹性，因为患者无法轻易推迟治疗。",
+        "ru": "Жизненно важные лекарства имеют низкую ценовую эластичность, так как лечение нельзя отложить.",
+        "contextTag": "Microeconomics"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "price elasticity of demand",
+        "zh": "需求价格弹性",
+        "ru": "ценовая эластичность спроса"
+      }
+    ],
+    "wordFamily": {
+      "adj": "elastic",
+      "noun": "elasticity",
+      "adj2": "inelastic"
+    },
+    "audioPath": "/audio/economics__elasticity.mp3"
+  },
+  {
+    "id": "eco-supply-chain-resilience",
+    "headword": "supply-chain resilience",
+    "ipa": "/səˈplaɪ tʃeɪn rɪˈzɪliəns/",
+    "pos": "n. phr.",
+    "level": "C1",
+    "domain": "economics",
+    "subdomain": "Operations & Strategy",
+    "meaningZh": "供应链韧性（产业链抵御外部冲击并迅速恢复运转的能力）",
+    "meaningRu": "устойчивость цепочек поставок (способность выдерживать шоки и быстро восстанавливаться)",
+    "registerVariants": {
+      "B1": "strong delivery network",
+      "B2": "reliable logistics",
+      "C1": "supply-chain resilience",
+      "C2": "diversified multi-tier supply-chain resilience"
+    },
+    "examples": [
+      {
+        "en": "Renewable battery manufacturers are diversifying mineral sourcing to fortify supply-chain resilience.",
+        "zh": "新能源电池制造商正推进矿产来源多元化以加固供应链韧性。",
+        "ru": "Производители аккумуляторов диверсифицируют сырьё для укрепления устойчивости цепочек поставок.",
+        "contextTag": "CET-6 2026 Predicted Topic"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "fortify supply-chain resilience",
+        "zh": "增强供应链韧性",
+        "ru": "укреплять устойчивость поставок"
+      }
+    ],
+    "wordFamily": {
+      "noun": "resilience",
+      "adj": "resilient"
+    },
+    "audioPath": "/audio/economics__supply-chain-resilience.mp3"
+  },
+  {
+    "id": "eco-fiscal-austerity",
+    "headword": "fiscal austerity",
+    "ipa": "/ˈfɪskəl ɔːˈsterəti/",
+    "pos": "n. phr.",
+    "level": "C2",
+    "domain": "economics",
+    "subdomain": "Macroeconomics",
+    "meaningZh": "财政紧缩（政府通过削减公共开支或增税以压缩预算赤字的政策）",
+    "meaningRu": "бюджетная жёсткая экономия (сокращение госрасходов для снижения дефицита)",
+    "registerVariants": {
+      "B1": "government budget cuts",
+      "B2": "tight public spending",
+      "C1": "fiscal austerity measures",
+      "C2": "pro-cyclical fiscal austerity"
+    },
+    "examples": [
+      {
+        "en": "Critics contend that premature fiscal austerity during a downturn suppresses aggregate demand.",
+        "zh": "批评者认为在经济下行期过早实施财政紧缩会抑制总需求。",
+        "ru": "Критики утверждают, что преждевременная жёсткая экономия в спад подавляет совокупный спрос.",
+        "contextTag": "Macroeconomics"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "impose fiscal austerity",
+        "zh": "实施财政紧缩",
+        "ru": "вводить режим жёсткой экономии"
+      }
+    ],
+    "wordFamily": {
+      "adj": "austere",
+      "noun": "austerity"
+    },
+    "audioPath": "/audio/economics__fiscal-austerity.mp3"
+  },
+  {
+    "id": "eco-arbitrage",
+    "headword": "arbitrage",
+    "ipa": "/ˈɑːrbɪtrɑːʒ/",
+    "pos": "n. / v.",
+    "level": "C2",
+    "domain": "economics",
+    "subdomain": "Finance & Strategy",
+    "meaningZh": "套利（利用不同市场间的价格差进行低买高卖以获取无风险收益）",
+    "meaningRu": "арбитраж (извлечение прибыли из ценовой разницы на разных рынках)",
+    "registerVariants": {
+      "B1": "buying cheap and selling high elsewhere",
+      "B2": "price-gap trading",
+      "C1": "cross-market arbitrage",
+      "C2": "regulatory and statistical arbitrage"
+    },
+    "examples": [
+      {
+        "en": "High-frequency algorithms erase cross-exchange arbitrage opportunities within milliseconds.",
+        "zh": "高频交易算法在数毫秒内便会抹平跨交易所的套利空间。",
+        "ru": "Высокочастотные алгоритмы устраняют межбиржевой арбитраж за миллисекунды.",
+        "contextTag": "Financial Markets"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "regulatory arbitrage",
+        "zh": "监管套利",
+        "ru": "регуляторный арбитраж"
+      }
+    ],
+    "wordFamily": {
+      "noun": "arbitrage",
+      "noun2": "arbitrageur"
+    },
+    "audioPath": "/audio/economics__arbitrage.mp3"
+  },
+  {
+    "id": "eco-comparative-advantage",
+    "headword": "comparative advantage",
+    "ipa": "/kəmˈpærətɪv ədˈvæntɪdʒ/",
+    "pos": "n. phr.",
+    "level": "B2",
+    "domain": "economics",
+    "subdomain": "Trade & Strategy",
+    "meaningZh": "比较优势（以更低机会成本生产特定商品或服务的相对效率优势）",
+    "meaningRu": "сравнительное преимущество (способность производить товар с меньшими альтернативными издержками)",
+    "registerVariants": {
+      "B1": "doing what you do best",
+      "B2": "relative trade strength",
+      "C1": "comparative advantage",
+      "C2": "dynamic Ricardian comparative advantage"
+    },
+    "examples": [
+      {
+        "en": "Digital e-commerce hubs enable rural counties to translate local craftsmanship into comparative advantage.",
+        "zh": "数字电商枢纽使县域能够将本土工艺转化为比较优势。",
+        "ru": "Цифровые торговые хабы позволяют сельским районам превратить местные ремёсла в сравнительное преимущество.",
+        "contextTag": "Rural Revitalization"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "leverage comparative advantage",
+        "zh": "发挥比较优势",
+        "ru": "использовать сравнительное преимущество"
+      }
+    ],
+    "wordFamily": {
+      "verb": "compare",
+      "adj": "comparative",
+      "adv": "comparatively"
+    },
+    "audioPath": "/audio/economics__comparative-advantage.mp3"
+  },
+  {
+    "id": "eco-incentive-alignment",
+    "headword": "incentive alignment",
+    "ipa": "/ɪnˈsentɪv əˈlaɪnmənt/",
+    "pos": "n. phr.",
+    "level": "C1",
+    "domain": "economics",
+    "subdomain": "Strategy & Governance",
+    "meaningZh": "激励相容（使代理方与委托方利益目标一致的制度设计）",
+    "meaningRu": "согласование стимулов (принцип совместимости стимулов)",
+    "registerVariants": {
+      "B1": "matching goals and rewards",
+      "B2": "incentive alignment",
+      "C1": "incentive alignment (academic register)",
+      "C2": "mechanism-design incentive alignment"
+    },
+    "examples": [
+      {
+        "en": "Long-term equity vesting improves incentive alignment between executives and stakeholders.",
+        "zh": "长期股权归属机制提升了管理层与利益相关方的激励相容度。",
+        "ru": "Долгосрочное наделение акциями усиливает согласование стимулов.",
+        "contextTag": "Strategy & Governance"
+      }
+    ],
+    "collocations": [],
+    "audioPath": "/audio/economics__incentive-alignment.mp3"
+  },
+  {
+    "id": "eco-opportunity-cost",
+    "headword": "opportunity cost",
+    "ipa": "/ˌɒpərˈtjuːnəti kɒst/",
+    "pos": "n. phr.",
+    "level": "B2",
+    "domain": "economics",
+    "subdomain": "Microeconomics",
+    "meaningZh": "机会成本（选择某方案而放弃的最佳替代方案价值）",
+    "meaningRu": "альтернативные издержки",
+    "registerVariants": {
+      "B1": "hidden trade-off",
+      "B2": "opportunity cost",
+      "C1": "opportunity cost (academic register)",
+      "C2": "marginal opportunity cost of capital"
+    },
+    "examples": [
+      {
+        "en": "Students must weigh the opportunity cost of passive scrolling against deliberate study.",
+        "zh": "学习者应权衡被动刷屏相对于刻意练习的机会成本。",
+        "ru": "Следует сопоставлять альтернативные издержки прокрастинации и глубокой учёбы.",
+        "contextTag": "Microeconomics"
+      }
+    ],
+    "collocations": [],
+    "audioPath": "/audio/economics__opportunity-cost.mp3"
+  },
+  {
+    "id": "eco-asymmetric-information",
+    "headword": "asymmetric information",
+    "ipa": "/ˌeɪsɪˈmetrɪk ˌɪnfərˈmeɪʃən/",
+    "pos": "n. phr.",
+    "level": "C1",
+    "domain": "economics",
+    "subdomain": "Game Theory",
+    "meaningZh": "信息不对称（交易双方掌握关键信息不对等引发市场失灵）",
+    "meaningRu": "асимметрия информации",
+    "registerVariants": {
+      "B1": "unequal market knowledge",
+      "B2": "asymmetric information",
+      "C1": "asymmetric information (academic register)",
+      "C2": "adverse selection under asymmetric information"
+    },
+    "examples": [
+      {
+        "en": "Mandatory nutrition labels reduce asymmetric information in consumer food markets.",
+        "zh": "强制营养标签降低了消费食品市场中的信息不对称。",
+        "ru": "Обязательная маркировка снижает информационную асимметрию на рынке.",
+        "contextTag": "Game Theory"
+      }
+    ],
+    "collocations": [],
+    "audioPath": "/audio/economics__asymmetric-information.mp3"
+  },
+  {
+    "id": "eco-economies-of-scale",
+    "headword": "economies of scale",
+    "ipa": "/ɪˈkɒnəmiz əv skeɪl/",
+    "pos": "n. phr.",
+    "level": "B2",
+    "domain": "economics",
+    "subdomain": "Operations",
+    "meaningZh": "规模经济（产出规模扩大带来的单位平均成本下降）",
+    "meaningRu": "эффект масштаба",
+    "registerVariants": {
+      "B1": "cheaper per unit at large size",
+      "B2": "economies of scale",
+      "C1": "economies of scale (academic register)",
+      "C2": "industrial economies of scale"
+    },
+    "examples": [
+      {
+        "en": "Solar panel costs plummeted largely due to global manufacturing economies of scale.",
+        "zh": "光伏组件成本骤降很大程度上归功于全球制造业的规模经济。",
+        "ru": "Стоимость солнечных панелей резко снизилась благодаря эффекту масштаба.",
+        "contextTag": "Operations"
+      }
+    ],
+    "collocations": [],
+    "audioPath": "/audio/economics__economies-of-scale.mp3"
+  },
+  {
+    "id": "eco-monopoly",
+    "headword": "monopoly",
+    "ipa": "/məˈnɒpəli/",
+    "pos": "n.",
+    "level": "B2",
+    "domain": "economics",
+    "subdomain": "Microeconomics",
+    "meaningZh": "垄断（单一主体控制市场供给与定价权）",
+    "meaningRu": "монополия",
+    "registerVariants": {
+      "B1": "single-seller control",
+      "B2": "monopoly",
+      "C1": "monopoly (academic register)",
+      "C2": "platform natural monopoly"
+    },
+    "examples": [
+      {
+        "en": "Antitrust regulators examine whether dominant digital ecosystems exercise monopoly power.",
+        "zh": "反垄断监管机构审视占主导地位的数字生态是否行使垄断势力。",
+        "ru": "Антимонопольные органы оценивают рыночную власть цифровых платформ.",
+        "contextTag": "Microeconomics"
+      }
+    ],
+    "collocations": [],
+    "audioPath": "/audio/economics__monopoly.mp3"
+  },
+  {
+    "id": "b1::debt",
+    "headword": "debt",
+    "ipa": "/det/",
+    "pos": "n.",
+    "level": "B1",
+    "domain": "economics",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "债务、负债（注意字母 b 不发音）",
+    "meaningRu": "долг, долговое обязательство (буква b немая)",
+    "registerVariants": {
+      "B1": "money you owe",
+      "B2": "public debt burden",
+      "C1": "sovereign debt sustainability",
+      "C2": "intergenerational fiscal overhang"
+    },
+    "examples": [
+      {
+        "en": "Empirical researchers frequently sovereign debt sustainability.",
+        "zh": "debt（债务、负债（注意字母 b 不发音））的学术语境示例。",
+        "ru": "Академический контекст употребления «debt» (долг, долговое обязательство (буква b немая)).",
+        "contextTag": "ECONOMICS · B1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "sovereign debt crisis",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/economics__debt.mp3"
+  },
+  {
+    "id": "b2::optimistic",
+    "headword": "optimistic",
+    "ipa": "/ˌɒp.tɪˈmɪs.tɪk/",
+    "pos": "adj.",
+    "level": "B2",
+    "domain": "economics",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "乐观的、积极预期的（常接 about）",
+    "meaningRu": "оптимистичный (обычно с предлогом about)",
+    "registerVariants": {
+      "B1": "hopeful",
+      "B2": "optimistic about recovery",
+      "C1": "cautiously sanguine regarding growth",
+      "C2": "buoyed by favorable macroeconomic tailwinds"
+    },
+    "examples": [
+      {
+        "en": "Empirical researchers frequently optimistic about recovery.",
+        "zh": "optimistic（乐观的、积极预期的（常接 about））的学术语境示例。",
+        "ru": "Академический контекст употребления «optimistic» (оптимистичный (обычно с предлогом about)).",
+        "contextTag": "ECONOMICS · B2"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "cautiously optimistic about",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/economics__optimistic.mp3"
+  },
+  {
+    "id": "economics::fiscal stimulus",
+    "headword": "fiscal stimulus",
+    "ipa": "/ˈfɪskl ˈstɪmjələs/",
+    "pos": "n.",
+    "level": "B2",
+    "domain": "economics",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "财政刺激：政府通过增加支出或减税来提振总需求、拉动经济的政策",
+    "meaningRu": "бюджетное (фискальное) стимулирование — меры государства по увеличению расходов или снижению налогов для поддержки экономики",
+    "registerVariants": {
+      "B1": "when the government spends more to help the economy",
+      "B2": "government spending or tax cuts designed to boost the economy",
+      "C1": "discretionary fiscal measures aimed at stimulating aggregate demand",
+      "C2": "counter-cyclical fiscal expansion through public expenditure and tax relief to stabilise output"
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines fiscal stimulus as a central construct across empirical investigations.",
+        "zh": "核心语境：财政刺激：政府通过增加支出或减税来提振总需求、拉动经济的政策",
+        "ru": "Контекст: бюджетное (фискальное) стимулирование — меры государства по увеличению расходов или снижению налогов для поддержки экономики",
+        "contextTag": "ECONOMICS · B2"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "a fiscal stimulus package",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "inject fiscal stimulus into the economy",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "targeted fiscal stimulus",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "withdraw the stimulus",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "finance stimulation",
+        "correctForm": "fiscal stimulus",
+        "explanationZh": "财政 is 'fiscal' (public finance), not 'finance'; 刺激 in policy language is 'stimulus', not 'stimulation'.",
+        "explanationRu": "财政 is 'fiscal' (public finance), not 'finance'; 刺激 in policy language is 'stimulus', not 'stimulation'."
+      },
+      {
+        "language": "ruslish",
+        "wrongForm": "fiscal stimulating measures",
+        "correctForm": "fiscal stimulus measures",
+        "explanationZh": "Russian стимулирование → the noun 'stimulus'; 'fiscal stimulating' is non-standard.",
+        "explanationRu": "Russian стимулирование → the noun 'stimulus'; 'fiscal stimulating' is non-standard."
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/economics__fiscal-stimulus.mp3"
+  },
+  {
+    "id": "b2::scarcity",
+    "headword": "scarcity",
+    "ipa": "/ˈskeəsəti/",
+    "pos": "n.",
+    "level": "B2",
+    "domain": "economics",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "稀缺性",
+    "meaningRu": "дефицит, ограниченность",
+    "registerVariants": {
+      "B1": "Limited resources vs unlimited wants.",
+      "B2": "In everyday use, it describes limited resources vs unlimited wants.",
+      "C1": "In academic economics contexts, it denotes limited resources vs unlimited wants.",
+      "C2": "Within economics discourse, it refers precisely to limited resources vs unlimited wants."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines scarcity as a central construct across empirical investigations.",
+        "zh": "核心语境：稀缺性",
+        "ru": "Контекст: дефицит, ограниченность",
+        "contextTag": "ECONOMICS · B2"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "resource scarcity",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "scarcity principle",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "water scarcity",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "He is a scarcity man.",
+        "correctForm": "The data show a scarcity pattern.",
+        "explanationZh": "scarcity 为抽象概念，不可直接修饰人",
+        "explanationRu": "scarcity 为抽象概念，不可直接修饰人"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/economics__scarcity.mp3"
+  },
+  {
+    "id": "b2::inflation",
+    "headword": "inflation",
+    "ipa": "/ɪnˈfleɪʃn/",
+    "pos": "n.",
+    "level": "B2",
+    "domain": "economics",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "通货膨胀",
+    "meaningRu": "инфляция",
+    "registerVariants": {
+      "B1": "General rise in prices.",
+      "B2": "In everyday use, it describes general rise in prices.",
+      "C1": "In academic economics contexts, it denotes general rise in prices.",
+      "C2": "Within economics discourse, it refers precisely to general rise in prices."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines inflation as a central construct across empirical investigations.",
+        "zh": "核心语境：通货膨胀",
+        "ru": "Контекст: инфляция",
+        "contextTag": "ECONOMICS · B2"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "high inflation",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "inflation rate",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "control inflation",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "He is a inflation man.",
+        "correctForm": "The data show a inflation pattern.",
+        "explanationZh": "inflation 为抽象概念，不可直接修饰人",
+        "explanationRu": "inflation 为抽象概念，不可直接修饰人"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/economics__inflation.mp3"
+  },
+  {
+    "id": "b2::fiscal policy",
+    "headword": "fiscal policy",
+    "ipa": "/ˈfɪskl ˈpɒləsi/",
+    "pos": "n.",
+    "level": "B2",
+    "domain": "economics",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "财政政策",
+    "meaningRu": "фискальная политика",
+    "registerVariants": {
+      "B1": "Government spending and taxation.",
+      "B2": "In everyday use, it describes government spending and taxation.",
+      "C1": "In academic economics contexts, it denotes government spending and taxation.",
+      "C2": "Within economics discourse, it refers precisely to government spending and taxation."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines fiscal policy as a central construct across empirical investigations.",
+        "zh": "核心语境：财政政策",
+        "ru": "Контекст: фискальная политика",
+        "contextTag": "ECONOMICS · B2"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "expansionary fiscal policy",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "fiscal stimulus",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "fiscal policy tools",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "He is a fiscal policy man.",
+        "correctForm": "The data show a fiscal policy pattern.",
+        "explanationZh": "fiscal policy 为抽象概念，不可直接修饰人",
+        "explanationRu": "fiscal policy 为抽象概念，不可直接修饰人"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/economics__fiscal-policy.mp3"
+  },
+  {
+    "id": "b2::monetary policy",
+    "headword": "monetary policy",
+    "ipa": "/ˈmʌnɪtəri ˈpɒləsi/",
+    "pos": "n.",
+    "level": "B2",
+    "domain": "economics",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "货币政策",
+    "meaningRu": "монетарная политика",
+    "registerVariants": {
+      "B1": "Central bank control of money supply.",
+      "B2": "In everyday use, it describes central bank control of money supply.",
+      "C1": "In academic economics contexts, it denotes central bank control of money supply.",
+      "C2": "Within economics discourse, it refers precisely to central bank control of money supply."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines monetary policy as a central construct across empirical investigations.",
+        "zh": "核心语境：货币政策",
+        "ru": "Контекст: монетарная политика",
+        "contextTag": "ECONOMICS · B2"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "tight monetary policy",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "monetary easing",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "monetary policy transmission",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "ruslish",
+        "wrongForm": "in despite of monetary policy",
+        "correctForm": "despite monetary policy / in spite of monetary policy",
+        "explanationZh": "despite 不加 of，或固定用 in spite of",
+        "explanationRu": "despite 不加 of，或固定用 in spite of"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/economics__monetary-policy.mp3"
+  },
+  {
+    "id": "b2::absolute advantage",
+    "headword": "absolute advantage",
+    "ipa": "/ˈæbsəluːt ədˈvɑːntɪdʒ/",
+    "pos": "n.",
+    "level": "B2",
+    "domain": "economics",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "绝对优势",
+    "meaningRu": "абсолютное преимущество",
+    "registerVariants": {
+      "B1": "Higher productivity in production.",
+      "B2": "In everyday use, it describes higher productivity in production.",
+      "C1": "In academic economics contexts, it denotes higher productivity in production.",
+      "C2": "Within economics discourse, it refers precisely to higher productivity in production."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines absolute advantage as a central construct across empirical investigations.",
+        "zh": "核心语境：绝对优势",
+        "ru": "Контекст: абсолютное преимущество",
+        "contextTag": "ECONOMICS · B2"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "absolute advantage in labor",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "absolute vs comparative advantage",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "hold absolute advantage",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "ruslish",
+        "wrongForm": "this allows to understand absolute advantage",
+        "correctForm": "this enables us to understand absolute advantage",
+        "explanationZh": "allow/enable 后接宾语 + to do",
+        "explanationRu": "allow/enable 后接宾语 + to do"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/economics__absolute-advantage.mp3"
+  },
+  {
+    "id": "b2::gross domestic product",
+    "headword": "gross domestic product",
+    "ipa": "/ɡrəʊs dəˈmestɪk ˈprɒdʌkt/",
+    "pos": "n.",
+    "level": "B2",
+    "domain": "economics",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "国内生产总值",
+    "meaningRu": "ВВП",
+    "registerVariants": {
+      "B1": "Total value of goods and services.",
+      "B2": "In everyday use, it describes total value of goods and services.",
+      "C1": "In academic economics contexts, it denotes total value of goods and services.",
+      "C2": "Within economics discourse, it refers precisely to total value of goods and services."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines gross domestic product as a central construct across empirical investigations.",
+        "zh": "核心语境：国内生产总值",
+        "ru": "Контекст: ВВП",
+        "contextTag": "ECONOMICS · B2"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "GDP growth",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "nominal GDP",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "GDP per capita",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "The situation is more and more gross domestic product.",
+        "correctForm": "The situation is becoming increasingly gross domestic product.",
+        "explanationZh": "比较级渐进变化用 becoming increasingly，不用 more and more",
+        "explanationRu": "比较级渐进变化用 becoming increasingly，不用 more and more"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/economics__gross-domestic-product.mp3"
+  },
+  {
+    "id": "b2::trade deficit",
+    "headword": "trade deficit",
+    "ipa": "/treɪd ˈdefɪsɪt/",
+    "pos": "n.",
+    "level": "B2",
+    "domain": "economics",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "贸易逆差",
+    "meaningRu": "торговый дефицит",
+    "registerVariants": {
+      "B1": "Imports exceeding exports.",
+      "B2": "In everyday use, it describes imports exceeding exports.",
+      "C1": "In academic economics contexts, it denotes imports exceeding exports.",
+      "C2": "Within economics discourse, it refers precisely to imports exceeding exports."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines trade deficit as a central construct across empirical investigations.",
+        "zh": "核心语境：贸易逆差",
+        "ru": "Контекст: торговый дефицит",
+        "contextTag": "ECONOMICS · B2"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "run a trade deficit",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "narrow the trade deficit",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "chronic trade deficit",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "ruslish",
+        "wrongForm": "it is very trade deficit important",
+        "correctForm": "it is of trade deficit importance",
+        "explanationZh": "正式语体用 of + 名词结构",
+        "explanationRu": "正式语体用 of + 名词结构"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/economics__trade-deficit.mp3"
+  },
+  {
+    "id": "b2::budget surplus",
+    "headword": "budget surplus",
+    "ipa": "/ˈbʌdʒɪt ˈsɜːpləs/",
+    "pos": "n.",
+    "level": "B2",
+    "domain": "economics",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "预算盈余",
+    "meaningRu": "бюджетный профицит",
+    "registerVariants": {
+      "B1": "Revenue exceeding spending.",
+      "B2": "In everyday use, it describes revenue exceeding spending.",
+      "C1": "In academic economics contexts, it denotes revenue exceeding spending.",
+      "C2": "Within economics discourse, it refers precisely to revenue exceeding spending."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines budget surplus as a central construct across empirical investigations.",
+        "zh": "核心语境：预算盈余",
+        "ru": "Контекст: бюджетный профицит",
+        "contextTag": "ECONOMICS · B2"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "run a budget surplus",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "annual budget surplus",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "budget surplus target",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "He is a budget surplus man.",
+        "correctForm": "The data show a budget surplus pattern.",
+        "explanationZh": "budget surplus 为抽象概念，不可直接修饰人",
+        "explanationRu": "budget surplus 为抽象概念，不可直接修饰人"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/economics__budget-surplus.mp3"
+  },
+  {
+    "id": "b2::game theory",
+    "headword": "game theory",
+    "ipa": "/ɡeɪm ˈθɪəri/",
+    "pos": "n.",
+    "level": "B2",
+    "domain": "economics",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "博弈论",
+    "meaningRu": "теория игр",
+    "registerVariants": {
+      "B1": "Mathematical study of strategic interaction.",
+      "B2": "In everyday use, it describes mathematical study of strategic interaction.",
+      "C1": "In academic economics contexts, it denotes mathematical study of strategic interaction.",
+      "C2": "Within economics discourse, it refers precisely to mathematical study of strategic interaction."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines game theory as a central construct across empirical investigations.",
+        "zh": "核心语境：博弈论",
+        "ru": "Контекст: теория игр",
+        "contextTag": "ECONOMICS · B2"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "game theory model",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "apply game theory",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "nash equilibrium game theory",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "ruslish",
+        "wrongForm": "it is very game theory important",
+        "correctForm": "it is of game theory importance",
+        "explanationZh": "正式语体用 of + 名词结构",
+        "explanationRu": "正式语体用 of + 名词结构"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/economics__game-theory.mp3"
+  },
+  {
+    "id": "b2::demand curve",
+    "headword": "demand curve",
+    "ipa": "/dɪˈmɑːnd kɜːv/",
+    "pos": "n.",
+    "level": "B2",
+    "domain": "economics",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "需求曲线",
+    "meaningRu": "кривая спроса",
+    "registerVariants": {
+      "B1": "Relationship between price and quantity demanded.",
+      "B2": "In everyday use, it describes relationship between price and quantity demanded.",
+      "C1": "In academic economics contexts, it denotes relationship between price and quantity demanded.",
+      "C2": "Within economics discourse, it refers precisely to relationship between price and quantity demanded."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines demand curve as a central construct across empirical investigations.",
+        "zh": "核心语境：需求曲线",
+        "ru": "Контекст: кривая спроса",
+        "contextTag": "ECONOMICS · B2"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "shift the demand curve",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "downward demand curve",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "demand curve slope",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "ruslish",
+        "wrongForm": "this allows to understand demand curve",
+        "correctForm": "this enables us to understand demand curve",
+        "explanationZh": "allow/enable 后接宾语 + to do",
+        "explanationRu": "allow/enable 后接宾语 + to do"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/economics__demand-curve.mp3"
+  },
+  {
+    "id": "b2::perfect competition",
+    "headword": "perfect competition",
+    "ipa": "/ˈpɜːfɪkt ˌkɒmpəˈtɪʃn/",
+    "pos": "n.",
+    "level": "B2",
+    "domain": "economics",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "完全竞争",
+    "meaningRu": "совершенная конкуренция",
+    "registerVariants": {
+      "B1": "Market with many price-taking sellers.",
+      "B2": "In everyday use, it describes market with many price-taking sellers.",
+      "C1": "In academic economics contexts, it denotes market with many price-taking sellers.",
+      "C2": "Within economics discourse, it refers precisely to market with many price-taking sellers."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines perfect competition as a central construct across empirical investigations.",
+        "zh": "核心语境：完全竞争",
+        "ru": "Контекст: совершенная конкуренция",
+        "contextTag": "ECONOMICS · B2"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "model of perfect competition",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "conditions for perfect competition",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "perfect competition vs monopoly",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "ruslish",
+        "wrongForm": "it is very perfect competition important",
+        "correctForm": "it is of perfect competition importance",
+        "explanationZh": "正式语体用 of + 名词结构",
+        "explanationRu": "正式语体用 of + 名词结构"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/economics__perfect-competition.mp3"
+  },
+  {
+    "id": "b2::price ceiling",
+    "headword": "price ceiling",
+    "ipa": "/praɪs ˈsiːlɪŋ/",
+    "pos": "n.",
+    "level": "B2",
+    "domain": "economics",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "价格上限",
+    "meaningRu": "потолок цен",
+    "registerVariants": {
+      "B1": "Legal maximum price.",
+      "B2": "In everyday use, it describes legal maximum price.",
+      "C1": "In academic economics contexts, it denotes legal maximum price.",
+      "C2": "Within economics discourse, it refers precisely to legal maximum price."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines price ceiling as a central construct across empirical investigations.",
+        "zh": "核心语境：价格上限",
+        "ru": "Контекст: потолок цен",
+        "contextTag": "ECONOMICS · B2"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "impose a price ceiling",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "binding price ceiling",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "rent price ceiling",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "He is a price ceiling man.",
+        "correctForm": "The data show a price ceiling pattern.",
+        "explanationZh": "price ceiling 为抽象概念，不可直接修饰人",
+        "explanationRu": "price ceiling 为抽象概念，不可直接修饰人"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/economics__price-ceiling.mp3"
+  },
+  {
+    "id": "b2::price floor",
+    "headword": "price floor",
+    "ipa": "/praɪs flɔː/",
+    "pos": "n.",
+    "level": "B2",
+    "domain": "economics",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "价格下限",
+    "meaningRu": "минимальная цена",
+    "registerVariants": {
+      "B1": "Legal minimum price.",
+      "B2": "In everyday use, it describes legal minimum price.",
+      "C1": "In academic economics contexts, it denotes legal minimum price.",
+      "C2": "Within economics discourse, it refers precisely to legal minimum price."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines price floor as a central construct across empirical investigations.",
+        "zh": "核心语境：价格下限",
+        "ru": "Контекст: минимальная цена",
+        "contextTag": "ECONOMICS · B2"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "minimum wage price floor",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "price floor policy",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "binding price floor",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "ruslish",
+        "wrongForm": "in despite of price floor",
+        "correctForm": "despite price floor / in spite of price floor",
+        "explanationZh": "despite 不加 of，或固定用 in spite of",
+        "explanationRu": "despite 不加 of，或固定用 in spite of"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/economics__price-floor.mp3"
+  },
+  {
+    "id": "b2::human capital",
+    "headword": "human capital",
+    "ipa": "/ˈhjuːmən ˈkæpɪtl/",
+    "pos": "n.",
+    "level": "B2",
+    "domain": "economics",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "人力资本",
+    "meaningRu": "человеческий капитал",
+    "registerVariants": {
+      "B1": "Skills and knowledge of workers.",
+      "B2": "In everyday use, it describes skills and knowledge of workers.",
+      "C1": "In academic economics contexts, it denotes skills and knowledge of workers.",
+      "C2": "Within economics discourse, it refers precisely to skills and knowledge of workers."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines human capital as a central construct across empirical investigations.",
+        "zh": "核心语境：人力资本",
+        "ru": "Контекст: человеческий капитал",
+        "contextTag": "ECONOMICS · B2"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "invest in human capital",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "human capital formation",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "human capital theory",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "ruslish",
+        "wrongForm": "this allows to understand human capital",
+        "correctForm": "this enables us to understand human capital",
+        "explanationZh": "allow/enable 后接宾语 + to do",
+        "explanationRu": "allow/enable 后接宾语 + to do"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/economics__human-capital.mp3"
+  },
+  {
+    "id": "economics::sustainable",
+    "headword": "sustainable",
+    "ipa": "/səˈsteɪnəbl/",
+    "pos": "adj.",
+    "level": "B2",
+    "domain": "economics",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "可持续的；能长期维持的",
+    "meaningRu": "устойчивый; экологически сбалансированный",
+    "registerVariants": {
+      "B1": "long-lasting",
+      "B2": "sustainable",
+      "C1": "ecologically viable",
+      "C2": "self-perpetuating"
+    },
+    "examples": [
+      {
+        "en": "Empirical researchers frequently sustainable.",
+        "zh": "sustainable（可持续的；能长期维持的）的学术语境示例。",
+        "ru": "Академический контекст употребления «sustainable» (устойчивый; экологически сбалансированный).",
+        "contextTag": "ECONOMICS · B2"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "sustainable development",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "fiscally sustainable",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "sustainable urban planning",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "We should develop the economy sustainable.",
+        "correctForm": "We should develop the economy sustainably.",
+        "explanationZh": "Absence of morphological markers between adjectives and adverbs in Chinese leads learners to omit '-ly'.",
+        "explanationRu": "Absence of morphological markers between adjectives and adverbs in Chinese leads learners to omit '-ly'."
+      }
+    ],
+    "zeroPrepFlag": false,
+    "fixedPrepRule": "Adjective modifies nouns ('sustainable growth'); use '-ly' adverb ('sustainably') when modifying verbs.",
+    "audioPath": "/audio/economics__sustainable.mp3"
+  },
+  {
+    "id": "c1::mitigate",
+    "headword": "mitigate",
+    "ipa": "/ˈmɪt.ɪ.ɡeɪt/",
+    "pos": "v.",
+    "level": "C1",
+    "domain": "economics",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "缓解、减轻（风险、负面外部性或气候冲击）",
+    "meaningRu": "смягчать, снижать (риск или негативные последствия)",
+    "registerVariants": {
+      "B1": "make less bad",
+      "B2": "reduce negative effects",
+      "C1": "mitigate systemic financial volatility",
+      "C2": "attenuate tail-risk externalities"
+    },
+    "examples": [
+      {
+        "en": "Empirical researchers frequently mitigate systemic financial volatility.",
+        "zh": "mitigate（缓解、减轻（风险、负面外部性或气候冲击））的学术语境示例。",
+        "ru": "Академический контекст употребления «mitigate» (смягчать, снижать (риск или негативные последствия)).",
+        "contextTag": "ECONOMICS · C1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "mitigate systemic risk",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/economics__mitigate.mp3"
+  },
+  {
+    "id": "economics::externality",
+    "headword": "externality",
+    "ipa": "/ˌek.stɜːˈnæl.ə.ti/",
+    "pos": "n.",
+    "level": "C1",
+    "domain": "economics",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "外部性（市场交易对第三方产生的未定价收益或成本）",
+    "meaningRu": "экстерналия, внешний эффект (неучтённые издержки или выгоды для третьих лиц)",
+    "registerVariants": {
+      "B1": "side effect on others",
+      "B2": "unintended spillover cost",
+      "C1": "negative environmental externality",
+      "C2": "internalizing Pigouvian externalities"
+    },
+    "examples": [
+      {
+        "en": "Empirical researchers frequently negative environmental externality.",
+        "zh": "externality（外部性（市场交易对第三方产生的未定价收益或成本））的学术语境示例。",
+        "ru": "Академический контекст употребления «externality» (экстерналия, внешний эффект (неучтённые издержки или выгоды для третьих лиц)).",
+        "contextTag": "ECONOMICS · C1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "negative carbon externality",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/economics__externality.mp3"
+  },
+  {
+    "id": "economics::marginal utility",
+    "headword": "marginal utility",
+    "ipa": "/ˈmɑːdʒɪnəl juːˈtɪləti/",
+    "pos": "n.",
+    "level": "C1",
+    "domain": "economics",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "边际效用：每多消费一单位商品所带来的额外满足感",
+    "meaningRu": "предельная полезность — дополнительное удовлетворение от потребления ещё одной единицы блага",
+    "registerVariants": {
+      "B1": "the extra good feeling from one more item",
+      "B2": "the extra benefit you get from one more unit",
+      "C1": "the additional satisfaction gained from consuming one more unit",
+      "C2": "the incremental utility derived from the consumption of an additional unit of a good"
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines marginal utility as a central construct across empirical investigations.",
+        "zh": "核心语境：边际效用：每多消费一单位商品所带来的额外满足感",
+        "ru": "Контекст: предельная полезность — дополнительное удовлетворение от потребления ещё одной единицы блага",
+        "contextTag": "ECONOMICS · C1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "diminishing marginal utility",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "the marginal utility of money",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "maximize marginal utility",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "marginal utility theory",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "the marginal happy feeling",
+        "correctForm": "marginal utility",
+        "explanationZh": "Avoid word-for-word rendering of 边际的快乐感; 'utility' is the fixed economic term, not 'happiness/feeling'.",
+        "explanationRu": "Avoid word-for-word rendering of 边际的快乐感; 'utility' is the fixed economic term, not 'happiness/feeling'."
+      },
+      {
+        "language": "ruslish",
+        "wrongForm": "limit utility",
+        "correctForm": "marginal utility",
+        "explanationZh": "Russian предельная maps to 'marginal' in economics, not 'limit/ultimate'.",
+        "explanationRu": "Russian предельная maps to 'marginal' in economics, not 'limit/ultimate'."
+      }
+    ],
+    "zeroPrepFlag": false,
+    "fixedPrepRule": "the marginal utility OF sth",
+    "audioPath": "/audio/economics__marginal-utility.mp3"
+  },
+  {
+    "id": "economics::asymmetry",
+    "headword": "asymmetry",
+    "ipa": "/əˈsɪmətri/",
+    "pos": "n.",
+    "level": "C1",
+    "domain": "economics",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "不对称：交易双方拥有的信息、权力或资源不均衡（如信息不对称）",
+    "meaningRu": "асимметрия — неравенство в распределении информации, власти или ресурсов между сторонами сделки",
+    "registerVariants": {
+      "B1": "one side knows more than the other",
+      "B2": "an uneven balance between two sides",
+      "C1": "a lack of symmetry or balance in information, power or resources",
+      "C2": "a structural imbalance in the distribution of information or bargaining power between agents"
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines asymmetry as a central construct across empirical investigations.",
+        "zh": "核心语境：不对称：交易双方拥有的信息、权力或资源不均衡（如信息不对称）",
+        "ru": "Контекст: асимметрия — неравенство в распределении информации, власти или ресурсов между сторонами сделки",
+        "contextTag": "ECONOMICS · C1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "information asymmetry",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "power asymmetry",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "asymmetric information problems",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "reduce the asymmetry between buyers and sellers",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "information is not symmetric between them",
+        "correctForm": "there is information asymmetry between them",
+        "explanationZh": "信息不对称 is the fixed noun phrase 'information asymmetry', not a negative sentence.",
+        "explanationRu": "信息不对称 is the fixed noun phrase 'information asymmetry', not a negative sentence."
+      },
+      {
+        "language": "ruslish",
+        "wrongForm": "asymmetric of information",
+        "correctForm": "information asymmetry",
+        "explanationZh": "Russian асимметрия информации calqued as 'asymmetric of information'; keep the noun 'asymmetry'.",
+        "explanationRu": "Russian асимметрия информации calqued as 'asymmetric of information'; keep the noun 'asymmetry'."
+      }
+    ],
+    "zeroPrepFlag": false,
+    "fixedPrepRule": "an asymmetry BETWEEN two sides / parties",
+    "audioPath": "/audio/economics__asymmetry.mp3"
+  },
+  {
+    "id": "economics::leverage",
+    "headword": "leverage",
+    "ipa": "/ˈliːvərɪdʒ/",
+    "pos": "n.",
+    "level": "C1",
+    "domain": "economics",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "杠杆：用借入资金放大投资回报（及风险）；也指凭借优势加以利用",
+    "meaningRu": "кредитное плечо / финансовый рычаг — использование заёмных средств для увеличения доходности инвестиций",
+    "registerVariants": {
+      "B1": "using borrowed money to invest",
+      "B2": "using borrowed funds to increase potential returns",
+      "C1": "the use of debt to amplify returns on an investment",
+      "C2": "the strategic employment of fixed-cost financing to magnify operating or financial returns"
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines leverage as a central construct across empirical investigations.",
+        "zh": "核心语境：杠杆：用借入资金放大投资回报（及风险）；也指凭借优势加以利用",
+        "ru": "Контекст: кредитное плечо / финансовый рычаг — использование заёмных средств для увеличения доходности инвестиций",
+        "contextTag": "ECONOMICS · C1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "high leverage",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "leverage ratio",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "operate with heavy leverage",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "leverage one's strengths",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "ruslish",
+        "wrongForm": "credit shoulder",
+        "correctForm": "leverage",
+        "explanationZh": "Калька с «кредитное плечо» не работает: по-английски это leverage/margin, never 'credit shoulder'.",
+        "explanationRu": "Калька с «кредитное плечо» не работает: по-английски это leverage/margin, never 'credit shoulder'."
+      },
+      {
+        "language": "chinglish",
+        "wrongForm": "lever effect",
+        "correctForm": "leverage / the leverage effect",
+        "explanationZh": "杠杆效应 is 'leverage (effect)', not 'lever effect'.",
+        "explanationRu": "杠杆效应 is 'leverage (effect)', not 'lever effect'."
+      }
+    ],
+    "zeroPrepFlag": false,
+    "fixedPrepRule": "verb: leverage A INTO B; noun: with high leverage (no 'of leverage')",
+    "audioPath": "/audio/economics__leverage.mp3"
+  },
+  {
+    "id": "economics::liquidity",
+    "headword": "liquidity",
+    "ipa": "/lɪˈkwɪdəti/",
+    "pos": "n.",
+    "level": "C1",
+    "domain": "economics",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "流动性：资产以接近市价快速变现的难易程度，或市场中可用于交易的资金量",
+    "meaningRu": "ликвидность — способность актива быть быстро проданным по рыночной цене; доступность денежных средств на рынке",
+    "registerVariants": {
+      "B1": "how easily something can be turned into cash",
+      "B2": "the ease with which an asset can be converted into cash",
+      "C1": "the degree to which an asset can be traded quickly without materially affecting its price",
+      "C2": "the market depth and immediacy with which positions can be unwound at minimal transaction cost"
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines liquidity as a central construct across empirical investigations.",
+        "zh": "核心语境：流动性：资产以接近市价快速变现的难易程度，或市场中可用于交易的资金量",
+        "ru": "Контекст: ликвидность — способность актива быть быстро проданным по рыночной цене; доступность денежных средств на рынке",
+        "contextTag": "ECONOMICS · C1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "a liquidity crisis",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "inject liquidity into the market",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "ample liquidity",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "a liquidity crunch",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "fluidity of money",
+        "correctForm": "liquidity",
+        "explanationZh": "金融语境的流动性 is 'liquidity', not 'fluidity/flowing nature'.",
+        "explanationRu": "金融语境的流动性 is 'liquidity', not 'fluidity/flowing nature'."
+      },
+      {
+        "language": "ruslish",
+        "wrongForm": "liquidness",
+        "correctForm": "liquidity",
+        "explanationZh": "Ликвидность → 'liquidity'; 'liquidness' is non-standard.",
+        "explanationRu": "Ликвидность → 'liquidity'; 'liquidness' is non-standard."
+      }
+    ],
+    "zeroPrepFlag": false,
+    "fixedPrepRule": "inject liquidity INTO the market",
+    "audioPath": "/audio/economics__liquidity.mp3"
+  },
+  {
+    "id": "c1::oligopoly",
+    "headword": "oligopoly",
+    "ipa": "/ˌɒlɪˈɡɒpəli/",
+    "pos": "n.",
+    "level": "C1",
+    "domain": "economics",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "寡头垄断",
+    "meaningRu": "олигополия",
+    "registerVariants": {
+      "B1": "Market dominated by a few firms.",
+      "B2": "In everyday use, it describes market dominated by a few firms.",
+      "C1": "In academic economics contexts, it denotes market dominated by a few firms.",
+      "C2": "Within economics discourse, it refers precisely to market dominated by a few firms."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines oligopoly as a central construct across empirical investigations.",
+        "zh": "核心语境：寡头垄断",
+        "ru": "Контекст: олигополия",
+        "contextTag": "ECONOMICS · C1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "oligopoly market",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "competitive oligopoly",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "oligopoly pricing",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "The situation is more and more oligopoly.",
+        "correctForm": "The situation is becoming increasingly oligopoly.",
+        "explanationZh": "比较级渐进变化用 becoming increasingly，不用 more and more",
+        "explanationRu": "比较级渐进变化用 becoming increasingly，不用 more and more"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/economics__oligopoly.mp3"
+  },
+  {
+    "id": "c1::deflation",
+    "headword": "deflation",
+    "ipa": "/dɪˈfleɪʃn/",
+    "pos": "n.",
+    "level": "C1",
+    "domain": "economics",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "通货紧缩",
+    "meaningRu": "дефляция",
+    "registerVariants": {
+      "B1": "General fall in prices.",
+      "B2": "In everyday use, it describes general fall in prices.",
+      "C1": "In academic economics contexts, it denotes general fall in prices.",
+      "C2": "Within economics discourse, it refers precisely to general fall in prices."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines deflation as a central construct across empirical investigations.",
+        "zh": "核心语境：通货紧缩",
+        "ru": "Контекст: дефляция",
+        "contextTag": "ECONOMICS · C1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "risk of deflation",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "deflationary spiral",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "combat deflation",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "ruslish",
+        "wrongForm": "in despite of deflation",
+        "correctForm": "despite deflation / in spite of deflation",
+        "explanationZh": "despite 不加 of，或固定用 in spite of",
+        "explanationRu": "despite 不加 of，或固定用 in spite of"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/economics__deflation.mp3"
+  },
+  {
+    "id": "c1::stagflation",
+    "headword": "stagflation",
+    "ipa": "/stæɡˈfleɪʃn/",
+    "pos": "n.",
+    "level": "C1",
+    "domain": "economics",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "滞胀",
+    "meaningRu": "стагфляция",
+    "registerVariants": {
+      "B1": "Stagnation plus inflation.",
+      "B2": "In everyday use, it describes stagnation plus inflation.",
+      "C1": "In academic economics contexts, it denotes stagnation plus inflation.",
+      "C2": "Within economics discourse, it refers precisely to stagnation plus inflation."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines stagflation as a central construct across empirical investigations.",
+        "zh": "核心语境：滞胀",
+        "ru": "Контекст: стагфляция",
+        "contextTag": "ECONOMICS · C1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "1970s stagflation",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "stagflation risk",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "stagflation scenario",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "This is very stagflation so we should know it.",
+        "correctForm": "This concept is stagflation.",
+        "explanationZh": "避免口语松散句式，学术表达直接陈述概念",
+        "explanationRu": "避免口语松散句式，学术表达直接陈述概念"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/economics__stagflation.mp3"
+  },
+  {
+    "id": "c1::solvent",
+    "headword": "solvent",
+    "ipa": "/ˈsɒlvənt/",
+    "pos": "n.",
+    "level": "C1",
+    "domain": "economics",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "有偿付能力的",
+    "meaningRu": "платёжеспособный",
+    "registerVariants": {
+      "B1": "Able to pay debts.",
+      "B2": "In everyday use, it describes able to pay debts.",
+      "C1": "In academic economics contexts, it denotes able to pay debts.",
+      "C2": "Within economics discourse, it refers precisely to able to pay debts."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines solvent as a central construct across empirical investigations.",
+        "zh": "核心语境：有偿付能力的",
+        "ru": "Контекст: платёжеспособный",
+        "contextTag": "ECONOMICS · C1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "remain solvent",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "financially solvent",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "solvent firm",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "The situation is more and more solvent.",
+        "correctForm": "The situation is becoming increasingly solvent.",
+        "explanationZh": "比较级渐进变化用 becoming increasingly，不用 more and more",
+        "explanationRu": "比较级渐进变化用 becoming increasingly，不用 more and more"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/economics__solvent.mp3"
+  },
+  {
+    "id": "c1::insolvent",
+    "headword": "insolvent",
+    "ipa": "/ɪnˈsɒlvənt/",
+    "pos": "n.",
+    "level": "C1",
+    "domain": "economics",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "无偿付能力的",
+    "meaningRu": "неплатёжеспособный",
+    "registerVariants": {
+      "B1": "Unable to pay debts.",
+      "B2": "In everyday use, it describes unable to pay debts.",
+      "C1": "In academic economics contexts, it denotes unable to pay debts.",
+      "C2": "Within economics discourse, it refers precisely to unable to pay debts."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines insolvent as a central construct across empirical investigations.",
+        "zh": "核心语境：无偿付能力的",
+        "ru": "Контекст: неплатёжеспособный",
+        "contextTag": "ECONOMICS · C1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "declare insolvent",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "insolvent bank",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "become insolvent",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "ruslish",
+        "wrongForm": "it is very insolvent important",
+        "correctForm": "it is of insolvent importance",
+        "explanationZh": "正式语体用 of + 名词结构",
+        "explanationRu": "正式语体用 of + 名词结构"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/economics__insolvent.mp3"
+  },
+  {
+    "id": "c1::crowding out",
+    "headword": "crowding out",
+    "ipa": "/ˈkraʊdɪŋ aʊt/",
+    "pos": "n.",
+    "level": "C1",
+    "domain": "economics",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "挤出效应",
+    "meaningRu": "вытеснение",
+    "registerVariants": {
+      "B1": "Government spending reducing private investment.",
+      "B2": "In everyday use, it describes government spending reducing private investment.",
+      "C1": "In academic economics contexts, it denotes government spending reducing private investment.",
+      "C2": "Within economics discourse, it refers precisely to government spending reducing private investment."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines crowding out as a central construct across empirical investigations.",
+        "zh": "核心语境：挤出效应",
+        "ru": "Контекст: вытеснение",
+        "contextTag": "ECONOMICS · C1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "crowding out effect",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "partial crowding out",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "crowding out private capital",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "ruslish",
+        "wrongForm": "in despite of crowding out",
+        "correctForm": "despite crowding out / in spite of crowding out",
+        "explanationZh": "despite 不加 of，或固定用 in spite of",
+        "explanationRu": "despite 不加 of，或固定用 in spite of"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/economics__crowding-out.mp3"
+  },
+  {
+    "id": "c1::adverse selection",
+    "headword": "adverse selection",
+    "ipa": "/ˌædvɜːs sɪˈlekʃn/",
+    "pos": "n.",
+    "level": "C1",
+    "domain": "economics",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "逆向选择",
+    "meaningRu": "неблагоприятный отбор",
+    "registerVariants": {
+      "B1": "Asymmetric information before a deal.",
+      "B2": "In everyday use, it describes asymmetric information before a deal.",
+      "C1": "In academic economics contexts, it denotes asymmetric information before a deal.",
+      "C2": "Within economics discourse, it refers precisely to asymmetric information before a deal."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines adverse selection as a central construct across empirical investigations.",
+        "zh": "核心语境：逆向选择",
+        "ru": "Контекст: неблагоприятный отбор",
+        "contextTag": "ECONOMICS · C1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "adverse selection problem",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "mitigate adverse selection",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "adverse selection in insurance",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "ruslish",
+        "wrongForm": "this allows to understand adverse selection",
+        "correctForm": "this enables us to understand adverse selection",
+        "explanationZh": "allow/enable 后接宾语 + to do",
+        "explanationRu": "allow/enable 后接宾语 + to do"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/economics__adverse-selection.mp3"
+  },
+  {
+    "id": "c1::nash equilibrium",
+    "headword": "nash equilibrium",
+    "ipa": "/næʃ iːkwɪˈlɪbriəm/",
+    "pos": "n.",
+    "level": "C1",
+    "domain": "economics",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "纳什均衡",
+    "meaningRu": "равновесие Нэша",
+    "registerVariants": {
+      "B1": "No player benefits from unilateral change.",
+      "B2": "In everyday use, it describes no player benefits from unilateral change.",
+      "C1": "In academic economics contexts, it denotes no player benefits from unilateral change.",
+      "C2": "Within economics discourse, it refers precisely to no player benefits from unilateral change."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines nash equilibrium as a central construct across empirical investigations.",
+        "zh": "核心语境：纳什均衡",
+        "ru": "Контекст: равновесие Нэша",
+        "contextTag": "ECONOMICS · C1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "reach nash equilibrium",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "pure nash equilibrium",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "nash equilibrium in games",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "He is a nash equilibrium man.",
+        "correctForm": "The data show a nash equilibrium pattern.",
+        "explanationZh": "nash equilibrium 为抽象概念，不可直接修饰人",
+        "explanationRu": "nash equilibrium 为抽象概念，不可直接修饰人"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/economics__nash-equilibrium.mp3"
+  },
+  {
+    "id": "c1::utility",
+    "headword": "utility",
+    "ipa": "/juːˈtɪləti/",
+    "pos": "n.",
+    "level": "C1",
+    "domain": "economics",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "效用",
+    "meaningRu": "полезность",
+    "registerVariants": {
+      "B1": "Satisfaction from consumption.",
+      "B2": "In everyday use, it describes satisfaction from consumption.",
+      "C1": "In academic economics contexts, it denotes satisfaction from consumption.",
+      "C2": "Within economics discourse, it refers precisely to satisfaction from consumption."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines utility as a central construct across empirical investigations.",
+        "zh": "核心语境：效用",
+        "ru": "Контекст: полезность",
+        "contextTag": "ECONOMICS · C1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "marginal utility",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "utility maximization",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "diminishing utility",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "ruslish",
+        "wrongForm": "in despite of utility",
+        "correctForm": "despite utility / in spite of utility",
+        "explanationZh": "despite 不加 of，或固定用 in spite of",
+        "explanationRu": "despite 不加 of，或固定用 in spite of"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/economics__utility.mp3"
+  },
+  {
+    "id": "c1::supply shock",
+    "headword": "supply shock",
+    "ipa": "/səˈplaɪ ʃɒk/",
+    "pos": "n.",
+    "level": "C1",
+    "domain": "economics",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "供给冲击",
+    "meaningRu": "шок предложения",
+    "registerVariants": {
+      "B1": "Sudden change in supply.",
+      "B2": "In everyday use, it describes sudden change in supply.",
+      "C1": "In academic economics contexts, it denotes sudden change in supply.",
+      "C2": "Within economics discourse, it refers precisely to sudden change in supply."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines supply shock as a central construct across empirical investigations.",
+        "zh": "核心语境：供给冲击",
+        "ru": "Контекст: шок предложения",
+        "contextTag": "ECONOMICS · C1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "oil supply shock",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "negative supply shock",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "supply shock inflation",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "The situation is more and more supply shock.",
+        "correctForm": "The situation is becoming increasingly supply shock.",
+        "explanationZh": "比较级渐进变化用 becoming increasingly，不用 more and more",
+        "explanationRu": "比较级渐进变化用 becoming increasingly，不用 more and more"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/economics__supply-shock.mp3"
+  },
+  {
+    "id": "c1::sunk cost",
+    "headword": "sunk cost",
+    "ipa": "/sʌŋk kɒst/",
+    "pos": "n.",
+    "level": "C1",
+    "domain": "economics",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "沉没成本",
+    "meaningRu": "безвозвратные издержки",
+    "registerVariants": {
+      "B1": "Irrecoverable past expenditure.",
+      "B2": "In everyday use, it describes irrecoverable past expenditure.",
+      "C1": "In academic economics contexts, it denotes irrecoverable past expenditure.",
+      "C2": "Within economics discourse, it refers precisely to irrecoverable past expenditure."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines sunk cost as a central construct across empirical investigations.",
+        "zh": "核心语境：沉没成本",
+        "ru": "Контекст: безвозвратные издержки",
+        "contextTag": "ECONOMICS · C1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "ignore sunk costs",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "sunk cost fallacy",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "sunk cost trap",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "This is very sunk cost so we should know it.",
+        "correctForm": "This concept is sunk cost.",
+        "explanationZh": "避免口语松散句式，学术表达直接陈述概念",
+        "explanationRu": "避免口语松散句式，学术表达直接陈述概念"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/economics__sunk-cost.mp3"
+  },
+  {
+    "id": "c1::laissez-faire",
+    "headword": "laissez-faire",
+    "ipa": "/ˌleɪseɪ ˈfeə/",
+    "pos": "n.",
+    "level": "C1",
+    "domain": "economics",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "自由放任",
+    "meaningRu": "леңse faire, невмешательство",
+    "registerVariants": {
+      "B1": "Minimal government intervention.",
+      "B2": "In everyday use, it describes minimal government intervention.",
+      "C1": "In academic economics contexts, it denotes minimal government intervention.",
+      "C2": "Within economics discourse, it refers precisely to minimal government intervention."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines laissez-faire as a central construct across empirical investigations.",
+        "zh": "核心语境：自由放任",
+        "ru": "Контекст: леңse faire, невмешательство",
+        "contextTag": "ECONOMICS · C1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "laissez-faire policy",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "laissez-faire economics",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "laissez-faire approach",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "The situation is more and more laissez-faire.",
+        "correctForm": "The situation is becoming increasingly laissez-faire.",
+        "explanationZh": "比较级渐进变化用 becoming increasingly，不用 more and more",
+        "explanationRu": "比较级渐进变化用 becoming increasingly，不用 more and more"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/economics__laissez-faire.mp3"
+  },
+  {
+    "id": "economics::disparity",
+    "headword": "disparity",
+    "ipa": "/dɪˈspærəti/",
+    "pos": "n.",
+    "level": "C1",
+    "domain": "economics",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "（不公平的）差距；悬殊",
+    "meaningRu": "неравенство; диспропорция",
+    "registerVariants": {
+      "B1": "gap",
+      "B2": "inequality",
+      "C1": "disparity",
+      "C2": "asymmetry"
+    },
+    "examples": [
+      {
+        "en": "Empirical researchers frequently disparity.",
+        "zh": "disparity（（不公平的）差距；悬殊）的学术语境示例。",
+        "ru": "Академический контекст употребления «disparity» (неравенство; диспропорция).",
+        "contextTag": "ECONOMICS · C1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "regional disparity",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "bridge the digital disparity",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "stark disparity between",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "There is a big disparity of urban and rural schools.",
+        "correctForm": "There is a stark disparity between urban and rural schools.",
+        "explanationZh": "Direct translation from Chinese ('的') yields 'of' rather than 'between A and B'.",
+        "explanationRu": "Direct translation from Chinese ('的') yields 'of' rather than 'between A and B'."
+      }
+    ],
+    "zeroPrepFlag": false,
+    "fixedPrepRule": "Takes 'between A and B' for two-group comparisons and 'in + noun' for domains ('disparity in access').",
+    "audioPath": "/audio/economics__disparity.mp3"
+  }
+]

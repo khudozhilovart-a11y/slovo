@@ -1,0 +1,1354 @@
+{
+  "mockPapers": {
+    "version": 2,
+    "examFormat": {
+      "totalMinutes": 130,
+      "totalScaledScore": 710,
+      "parts": [
+        {
+          "id": "part1_writing",
+          "minutes": 30,
+          "weightPct": 15,
+          "maxScaled": 106.5
+        },
+        {
+          "id": "part2_listening",
+          "minutes": 30,
+          "weightPct": 35,
+          "maxScaled": 248.5
+        },
+        {
+          "id": "part3_reading",
+          "minutes": 40,
+          "weightPct": 35,
+          "maxScaled": 248.5
+        },
+        {
+          "id": "part4_translation",
+          "minutes": 30,
+          "weightPct": 15,
+          "maxScaled": 106.5
+        }
+      ]
+    },
+    "papers": [
+      {
+        "paperId": "cet6-mock-2026-01",
+        "titleEn": "Predicted Mock Paper 01 — AI Cognition, Green Policy & Cultural Heritage",
+        "titleZh": "2026全真预测卷 01 — AI认知外包、绿色转型与文博热",
+        "titleRu": "Прогнозный вариант CET-6 №01 — ИИ-когниция, зелёная политика и культурное наследие",
+        "predictionTags": [
+          "psychology",
+          "ai_education",
+          "green_economy",
+          "culture"
+        ],
+        "part1_writing": {
+          "genre": "Argumentative / Policy Essay",
+          "wordLimit": "150-200",
+          "promptEn": "For this part, you are allowed 30 minutes to write an essay on why university students must preserve independent critical thinking in an era of instant AI summarization. You should write at least 150 words but no more than 200 words.",
+          "promptZh": "论述在AI即时总结普及的时代，大学生为何仍必须保持独立批判性思维（150-200词）。",
+          "promptRu": "Напишите эссе (150–200 слов) о том, почему студентам необходимо сохранять независимое критическое мышление в эпоху мгновенных ИИ-сводок.",
+          "recommendedStructure": "Policy Concession (Acknowledge Efficiency → Expose Cognitive Cost → Propose Guardrail)",
+          "modelEssayEn": "Generative AI has undeniably transformed academic workflows, enabling students to condense dense readings in seconds. Admittedly, such tools streamline preliminary literature reviews; yet treating automated summaries as a substitute for deep reading carries a steep cognitive cost.\n\nCognitive psychologists warn that outsourcing synthesis induces 'cognitive offloading,' whereby the brain treats effortless information as disposable rather than encoding it into durable schemas. Were students to rely exclusively on machine-generated abstracts, they would gradually lose the capacity to spot subtle methodological flaws, weigh competing evidence, or formulate original hypotheses—precisely the competencies that distinguish genuine scholarship from mechanical reproduction.\n\nTo address this challenge without rejecting technological progress, universities should cultivate 'friction-preserving' study habits. Students ought to draft their own analytical outlines before consulting AI for critique, while faculty can pair written assignments with brief oral defenses. Only by anchoring efficiency in active intellectual struggle can higher education harness AI without hollowing out human judgment.",
+          "gradeAHighlights": [
+            "Were students to rely exclusively... (C1 inverted conditional)",
+            "address this challenge (zero-prep transitive verb)",
+            "Only by anchoring... can higher education... (C1 negative-restrictive inversion)"
+          ]
+        },
+        "part2_listening": {
+          "sectionA": [
+            {
+              "id": "m1-la-1",
+              "context": "Long Conversation 1 — Campus Cognitive Psychology Seminar",
+              "wpm": 150,
+              "script": "W: Professor Lin's seminar on attention spans was eye-opening, wasn't it? I assumed multitasking just slowed us down slightly. M: Actually, what struck me was the 'attention residue' finding—every time you glance at a notification, part of your working memory stays stuck on the previous task for up to twenty minutes. W: No wonder I feel exhausted after studying with my phone face-up on the desk. M: Exactly. That's why I started leaving mine in a hallway locker during exam week.",
+              "questions": [
+                {
+                  "qNum": 1,
+                  "question": "What surprised the man most about the seminar on multitasking?",
+                  "options": [
+                    "Students check their phones twenty times per lecture.",
+                    "Brief distractions leave lingering cognitive drag on working memory.",
+                    "Listening to music improves seminar note-taking speed.",
+                    "Professors are banning laptops from psychology classrooms."
+                  ],
+                  "answerIndex": 1,
+                  "paraphraseRadar": {
+                    "spoken": "working memory stays stuck on the previous task",
+                    "match": "lingering cognitive drag on working memory"
+                  },
+                  "explanationZh": "男士强调 'attention residue'（注意力残留），即每次看通知都会让工作记忆在长达20分钟内滞留在上一任务上，同义替换为B项的持续认知拖累。",
+                  "explanationRu": "Мужчину поразил эффект «остаточного внимания»: уведомления оставляют длительную когнитивную нагрузку на рабочую память (вариант B)."
+                },
+                {
+                  "qNum": 2,
+                  "question": "How does the man deal with phone distractions during exam week?",
+                  "options": [
+                    "He turns on airplane mode while keeping it on his desk.",
+                    "He installs a productivity timer app.",
+                    "He physically stores his phone outside the study room.",
+                    "He studies exclusively in group discussion rooms."
+                  ],
+                  "answerIndex": 2,
+                  "paraphraseRadar": {
+                    "spoken": "leaving mine in a hallway locker",
+                    "match": "physically stores his phone outside the study room"
+                  },
+                  "explanationZh": "男士说把手机锁在走廊储物柜里（hallway locker），对应C项“物理存放在自习室外”。",
+                  "explanationRu": "Он оставляет телефон в шкафчике в коридоре — физически вне комнаты для занятий (вариант C)."
+                }
+              ]
+            }
+          ],
+          "sectionB": [
+            {
+              "id": "m1-lb-1",
+              "context": "Passage 1 — Behavioral Nudges & Cafeteria Waste",
+              "wpm": 148,
+              "script": "Many university dining halls try to cut food waste by posting guilt-inducing slogans above trash bins, yet longitudinal audits show such lectures lose impact within three weeks. By contrast, when a campus in Gothenburg simply shrank plate diameters by two centimeters and removed serving trays, plate waste plummeted by 26 percent without a single complaint from diners.",
+              "questions": [
+                {
+                  "qNum": 9,
+                  "question": "What does the passage say about guilt-inducing anti-waste slogans?",
+                  "options": [
+                    "They cut dining hall waste by 26 percent permanently.",
+                    "Their behavioral effect fades rapidly after a few weeks.",
+                    "They anger students into boycotting the cafeteria.",
+                    "They work best when paired with larger serving trays."
+                  ],
+                  "answerIndex": 1,
+                  "paraphraseRadar": {
+                    "spoken": "lose impact within three weeks",
+                    "match": "behavioral effect fades rapidly"
+                  },
+                  "explanationZh": "原文指出标语在三周内失效（lose impact within three weeks），对应B项。",
+                  "explanationRu": "Лозунги теряют эффект уже через три недели (вариант B)."
+                }
+              ]
+            }
+          ],
+          "sectionC": [
+            {
+              "id": "m1-lc-1",
+              "context": "Lecture 1 — Urban Heat Islands & Reflective Pavements (2% per Q)",
+              "wpm": 158,
+              "script": "While reflective white pavements can lower asphalt temperatures by up to 12 degrees Celsius, urban climatologists caution against treating them as a universal fix. In dense high-rise corridors, bounced solar radiation can inadvertently heat nearby glass facades and raise pedestrian glare by nearly 18 percent. Consequently, planners increasingly pair moderate-albedo surfaces with native tree canopies that absorb radiation rather than merely redirecting it.",
+              "questions": [
+                {
+                  "qNum": 16,
+                  "question": "Why do climatologists warn against relying solely on reflective pavements in dense cities?",
+                  "options": [
+                    "They cost 18 percent more to install than dark asphalt.",
+                    "They bounce heat onto adjacent buildings and intensify glare.",
+                    "They prevent native tree roots from absorbing rainwater.",
+                    "They only cool roads by less than two degrees Celsius."
+                  ],
+                  "answerIndex": 1,
+                  "paraphraseRadar": {
+                    "spoken": "bounced solar radiation can inadvertently heat nearby glass facades",
+                    "match": "bounce heat onto adjacent buildings"
+                  },
+                  "explanationZh": "数字陷阱：18%是行人眩光增幅而非成本；核心转折在反射太阳辐射加热相邻玻璃幕墙并加剧眩光（B项）。",
+                  "explanationRu": "Ловушка с цифрой 18%: это рост бликов, а не цена. Главный риск — отражённое тепло нагревает соседние здания (вариант B)."
+                },
+                {
+                  "qNum": 17,
+                  "question": "What combined strategy do urban planners increasingly favor?",
+                  "options": [
+                    "Replacing all glass buildings with brick structures.",
+                    "Combining moderate-albedo surfaces with native shade trees.",
+                    "Closing high-rise streets to daytime pedestrian traffic.",
+                    "Painting every rooftop pure black to trap glare."
+                  ],
+                  "answerIndex": 1,
+                  "paraphraseRadar": {
+                    "spoken": "pair moderate-albedo surfaces with native tree canopies",
+                    "match": "Combining moderate-albedo surfaces with native shade trees"
+                  },
+                  "explanationZh": "结尾因果词 'Consequently' 引出核心方案：适度反照率路面 + 本土树冠遮荫（B项）。",
+                  "explanationRu": "Маркер вывода 'Consequently' указывает на сочетание умеренно отражающего покрытия и крон местных деревьев (вариант B)."
+                }
+              ]
+            }
+          ]
+        },
+        "part3_reading": {
+          "sectionA_bankedCloze": {
+            "title": "The Paradox of Algorithmic Personalization",
+            "wordBank": [
+              {
+                "code": "A",
+                "word": "attenuate",
+                "pos": "verb",
+                "polarity": "-"
+              },
+              {
+                "code": "B",
+                "word": "bolster",
+                "pos": "verb",
+                "polarity": "+"
+              },
+              {
+                "code": "C",
+                "word": "serendipity",
+                "pos": "noun",
+                "polarity": "+"
+              },
+              {
+                "code": "D",
+                "word": "homogeneous",
+                "pos": "adj",
+                "polarity": "neutral"
+              },
+              {
+                "code": "E",
+                "word": "inadvertently",
+                "pos": "adv",
+                "polarity": "neutral"
+              },
+              {
+                "code": "F",
+                "word": "proliferate",
+                "pos": "verb",
+                "polarity": "+"
+              },
+              {
+                "code": "G",
+                "word": "rigorous",
+                "pos": "adj",
+                "polarity": "+"
+              },
+              {
+                "code": "H",
+                "word": "skepticism",
+                "pos": "noun",
+                "polarity": "-"
+              }
+            ],
+            "passage": "Recommendation algorithms promise effortless discovery, yet cognitive researchers warn they may [26]______ intellectual curiosity. By curating [27]______ feeds that mirror prior clicks, platforms [28]______ narrow a reader's mental horizon and crowd out [29]______—the unexpected delight of stumbling across an unfamiliar discipline. Restoring [30]______ inquiry requires deliberate exposure to dissenting viewpoints.",
+            "answers": [
+              "A",
+              "D",
+              "E",
+              "C",
+              "G"
+            ],
+            "explanationZh": "26) 负向动词 attenuate（削弱）；27) 形容词 homogeneous（同质化的）修饰 feeds；28) 副词 inadvertently（无意中）修饰动词 narrow；29) 破折号解释“偶遇陌生学科的意外之喜”对应名词 serendipity；30) 形容词 rigorous（严谨的）修饰 inquiry。",
+            "explanationRu": "26) attenuate (ослаблять); 27) homogeneous (однородные); 28) inadvertently (непреднамеренно); 29) serendipity (счастливая случайность); 30) rigorous (строгое)."
+          },
+          "sectionB_matching": {
+            "title": "Rethinking the Four-Day Workweek in Knowledge Economies",
+            "paragraphs": [
+              {
+                "label": "A",
+                "text": "Pilot trials across 61 British firms found that trimming weekly hours by 20 percent at full pay sustained output while cutting self-reported burnout by 71 percent."
+              },
+              {
+                "label": "B",
+                "text": "Skeptics nevertheless stress that round-the-clock sectors—such as emergency healthcare, logistics, and retail—cannot compress shifts without hiring extra staff, inflating payroll expenses."
+              },
+              {
+                "label": "C",
+                "text": "Productivity gains in office trials largely stemmed from eliminating redundant status meetings and protecting uninterrupted deep-work blocks rather than forcing employees to type faster."
+              },
+              {
+                "label": "D",
+                "text": "Labor economists therefore warn that a blanket national mandate could widen the gap between salaried knowledge workers and hourly service employees."
+              }
+            ],
+            "statements": [
+              {
+                "qNum": 36,
+                "statement": "Office trials maintained output mainly by cutting unnecessary meetings and guarding focus time.",
+                "answer": "C",
+                "anchor": "eliminating redundant status meetings ↔ cutting unnecessary meetings"
+              },
+              {
+                "qNum": 37,
+                "statement": "A universal legal requirement might deepen inequality between office staff and hourly service workers.",
+                "answer": "D",
+                "anchor": "widen the gap ↔ deepen inequality"
+              },
+              {
+                "qNum": 38,
+                "statement": "Continuous-coverage industries face higher wage bills if individual shifts are shortened.",
+                "answer": "B",
+                "anchor": "inflating payroll expenses ↔ higher wage bills"
+              },
+              {
+                "qNum": 39,
+                "statement": "A UK trial involving dozens of companies recorded a sharp drop in worker exhaustion without lost output.",
+                "answer": "A",
+                "anchor": "cutting self-reported burnout by 71 percent ↔ sharp drop in worker exhaustion"
+              }
+            ]
+          },
+          "sectionC_carefulReading": {
+            "title": "Why Metric-Driven Management Backfires (Goodhart's Law)",
+            "passage": "When hospitals are rewarded strictly for shrinking emergency-room wait times, some clinics subtly reclassify waiting patients as 'under observation.' Such gaming does not prove administrators are malicious; rather, it demonstrates Goodhart's Law: once a single quantitative measure becomes an absolute target, it ceases to be a reliable measure. Effective institutions therefore pair quantitative indicators with qualitative peer audits so that staff are never forced to choose between hitting a dashboard number and delivering humane care.",
+            "questions": [
+              {
+                "qNum": 46,
+                "question": "What does the author imply about hospital administrators who reclassify waiting patients?",
+                "options": [
+                  "They deliberately falsify records to boost personal bonuses.",
+                  "They react predictably to a distorted single-metric incentive.",
+                  "They lack modern digital software to measure wait times.",
+                  "They should be replaced by automated triage algorithms."
+                ],
+                "answerIndex": 1,
+                "trapAnalysis": "Option A is an extreme-intent distortion contradicting 'does not prove administrators are malicious'.",
+                "explanationZh": "原文否定“恶意”（not malicious），用古德哈特定律说明单一指标成为绝对目标后必然扭曲行为，选B。",
+                "explanationRu": "Автор отрицает злой умысел и объясняет поведение законом Гудхарта — предсказуемой реакцией на искажённый стимул (B)."
+              },
+              {
+                "qNum": 47,
+                "question": "How do effective institutions prevent metric gaming according to the passage?",
+                "options": [
+                  "By abolishing all quantitative performance tracking completely.",
+                  "By balancing numeric metrics with qualitative peer reviews.",
+                  "By fining clinics whenever wait times fluctuate.",
+                  "By hiding dashboard numbers from senior doctors."
+                ],
+                "answerIndex": 1,
+                "trapAnalysis": "Option A uses the extreme-word trap 'abolishing all... completely'.",
+                "explanationZh": "原文末句指出将量化指标与定性同行评审（qualitative peer audits）相结合，A项含极值词 'all... completely' 为经典干扰项，选B。",
+                "explanationRu": "Вариант A содержит ловушку абсолютизации ('all... completely'); верный ответ B — сочетание метрик и качественной экспертной оценки."
+              }
+            ]
+          }
+        },
+        "part4_translation": {
+          "topic": "Museum Renaissance & Youth Cultural Identity (180–200 hanzi)",
+          "sourceZh": "近年来，越来越多的中国年轻人热衷于周末走进博物馆，甚至为了一场特展跨城出行。各地文博机构也顺势推出数字导览与沉浸式互动展陈，让沉睡在玻璃柜中的文物“活”了起来。这一“博物馆热”不仅折射出公众精神文化需求的升级，也反映出当代青年对本土历史与文化认同的自觉回归。",
+          "sourceRu": "В последние годы всё больше молодых людей в Китае с энтузиазмом посещают музеи по выходным и даже ездят в другие города ради специальных выставок. Музеи запускают цифровых гидов и иммерсивные экспозиции, «оживляя» артефакты за стеклом и отражая рост культурного самосознания молодёжи.",
+          "modelEn": "In recent years, an increasing number of young Chinese people have eagerly visited museums on weekends, even traveling across cities for special exhibitions. Cultural institutions nationwide have responded by launching digital guides and immersive interactive displays, bringing artifacts behind glass cases to life. This 'museum boom' not only reflects an upgrade in the public's cultural aspirations, but also signals a conscious return to historical and cultural identity among contemporary youth.",
+          "scoringBands": {
+            "14": "Present Perfect anchored ('have eagerly visited'), participial result ('bringing... to life'), accurate collocations ('cultural aspirations', 'conscious return').",
+            "11": "Clear meaning with minor preposition or tense slips.",
+            "8": "Chinglish literalism ('let the cultural relics live up') or tense inconsistency."
+          }
+        }
+      },
+      {
+        "paperId": "cet6-mock-2026-02",
+        "titleEn": "Predicted Mock Paper 02 — Behavioral Finance, Silver Economy & Rural Digitalization",
+        "titleZh": "2026全真预测卷 02 — 行为金融、银发经济与数字乡村振兴",
+        "titleRu": "Прогнозный вариант CET-6 №02 — Поведенческие финансы, серебряная экономика и цифровизация села",
+        "predictionTags": [
+          "economics",
+          "psychology",
+          "aging_society",
+          "rural_revitalization"
+        ],
+        "part1_writing": {
+          "genre": "Chart / Trend Commentary",
+          "wordLimit": "150-200",
+          "promptEn": "Write an essay (150–200 words) analyzing why the 'silver economy' (products and services designed for older adults) is shifting from basic healthcare toward lifelong learning, travel, and smart-home independence.",
+          "promptZh": "分析“银发经济”为何正从基础医疗护理转向终身学习、文旅休闲与适老化智能居家（150-200词）。",
+          "promptRu": "Проанализируйте в эссе (150–200 слов), почему «серебряная экономика» смещается от базового медухода к обучению, туризму и умному дому.",
+          "recommendedStructure": "Phenomenon-Mechanism (Demographic Shift → Two Drivers → Policy/Market Outlook)",
+          "modelEssayEn": "Demographic aging is often framed solely as a fiscal burden, yet a closer look at consumer markets reveals a vibrant structural shift: today's older adults are driving demand far beyond basic clinical care toward senior universities, slow travel, and smart-home autonomy.\n\nTwo forces explain this transformation. First, rising life expectancy and healthier retirement cohorts mean that millions of retirees possess both the vigor and disposable income to pursue self-actualization rather than passive convalescence. Second, digital literacy among seniors has grown markedly, enabling them to embrace age-friendly interfaces—provided firms refrain from treating older users as an afterthought.\n\nTo capture this opportunity responsibly, policymakers and enterprises must address the persistent digital divide by enforcing accessible design standards and curbing online fraud targeting seniors. When societies design cities and technologies for longevity, aging ceases to be a crisis and culminates in a more inclusive economy for every generation.",
+          "gradeAHighlights": [
+            "refrain from treating (C1 fixed-prep predicate)",
+            "address the persistent digital divide (zero-prep transitive verb)",
+            "culminates in a more inclusive economy (C1 fixed-prep predicate)"
+          ]
+        },
+        "part2_listening": {
+          "sectionA": [
+            {
+              "id": "m2-la-1",
+              "context": "Long Conversation 1 — Behavioral Economics & Subscription Inertia",
+              "wpm": 152,
+              "script": "M: I just audited my bank statement and realized I've been paying for three streaming and cloud apps I haven't opened since March. W: Classic status-quo bias. Companies count on 'friction'—making signup one click while burying cancellation behind a phone call. M: Honestly, I'm relieved regulators are finally pushing 'click-to-cancel' rules.",
+              "questions": [
+                {
+                  "qNum": 1,
+                  "question": "According to the woman, how do subscription companies exploit status-quo bias?",
+                  "options": [
+                    "By raising prices secretly every March.",
+                    "By making cancellation far harder than signing up.",
+                    "By deleting unused user accounts automatically.",
+                    "By offering free trials only to university students."
+                  ],
+                  "answerIndex": 1,
+                  "paraphraseRadar": {
+                    "spoken": "making signup one click while burying cancellation behind a phone call",
+                    "match": "making cancellation far harder than signing up"
+                  },
+                  "explanationZh": "女士用 'friction'（摩擦成本）解释商家“一键注册、电话才能退订”的不对称设计，选B。",
+                  "explanationRu": "Женщина объясняет асимметрию «трения»: подписка в один клик, а отмена — только через звонок (B)."
+                }
+              ]
+            }
+          ],
+          "sectionB": [],
+          "sectionC": [
+            {
+              "id": "m2-lc-1",
+              "context": "Lecture 1 — Psychological Safety in High-Performing Teams (2% per Q)",
+              "wpm": 156,
+              "script": "Organizational psychologist Amy Edmondson discovered a counterintuitive pattern when studying hospital nursing teams: the highest-performing units actually reported *more* medication errors than weaker units. Upon closer inspection, better teams were not making more mistakes—they felt psychologically safe enough to report near-misses openly so systemic flaws could be fixed before harming patients.",
+              "questions": [
+                {
+                  "qNum": 16,
+                  "question": "Why did the highest-performing hospital teams report more medication errors?",
+                  "options": [
+                    "They were understaffed and worked longer night shifts.",
+                    "They felt safe disclosing near-misses to fix underlying problems.",
+                    "They used stricter punishment for minor clerical mistakes.",
+                    "They treated more complex emergency patients than other units."
+                  ],
+                  "answerIndex": 1,
+                  "paraphraseRadar": {
+                    "spoken": "felt psychologically safe enough to report near-misses openly",
+                    "match": "felt safe disclosing near-misses to fix underlying problems"
+                  },
+                  "explanationZh": "讲座先抛反直觉现象，再通过 'Upon closer inspection' 揭示真相：高绩效团队并非犯错更多，而是心理安全感高、敢于上报以修复系统漏洞（B项）。",
+                  "explanationRu": "Лектор снимает парадокс: сильные команды не ошибаются чаще, а открыто сообщают о сбоях благодаря психологической безопасности (B)."
+                }
+              ]
+            }
+          ]
+        },
+        "part3_reading": {
+          "sectionA_bankedCloze": {
+            "title": "Why Sleep Consolidates Creative Insight",
+            "wordBank": [
+              {
+                "code": "A",
+                "word": "consolidate",
+                "pos": "verb",
+                "polarity": "+"
+              },
+              {
+                "code": "B",
+                "word": "impair",
+                "pos": "verb",
+                "polarity": "-"
+              },
+              {
+                "code": "C",
+                "word": "novel",
+                "pos": "adj",
+                "polarity": "+"
+              },
+              {
+                "code": "D",
+                "word": "chronic",
+                "pos": "adj",
+                "polarity": "-"
+              },
+              {
+                "code": "E",
+                "word": "selectively",
+                "pos": "adv",
+                "polarity": "neutral"
+              },
+              {
+                "code": "F",
+                "word": "fatigue",
+                "pos": "noun",
+                "polarity": "-"
+              }
+            ],
+            "passage": "Neuroimaging demonstrates that sleep is not passive downtime; rather, REM cycles [26]______ fragile daytime memories and link distant concepts into [27]______ solutions. During slow-wave sleep, the hippocampus [28]______ replays emotionally salient episodes while pruning noise. Conversely, [29]______ sleep deprivation can severely [30]______ prefrontal judgment.",
+            "answers": [
+              "A",
+              "C",
+              "E",
+              "D",
+              "B"
+            ],
+            "explanationZh": "26) consolidate（巩固记忆）；27) novel（新颖的）修饰 solutions；28) selectively（选择性地）修饰 replays；29) chronic（慢性的/长期的）修饰 sleep deprivation；30) impair（损害）修饰 judgment。",
+            "explanationRu": "26) consolidate; 27) novel; 28) selectively; 29) chronic; 30) impair."
+          },
+          "sectionB_matching": {
+            "title": "Green Hydrogen & Heavy-Industry Decarbonization",
+            "paragraphs": [
+              {
+                "label": "A",
+                "text": "While batteries easily power passenger cars, steelmaking and long-haul shipping require extreme heat or energy density that lithium cells cannot yet deliver economically."
+              },
+              {
+                "label": "B",
+                "text": "Green hydrogen—produced by splitting water with renewable electricity—offers a zero-carbon feedstock, though electrolyzer costs remain roughly double those of fossil-based gray hydrogen."
+              },
+              {
+                "label": "C",
+                "text": "Economists argue that rather than subsidizing hydrogen passenger vehicles, governments should concentrate incentives on hard-to-abate steel, fertilizer, and maritime hubs."
+              }
+            ],
+            "statements": [
+              {
+                "qNum": 36,
+                "statement": "Public subsidies should target heavy industry and shipping instead of everyday hydrogen cars.",
+                "answer": "C",
+                "anchor": "hard-to-abate steel, fertilizer, and maritime hubs ↔ heavy industry and shipping"
+              },
+              {
+                "qNum": 37,
+                "statement": "Current battery technology falls short for high-heat industrial processes like steel production.",
+                "answer": "A",
+                "anchor": "steelmaking... extreme heat... lithium cells cannot yet deliver"
+              },
+              {
+                "qNum": 38,
+                "statement": "Cleanly generated hydrogen is still roughly twice as expensive as its fossil-fuel counterpart.",
+                "answer": "B",
+                "anchor": "roughly double those of fossil-based gray hydrogen"
+              }
+            ]
+          },
+          "sectionC_carefulReading": {
+            "title": "The Illusion of Explanatory Depth",
+            "passage": "Ask adults how a zipper or a bicycle works, and most rate their understanding high—until asked to sketch the mechanism step by step. Cognitive scientists Rozenblit and Keil termed this the 'illusion of explanatory depth.' We routinely mistake familiarity with a community's shared knowledge for personal mastery. Recognizing this blind spot is not grounds for cynicism; instead, it explains why collaborative peer critique and structured retrieval practice remain essential in university seminars.",
+            "questions": [
+              {
+                "qNum": 46,
+                "question": "What triggers the collapse of the 'illusion of explanatory depth'?",
+                "options": [
+                  "Reading complex physics textbooks too quickly.",
+                  "Attempting to explain a familiar mechanism step by step.",
+                  "Discussing politics with people who hold opposing views.",
+                  "Relying on digital search engines during exams."
+                ],
+                "answerIndex": 1,
+                "trapAnalysis": "Directly anchored to 'until asked to sketch the mechanism step by step'.",
+                "explanationZh": "原文首句明确说明，直到被要求一步步画出/解释机制时，解释深度错觉才会破灭（B项）。",
+                "explanationRu": "Иллюзия разрушается, когда человека просят пошагово описать механизм (вариант B)."
+              }
+            ]
+          }
+        },
+        "part4_translation": {
+          "topic": "Digital Economy & Rural Revitalization (180–200 hanzi)",
+          "sourceZh": "近年来，随着数字基础设施向乡村地区延伸，越来越多青年创业者选择返乡发展特色农业与文旅产业。他们不仅借助直播电商拓宽了农产品销路，还把现代管理理念引入传统合作社，显著提升了当地居民的收入水平。这一趋势表明，城乡之间的要素流动正变得日益双向化与均衡化。",
+          "sourceRu": "В последние годы, по мере расширения цифровой инфраструктуры в сельские районы, всё больше молодых предпринимателей возвращаются развивать специализированное сельское хозяйство и экотуризм, расширяя сбыт через прямые трансляции и модернизируя кооперативы.",
+          "modelEn": "In recent years, as digital infrastructure has extended into rural areas, an increasing number of young entrepreneurs have chosen to return home to develop specialized agriculture and cultural tourism. Not only have they broadened market access for farm produce through livestreaming e-commerce, but they have also introduced modern management principles into traditional cooperatives, markedly raising local residents' incomes. This trend indicates that resource flows between urban and rural areas are becoming increasingly bidirectional and balanced.",
+          "scoringBands": {
+            "14": "C1 inversion ('Not only have they broadened...'), precise economic terms ('market access', 'bidirectional and balanced').",
+            "11": "Accurate overall meaning with conventional sentence structure.",
+            "8": "Literal translation of '特色农业/要素流动' with tense errors."
+          }
+        }
+      }
+    ]
+  },
+  "studios": {
+    "meta": {
+      "schemaVersion": "1.0.1",
+      "targetFile": "cet6-studios.json",
+      "generatedAt": "2026-12-06",
+      "cet6Framework": {
+        "totalReportedScore": 710,
+        "scaleRange": "220-710 (mean 500, SD 70; score >= 425 indicates meeting the Developing Goals benchmark per NEEA CET-4/6 syllabus)",
+        "sectionWeights": {
+          "listening": "35% (max reported 249 per NEEA; 35 raw pts: Q1-15 at 1 pt, Q16-25 at 2 pts per XDF test-prep breakdown; 30 min per Sohu exam guide; 140-160 wpm per NEEA syllabus)",
+          "reading": "35% (max reported 249 per NEEA; 35 raw pts: Section A 10x0.5=5 pts, Section B 10x1=10 pts, Section C 10x2=20 pts per XDF breakdown; 45 min total [7+12+26 min] per Sohu guide)",
+          "writingAndTranslation": "30% (max reported 212 per NEEA; Writing 15 raw pts + Translation 15 raw pts per XDF breakdown; Writing 30 min + Translation 25 min per Sohu guide, whereas NEEA syllabus specifies translating a 180-200 Chinese-character paragraph within 30 min)"
+        },
+        "vocabularyBenchmark": "5,418 combined CET-4/6 headwords in the NEEA official syllabus, with CET-6-specific items marked by an asterisk"
+      },
+      "sourceAuditAndLimitations": {
+        "verifiedSourcesUsed": "NEEA official CET-4/6 score norm tables and syllabi; commercial test-prep timing/raw-point breakdowns from XDF and Sohu; CET-6 cloze, reading-distractor, and vocabulary study guides; academic publications on Chinglish L1 transfer; a 2025 Russian university paper on Russian-speaker English errors; and ESL educator/tutoring blogs on Ruslish transfer.",
+        "missingArchiveGap": "Direct 2020-2026 CET-6 past-exam archives on cet.neea.edu.cn and the two 2025 Koolearn pages (m.koolearn.com/cet6/20250403/897829.html and cet6.koolearn.com/20250918/903006.html) were absent from the available evidence (the available Koolearn reading-strategy page dates to June 2014). In addition, the six-trap listening taxonomy referenced in exam prep derives from an IELTS listening guide and is adapted here alongside official CET-6 listening criteria. Accordingly, all transcripts, reading passages, and translation prompts below are original CET-6-calibrated items rather than extractions from 2020-2026 exam papers."
+      }
+    },
+    "atomicCards": [
+      {
+        "id": "cet6::discuss",
+        "headword": "discuss",
+        "ipa": "/dɪˈskʌs/",
+        "level": "B1",
+        "domain": "cet6",
+        "meaningZh": "讨论；商议（及物动词，直接接宾语）",
+        "meaningRu": "обсуждать (переходный глагол, без предлога)",
+        "registerVariants": {
+          "B1": "talk about",
+          "B2": "discuss",
+          "C1": "deliberate on",
+          "C2": "interrogate"
+        },
+        "collocations": [
+          "discuss the proposal",
+          "discuss an issue in depth",
+          "widely discussed"
+        ],
+        "l1Trap": [
+          {
+            "type": "chinglish",
+            "wrong": "We need to discuss about the digital divide.",
+            "right": "We need to discuss the digital divide.",
+            "note": "Chinese learners apply L1 coverb patterns ('关于……讨论') directly to English verbs and insert 'about' after transitive 'discuss'."
+          },
+          {
+            "type": "ruslish",
+            "wrong": "Scholars discussed about this policy.",
+            "right": "Scholars discussed this policy.",
+            "note": "Russian learners often confuse transitive verbs with prepositional frames ('говорить о') and insert unnecessary prepositions."
+          }
+        ],
+        "zeroPrepFlag": true,
+        "fixedPrepRule": "Transitive zero-preposition verb: takes a direct object with NO 'about' or 'on'.",
+        "audioPath": "/audio/discuss.mp3"
+      },
+      {
+        "id": "cet6::emphasize",
+        "headword": "emphasize",
+        "ipa": "/ˈemfəsaɪz/",
+        "level": "B2",
+        "domain": "cet6",
+        "meaningZh": "强调；着重指出",
+        "meaningRu": "подчёркивать; акцентировать",
+        "registerVariants": {
+          "B1": "stress",
+          "B2": "emphasize",
+          "C1": "underscore",
+          "C2": "foreground"
+        },
+        "collocations": [
+          "emphasize the importance of",
+          "strongly emphasize",
+          "emphasize that"
+        ],
+        "l1Trap": [
+          {
+            "type": "chinglish",
+            "wrong": "The report emphasizes on sustainable growth.",
+            "right": "The report emphasizes sustainable growth.",
+            "note": "Learners transfer Chinese prepositional framing and confuse the verb 'emphasize' (zero preposition) with the noun phrase 'place emphasis on'."
+          }
+        ],
+        "zeroPrepFlag": true,
+        "fixedPrepRule": "Zero-preposition transitive verb ('emphasize X'), whereas the noun form takes 'emphasis on X'.",
+        "audioPath": "/audio/emphasize.mp3"
+      },
+      {
+        "id": "cet6::approach",
+        "headword": "approach",
+        "ipa": "/əˈprəʊtʃ/",
+        "level": "B2",
+        "domain": "cet6",
+        "meaningZh": "接近；着手处理；方法",
+        "meaningRu": "приближаться к; подходить к (проблеме)",
+        "registerVariants": {
+          "B1": "come near",
+          "B2": "approach",
+          "C1": "address",
+          "C2": "grapple with"
+        },
+        "collocations": [
+          "approach the threshold",
+          "approach a problem systematically",
+          "a holistic approach to"
+        ],
+        "l1Trap": [
+          {
+            "type": "chinglish",
+            "wrong": "As we approach to the deadline, anxiety rises.",
+            "right": "As we approach the deadline, anxiety rises.",
+            "note": "Chinese directional coverbs ('向/朝……') encourage inserting 'to' after transitive 'approach'."
+          },
+          {
+            "type": "ruslish",
+            "wrong": "Researchers approached to the issue differently.",
+            "right": "Researchers approached the issue differently.",
+            "note": "Russian 'подходить к' requires 'к', prompting Ruslish learners to add an erroneous 'to' after the English verb."
+          }
+        ],
+        "zeroPrepFlag": true,
+        "fixedPrepRule": "Verb 'approach' takes a direct object with NO 'to'; only the noun 'approach' takes 'to' ('an approach to teaching').",
+        "audioPath": "/audio/approach.mp3"
+      },
+      {
+        "id": "cet6::marry",
+        "headword": "marry",
+        "ipa": "/ˈmæri/",
+        "level": "B1",
+        "domain": "cet6",
+        "meaningZh": "嫁；娶；与……结婚",
+        "meaningRu": "жениться на; выходить замуж за",
+        "registerVariants": {
+          "B1": "marry",
+          "B2": "get married to",
+          "C1": "wed",
+          "C2": "enter into matrimony with"
+        },
+        "collocations": [
+          "marry young",
+          "be married to",
+          "marry tradition with innovation"
+        ],
+        "l1Trap": [
+          {
+            "type": "chinglish",
+            "wrong": "She decided to marry with her college classmate.",
+            "right": "She decided to marry her college classmate.",
+            "note": "Chinese joint-action prepositions '跟/和' ('跟……结婚') lead learners to insert 'with' after 'marry'."
+          },
+          {
+            "type": "ruslish",
+            "wrong": "He has been married with a violinist for ten years.",
+            "right": "He has been married to a violinist for ten years.",
+            "note": "ESL teacher guides flag 'married with' as a recurrent Russian-speaker error; English 'married' takes 'to'."
+          }
+        ],
+        "zeroPrepFlag": true,
+        "fixedPrepRule": "Active verb 'marry' takes a direct object (no preposition); participial 'be married' requires 'to'.",
+        "audioPath": "/audio/marry.mp3"
+      },
+      {
+        "id": "cet6::refuse",
+        "headword": "refuse",
+        "ipa": "/rɪˈfjuːz/",
+        "level": "B1",
+        "domain": "cet6",
+        "meaningZh": "拒绝；回绝",
+        "meaningRu": "отказываться от; отвергать",
+        "registerVariants": {
+          "B1": "say no to",
+          "B2": "refuse",
+          "C1": "decline",
+          "C2": "repudiate"
+        },
+        "collocations": [
+          "refuse an invitation",
+          "flatly refuse",
+          "refuse to compromise"
+        ],
+        "l1Trap": [
+          {
+            "type": "ruslish",
+            "wrong": "Many elders refuse from digital banking services.",
+            "right": "Many elders refuse digital banking services.",
+            "note": "Russian 'отказаться от' uses 'от', leading learners to insert 'from' after 'refuse'."
+          }
+        ],
+        "zeroPrepFlag": true,
+        "fixedPrepRule": "Takes a direct noun object or 'to + infinitive'; never 'refuse from'.",
+        "audioPath": "/audio/refuse.mp3"
+      },
+      {
+        "id": "cet6::depend",
+        "headword": "depend",
+        "ipa": "/dɪˈpend/",
+        "level": "B1",
+        "domain": "cet6",
+        "meaningZh": "取决于；依赖",
+        "meaningRu": "зависеть от",
+        "registerVariants": {
+          "B1": "depend on",
+          "B2": "rely on",
+          "C1": "be contingent upon",
+          "C2": "hinge on"
+        },
+        "collocations": [
+          "depend heavily on",
+          "depend on local funding",
+          "it depends"
+        ],
+        "l1Trap": [
+          {
+            "type": "ruslish",
+            "wrong": "Heritage preservation depends from community participation.",
+            "right": "Heritage preservation depends on community participation.",
+            "note": "Russian 'зависеть от' maps literally to 'from', producing the pervasive Ruslish error 'depend from'."
+          }
+        ],
+        "zeroPrepFlag": false,
+        "fixedPrepRule": "Always takes 'on' or 'upon' before a noun or gerund (never 'from').",
+        "audioPath": "/audio/depend.mp3"
+      },
+      {
+        "id": "cet6::interested",
+        "headword": "interested",
+        "ipa": "/ˈɪntrəstɪd/",
+        "level": "B1",
+        "domain": "cet6",
+        "meaningZh": "感兴趣的；关心的",
+        "meaningRu": "заинтересованный в",
+        "registerVariants": {
+          "B1": "interested in",
+          "B2": "curious about",
+          "C1": "invested in",
+          "C2": "absorbed by"
+        },
+        "collocations": [
+          "keenly interested in",
+          "express interest in",
+          "interested in pursuing"
+        ],
+        "l1Trap": [
+          {
+            "type": "ruslish",
+            "wrong": "Young artisans are interested by digital storytelling.",
+            "right": "Young artisans are interested in digital storytelling.",
+            "note": "Russian learners frequently substitute 'by' for 'in' ('interested by' instead of 'interested in')."
+          },
+          {
+            "type": "chinglish",
+            "wrong": "I am very interest in this topic.",
+            "right": "I am very interested in this topic.",
+            "note": "Chinese lacks morphological suffixes separating verbs, nouns, and participial adjectives, causing base-form substitution."
+          }
+        ],
+        "zeroPrepFlag": false,
+        "fixedPrepRule": "Requires 'in' before nouns/gerunds ('interested in doing'), never 'by'.",
+        "audioPath": "/audio/interested.mp3"
+      },
+      {
+        "id": "cet6::listen",
+        "headword": "listen",
+        "ipa": "/ˈlɪsn/",
+        "level": "B1",
+        "domain": "cet6",
+        "meaningZh": "倾听；听取",
+        "meaningRu": "слушать (кого-то / что-то)",
+        "registerVariants": {
+          "B1": "listen to",
+          "B2": "pay attention to",
+          "C1": "heed",
+          "C2": "attend closely to"
+        },
+        "collocations": [
+          "listen attentively to",
+          "listen to stakeholders",
+          "listen for subtle cues"
+        ],
+        "l1Trap": [
+          {
+            "type": "ruslish",
+            "wrong": "Candidates must listen the recording carefully.",
+            "right": "Candidates must listen to the recording carefully.",
+            "note": "Russian 'слушать' governs the accusative case directly without a preposition, so Russian speakers often drop 'to'."
+          }
+        ],
+        "zeroPrepFlag": false,
+        "fixedPrepRule": "Intransitive verb requiring 'to' before any auditory target (or 'for' when listening out for a cue).",
+        "audioPath": "/audio/listen.mp3"
+      },
+      {
+        "id": "cet6::inevitable",
+        "headword": "inevitable",
+        "ipa": "/ɪnˈevɪtəbl/",
+        "level": "C1",
+        "domain": "cet6",
+        "meaningZh": "不可避免的；必然发生的",
+        "meaningRu": "неизбежный; неминуемый",
+        "registerVariants": {
+          "B1": "certain",
+          "B2": "unavoidable",
+          "C1": "inevitable",
+          "C2": "ineluctable"
+        },
+        "collocations": [
+          "inevitable consequence",
+          "virtually inevitable",
+          "an inevitable trade-off"
+        ],
+        "l1Trap": [
+          {
+            "type": "chinglish",
+            "wrong": "Technological change is inevitably unavoidable.",
+            "right": "Technological change is inevitable.",
+            "note": "Vocabulary redundancy is identified as a primary Chinglish error pattern in cross-linguistic studies."
+          }
+        ],
+        "zeroPrepFlag": false,
+        "fixedPrepRule": "High-frequency CET-6 qualifier ('inevitably' in core adverb lists) often tested in extreme-word distractor checks.",
+        "audioPath": "/audio/inevitable.mp3"
+      },
+      {
+        "id": "cet6::vulnerable",
+        "headword": "vulnerable",
+        "ipa": "/ˈvʌlnərəbl/",
+        "level": "C1",
+        "domain": "cet6",
+        "meaningZh": "易受伤害的；脆弱的",
+        "meaningRu": "уязвимый (для / перед)",
+        "registerVariants": {
+          "B1": "weak",
+          "B2": "at risk",
+          "C1": "vulnerable",
+          "C2": "susceptible"
+        },
+        "collocations": [
+          "vulnerable to digital exclusion",
+          "economically vulnerable",
+          "render communities vulnerable"
+        ],
+        "l1Trap": [
+          {
+            "type": "ruslish",
+            "wrong": "Rural networks are vulnerable for extreme weather.",
+            "right": "Rural networks are vulnerable to extreme weather.",
+            "note": "Russian-to-English preposition mismatches frequently substitute 'for' where English adjectives require 'to'."
+          }
+        ],
+        "zeroPrepFlag": false,
+        "fixedPrepRule": "Always pairs with 'to' ('vulnerable to X'), never 'for' or 'against'.",
+        "audioPath": "/audio/vulnerable.mp3"
+      },
+      {
+        "id": "cet6::subtle",
+        "headword": "subtle",
+        "ipa": "/ˈsʌtl/",
+        "level": "C1",
+        "domain": "cet6",
+        "meaningZh": "微妙的；细微的；精巧的",
+        "meaningRu": "тонкий; едва уловимый",
+        "registerVariants": {
+          "B1": "small",
+          "B2": "slight",
+          "C1": "subtle",
+          "C2": "nuanced"
+        },
+        "collocations": [
+          "subtle distinction",
+          "subtle shift in tone",
+          "subtle thermal fluctuations"
+        ],
+        "l1Trap": [
+          {
+            "type": "chinglish",
+            "wrong": "There is a delicate and subtle tiny difference.",
+            "right": "There is a subtle distinction.",
+            "note": "Stacking near-synonyms reflects Chinglish lexical redundancy."
+          }
+        ],
+        "zeroPrepFlag": false,
+        "fixedPrepRule": "CET-6 core adjective with silent 'b' (/ˈsʌtl/); signals calibrated academic nuance.",
+        "audioPath": "/audio/subtle.mp3"
+      },
+      {
+        "id": "psychology::perception",
+        "headword": "perception",
+        "ipa": "/pəˈsepʃn/",
+        "level": "C1",
+        "domain": "psychology",
+        "meaningZh": "感知；认知；看法",
+        "meaningRu": "восприятие; представление",
+        "registerVariants": {
+          "B1": "view",
+          "B2": "impression",
+          "C1": "perception",
+          "C2": "apperception"
+        },
+        "collocations": [
+          "cognitive perception",
+          "public perception of risk",
+          "distort perception"
+        ],
+        "l1Trap": [
+          {
+            "type": "ruslish",
+            "wrong": "Public perception about AI remains cautious.",
+            "right": "Public perception of AI remains cautious.",
+            "note": "Because Russian relies heavily on its six-case system where English relies on fixed prepositions, learners misselect 'about' instead of 'of'."
+          }
+        ],
+        "zeroPrepFlag": false,
+        "fixedPrepRule": "Takes 'of' ('perception of risk'), or 'that + clause' when introducing propositional content.",
+        "audioPath": "/audio/perception.mp3"
+      },
+      {
+        "id": "economics::sustainable",
+        "headword": "sustainable",
+        "ipa": "/səˈsteɪnəbl/",
+        "level": "B2",
+        "domain": "economics",
+        "meaningZh": "可持续的；能长期维持的",
+        "meaningRu": "устойчивый; экологически сбалансированный",
+        "registerVariants": {
+          "B1": "long-lasting",
+          "B2": "sustainable",
+          "C1": "ecologically viable",
+          "C2": "self-perpetuating"
+        },
+        "collocations": [
+          "sustainable development",
+          "fiscally sustainable",
+          "sustainable urban planning"
+        ],
+        "l1Trap": [
+          {
+            "type": "chinglish",
+            "wrong": "We should develop the economy sustainable.",
+            "right": "We should develop the economy sustainably.",
+            "note": "Absence of morphological markers between adjectives and adverbs in Chinese leads learners to omit '-ly'."
+          }
+        ],
+        "zeroPrepFlag": false,
+        "fixedPrepRule": "Adjective modifies nouns ('sustainable growth'); use '-ly' adverb ('sustainably') when modifying verbs.",
+        "audioPath": "/audio/sustainable.mp3"
+      },
+      {
+        "id": "economics::disparity",
+        "headword": "disparity",
+        "ipa": "/dɪˈspærəti/",
+        "level": "C1",
+        "domain": "economics",
+        "meaningZh": "（不公平的）差距；悬殊",
+        "meaningRu": "неравенство; диспропорция",
+        "registerVariants": {
+          "B1": "gap",
+          "B2": "inequality",
+          "C1": "disparity",
+          "C2": "asymmetry"
+        },
+        "collocations": [
+          "regional disparity",
+          "bridge the digital disparity",
+          "stark disparity between"
+        ],
+        "l1Trap": [
+          {
+            "type": "chinglish",
+            "wrong": "There is a big disparity of urban and rural schools.",
+            "right": "There is a stark disparity between urban and rural schools.",
+            "note": "Direct translation from Chinese ('的') yields 'of' rather than 'between A and B'."
+          }
+        ],
+        "zeroPrepFlag": false,
+        "fixedPrepRule": "Takes 'between A and B' for two-group comparisons and 'in + noun' for domains ('disparity in access').",
+        "audioPath": "/audio/disparity.mp3"
+      },
+      {
+        "id": "philosophy::autonomy",
+        "headword": "autonomy",
+        "ipa": "/ɔːˈtɒnəmi/",
+        "level": "C1",
+        "domain": "philosophy",
+        "meaningZh": "自主权；自治；自律",
+        "meaningRu": "автономия; самостоятельность",
+        "registerVariants": {
+          "B1": "freedom",
+          "B2": "independence",
+          "C1": "autonomy",
+          "C2": "self-determination"
+        },
+        "collocations": [
+          "personal autonomy",
+          "erode moral autonomy",
+          "institutional autonomy"
+        ],
+        "l1Trap": [
+          {
+            "type": "ruslish",
+            "wrong": "Algorithms may reduce an autonomy of citizens.",
+            "right": "Algorithms may reduce the autonomy of citizens.",
+            "note": "Russian lacks definite and indefinite articles, making article selection ('a/an/the') one of the most frequent Ruslish errors."
+          }
+        ],
+        "zeroPrepFlag": false,
+        "fixedPrepRule": "Uncountable in general philosophical sense ('personal autonomy'); takes 'from' when expressing independence from external control.",
+        "audioPath": "/audio/autonomy.mp3"
+      },
+      {
+        "id": "physics::entropy",
+        "headword": "entropy",
+        "ipa": "/ˈentrəpi/",
+        "level": "C2",
+        "domain": "physics",
+        "meaningZh": "熵（热力学中衡量系统无序度的物理量）",
+        "meaningRu": "энтропия",
+        "registerVariants": {
+          "B1": "disorder",
+          "B2": "randomness",
+          "C1": "thermodynamic disorder",
+          "C2": "entropy"
+        },
+        "collocations": [
+          "rising entropy",
+          "increase in entropy",
+          "minimize information entropy"
+        ],
+        "l1Trap": [
+          {
+            "type": "ruslish",
+            "wrong": "An entropy always increases in an isolated system.",
+            "right": "Entropy always increases in an isolated system.",
+            "note": "Because Russian lacks 'a/an' and 'the', learners sometimes over-insert articles before uncountable abstract nouns."
+          },
+          {
+            "type": "chinglish",
+            "wrong": "Entropy always increase in isolated system.",
+            "right": "Entropy always increases in an isolated system.",
+            "note": "Chinese lacks '-s' verb agreement and English articles, causing simultaneous omission of '-s' and 'an'."
+          }
+        ],
+        "zeroPrepFlag": false,
+        "fixedPrepRule": "Uncountable in general thermodynamic laws (no 'a/an'); use 'the entropy of...' for a defined system.",
+        "audioPath": "/audio/entropy.mp3"
+      }
+    ],
+    "syntaxSentences": [
+      {
+        "id": "syn-01",
+        "sentence": "Rarely have digital initiatives bridged the rural connectivity gap without sustained local investment, which suggests that infrastructure alone may not suffice.",
+        "targetCardIds": [
+          "economics::disparity",
+          "economics::sustainable"
+        ],
+        "spans": [
+          {
+            "start": 0,
+            "end": 11,
+            "role": "Inversion"
+          },
+          {
+            "start": 12,
+            "end": 31,
+            "role": "Subject"
+          },
+          {
+            "start": 32,
+            "end": 39,
+            "role": "Predicate"
+          },
+          {
+            "start": 144,
+            "end": 159,
+            "role": "Hedging"
+          }
+        ]
+      },
+      {
+        "id": "syn-02",
+        "sentence": "Rooted in centuries of communal practice, intangible cultural heritage is increasingly preserved through digital archiving, though commercialization could erode its authenticity.",
+        "targetCardIds": [
+          "philosophy::autonomy"
+        ],
+        "spans": [
+          {
+            "start": 0,
+            "end": 40,
+            "role": "Participle"
+          },
+          {
+            "start": 42,
+            "end": 70,
+            "role": "Subject"
+          },
+          {
+            "start": 71,
+            "end": 96,
+            "role": "Passive"
+          },
+          {
+            "start": 149,
+            "end": 160,
+            "role": "Hedging"
+          }
+        ]
+      },
+      {
+        "id": "syn-03",
+        "sentence": "It is sustainable urban planning that mitigates climate risk while balancing economic growth.",
+        "targetCardIds": [
+          "economics::sustainable"
+        ],
+        "spans": [
+          {
+            "start": 0,
+            "end": 37,
+            "role": "Cleft"
+          },
+          {
+            "start": 38,
+            "end": 47,
+            "role": "Predicate"
+          }
+        ]
+      },
+      {
+        "id": "syn-04",
+        "sentence": "Policy scholars often discuss the digital divide and emphasize equitable access, yet empirical findings remain somewhat inconclusive.",
+        "targetCardIds": [
+          "cet6::discuss",
+          "cet6::emphasize"
+        ],
+        "spans": [
+          {
+            "start": 0,
+            "end": 15,
+            "role": "Subject"
+          },
+          {
+            "start": 22,
+            "end": 29,
+            "role": "Predicate"
+          },
+          {
+            "start": 53,
+            "end": 62,
+            "role": "Predicate"
+          },
+          {
+            "start": 104,
+            "end": 132,
+            "role": "Hedging"
+          }
+        ]
+      },
+      {
+        "id": "syn-05",
+        "sentence": "Confronted with rising entropy, physicists must measure subtle thermal fluctuations, nor can engineers ignore energy dissipation.",
+        "targetCardIds": [
+          "physics::entropy",
+          "cet6::subtle"
+        ],
+        "spans": [
+          {
+            "start": 0,
+            "end": 30,
+            "role": "Participle"
+          },
+          {
+            "start": 32,
+            "end": 42,
+            "role": "Subject"
+          },
+          {
+            "start": 43,
+            "end": 55,
+            "role": "Predicate"
+          },
+          {
+            "start": 85,
+            "end": 92,
+            "role": "Inversion"
+          }
+        ]
+      },
+      {
+        "id": "syn-06",
+        "sentence": "Cognitive perception is heavily shaped by prior expectations, which presumably explains why eyewitness accounts vary.",
+        "targetCardIds": [
+          "psychology::perception"
+        ],
+        "spans": [
+          {
+            "start": 0,
+            "end": 20,
+            "role": "Subject"
+          },
+          {
+            "start": 21,
+            "end": 38,
+            "role": "Passive"
+          },
+          {
+            "start": 68,
+            "end": 87,
+            "role": "Hedging"
+          }
+        ]
+      },
+      {
+        "id": "syn-07",
+        "sentence": "Older residents remain vulnerable to digital exclusion unless public portals depend on plain interfaces.",
+        "targetCardIds": [
+          "cet6::vulnerable",
+          "cet6::depend"
+        ],
+        "spans": [
+          {
+            "start": 0,
+            "end": 15,
+            "role": "Subject"
+          },
+          {
+            "start": 77,
+            "end": 83,
+            "role": "Predicate"
+          }
+        ]
+      }
+    ]
+  },
+  "listeningDrills": {
+    "version": 1,
+    "drills": [
+      {
+        "id": "drill-num-1",
+        "category": "numbers_traps",
+        "script": "Initially projected at 40 million dollars, the transit overhaul actually closed at 14.5 million, though ridership rose only 13 percent instead of the anticipated 30.",
+        "question": "What were the final project cost and actual ridership increase?",
+        "options": [
+          "$40M / 30%",
+          "$14.5M / 13%",
+          "$14.5M / 30%",
+          "$40M / 13%"
+        ],
+        "answerIndex": 1,
+        "explanationZh": "六级经典十几/几十辨音（14 vs 40, 13 vs 30）+ 预期(projected/anticipated)与实际(actually/only)对比。",
+        "explanationRu": "Классическая фонетическая ловушка (14 vs 40, 13 vs 30) и контраст плана с фактом."
+      },
+      {
+        "id": "drill-num-2",
+        "category": "numbers_traps",
+        "script": "Enrollment in the cognitive neuroscience track climbed from 190 students in 2019 to 380 by 2024, while the dropout rate was cut in half from 16 percent to 8 percent.",
+        "question": "What happened to the program's dropout rate by 2024?",
+        "options": [
+          "It rose to 16 percent.",
+          "It dropped to 8 percent.",
+          "It fell by 19 percent.",
+          "It doubled to 32 percent."
+        ],
+        "answerIndex": 1,
+        "explanationZh": "听清 'cut in half from 16% to 8%'，排除年份数字 19/24 干扰。",
+        "explanationRu": "Отсев сократился вдвое — с 16% до 8%."
+      },
+      {
+        "id": "drill-att-1",
+        "category": "attitude_shift",
+        "script": "The automated grading rubric looks impressively objective on paper; admittedly, it cuts marking time in half—yet I doubt any checklist can capture genuine intellectual originality.",
+        "question": "What is the speaker's overall stance on the automated rubric?",
+        "options": [
+          "Unreservedly enthusiastic",
+          "Skeptical despite acknowledging efficiency",
+          "Completely indifferent",
+          "Hostile to all university grading"
+        ],
+        "answerIndex": 1,
+        "explanationZh": "'admittedly' 让步承认效率，'yet I doubt...' 引出真实态度：持怀疑态度。",
+        "explanationRu": "Уступка 'admittedly' сменяется скепсисом после 'yet I doubt...'."
+      },
+      {
+        "id": "drill-att-2",
+        "category": "attitude_shift",
+        "script": "Early critics dismissed open-office layouts as mere cost-cutting, and while noise remains an annoyance, our longitudinal survey actually revealed stronger cross-departmental mentorship.",
+        "question": "What did the speaker's survey find about open-office layouts?",
+        "options": [
+          "They eliminated workplace noise completely.",
+          "They fostered better cross-team mentoring despite noise issues.",
+          "They failed to save any office rent.",
+          "They caused senior staff to resign."
+        ],
+        "answerIndex": 1,
+        "explanationZh": "先提早期批评与噪音，再用 'actually revealed' 反转到跨部门指导增强（B项）。",
+        "explanationRu": "После упоминания критики и шума маркер 'actually revealed' выводит главный плюс — межотдельское наставничество."
+      },
+      {
+        "id": "drill-para-1",
+        "category": "paraphrase_radar",
+        "script": "Rather than treating anxiety purely as a defect to erase, evolutionary psychologists view moderate stress as an adaptive signal alerting us to high-stakes priorities.",
+        "question": "How do evolutionary psychologists interpret moderate stress?",
+        "options": [
+          "As a medical defect requiring immediate erasure.",
+          "As a useful cue highlighting important goals.",
+          "As proof of poor time management.",
+          "As an unavoidable result of modern smartphones."
+        ],
+        "answerIndex": 1,
+        "explanationZh": "'adaptive signal alerting us to high-stakes priorities' 同义替换为 'useful cue highlighting important goals'。",
+        "explanationRu": "'adaptive signal' перефразировано как 'useful cue'."
+      }
+    ]
+  }
+}

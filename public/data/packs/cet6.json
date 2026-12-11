@@ -1,0 +1,4543 @@
+[
+  {
+    "id": "cet6-attribute",
+    "headword": "attribute",
+    "ipa": "/əˈtrɪbjuːt/ (v.) · /ˈætrɪbjuːt/ (n.)",
+    "pos": "v. / n.",
+    "level": "C1",
+    "domain": "cet6",
+    "subdomain": "High-Frequency Verbs",
+    "meaningZh": "v. 将……归因于（attribute A to B）；n. 属性，特质",
+    "meaningRu": "v. приписывать, относить на счёт (attribute A to B); n. атрибут, свойство",
+    "registerVariants": {
+      "B1": "say something is caused by",
+      "B2": "credit or blame as a cause",
+      "C1": "attribute an outcome to structural factors",
+      "C2": "empirically attribute variance to covariates"
+    },
+    "examples": [
+      {
+        "en": "Economists largely attribute the surge in museum attendance to immersive digital curation.",
+        "zh": "经济学家大多将博物馆客流激增归因于沉浸式数字策展。",
+        "ru": "Экономисты во многом приписывают рост посещаемости музеев иммерсивным цифровым экспозициям.",
+        "contextTag": "CET-6 Translation & Reading"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "attribute A to B",
+        "zh": "把 A 归因于 B",
+        "ru": "приписывать A причине B"
+      },
+      {
+        "phrase": "be widely attributed to",
+        "zh": "普遍被归因于",
+        "ru": "широко объясняться чем-либо"
+      }
+    ],
+    "fixedPrepRule": "attribute A to B (不可误用 for 或 with)",
+    "wordFamily": {
+      "verb": "attribute",
+      "noun": "attribution",
+      "adj": "attributable"
+    },
+    "audioPath": "/audio/cet6__attribute.mp3"
+  },
+  {
+    "id": "cet6-mitigate",
+    "headword": "mitigate",
+    "ipa": "/ˈmɪtɪɡeɪt/",
+    "pos": "v.",
+    "level": "C1",
+    "domain": "cet6",
+    "subdomain": "High-Frequency Verbs",
+    "meaningZh": "缓解，减轻（风险、负面后果或气候/经济冲击）",
+    "meaningRu": "смягчать, снижать остроту (рисков, негативных последствий)",
+    "registerVariants": {
+      "B1": "make less bad",
+      "B2": "reduce negative impact",
+      "C1": "mitigate systemic risks",
+      "C2": "proactively mitigate downstream externalities"
+    },
+    "examples": [
+      {
+        "en": "Targeted subsidies can mitigate the transitional costs borne by rural households during decarbonization.",
+        "zh": "精准补贴能够缓解脱碳转型期农村家庭承担的过渡成本。",
+        "ru": "Адресные субсидии способны смягчить переходные издержки сельских домохозяйств при декарбонизации.",
+        "contextTag": "CET-6 Writing Policy Frame"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "mitigate risks",
+        "zh": "缓释风险",
+        "ru": "снижать риски"
+      },
+      {
+        "phrase": "mitigating factors",
+        "zh": "减轻情节/缓解因素",
+        "ru": "смягчающие факторы"
+      }
+    ],
+    "wordFamily": {
+      "verb": "mitigate",
+      "noun": "mitigation",
+      "adj": "mitigating"
+    },
+    "audioPath": "/audio/cet6__mitigate.mp3"
+  },
+  {
+    "id": "cet6-exacerbate",
+    "headword": "exacerbate",
+    "ipa": "/ɪɡˈzæsərbeɪt/",
+    "pos": "v.",
+    "level": "C1",
+    "domain": "cet6",
+    "subdomain": "High-Frequency Verbs",
+    "meaningZh": "加剧，恶化（本已严峻的危机、不平等或焦虑）",
+    "meaningRu": "усугублять, обострять (существующий кризис или неравенство)",
+    "registerVariants": {
+      "B1": "make worse",
+      "B2": "worsen an existing problem",
+      "C1": "exacerbate regional disparities",
+      "C2": "precipitate and exacerbate structural fragility"
+    },
+    "examples": [
+      {
+        "en": "Unregulated algorithmic feeds may exacerbate adolescent anxiety and social comparison.",
+        "zh": "缺乏监管的算法信息流可能会加剧青少年焦虑与社会比较。",
+        "ru": "Нерегулируемые алгоритмические ленты могут усугублять подростковую тревожность и социальное сравнение.",
+        "contextTag": "CET-6 Reading Careful"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "exacerbate inequality",
+        "zh": "加剧不平等",
+        "ru": "усугублять неравенство"
+      },
+      {
+        "phrase": "exacerbate tensions",
+        "zh": "激化矛盾",
+        "ru": "обострять напряжённость"
+      }
+    ],
+    "wordFamily": {
+      "verb": "exacerbate",
+      "noun": "exacerbation"
+    },
+    "audioPath": "/audio/cet6__exacerbate.mp3"
+  },
+  {
+    "id": "cet6-stem-from",
+    "headword": "stem from",
+    "ipa": "/stem frɒm/",
+    "pos": "v. phr.",
+    "level": "C1",
+    "domain": "cet6",
+    "subdomain": "Fixed-Prep Predicates",
+    "meaningZh": "源于，由……导致（学术因果句式核心动词短语）",
+    "meaningRu": "проистекать из, быть обусловленным чем-либо",
+    "registerVariants": {
+      "B1": "come from",
+      "B2": "result from",
+      "C1": "stem from deep-seated incentives",
+      "C2": "stem intrinsically from institutional asymmetry"
+    },
+    "examples": [
+      {
+        "en": "Many translation errors in CET-6 stem from literal word-for-word rendering of Chinese topic-comment clauses.",
+        "zh": "许多六级翻译失误源于对汉语主题-评论句式的逐字直译。",
+        "ru": "Многие ошибки перевода в CET-6 проистекают из дословной кальки исходных конструкций.",
+        "contextTag": "CET-6 Core Predicate"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "stem primarily from",
+        "zh": "主要源于",
+        "ru": "проистекать прежде всего из"
+      }
+    ],
+    "fixedPrepRule": "stem from + [cause] (固定搭配 from，且无被动语态)",
+    "wordFamily": {
+      "verb": "stem"
+    },
+    "audioPath": "/audio/cet6__stem-from.mp3"
+  },
+  {
+    "id": "cet6-grapple-with",
+    "headword": "grapple with",
+    "ipa": "/ˈɡræpəl wɪð/",
+    "pos": "v. phr.",
+    "level": "C1",
+    "domain": "cet6",
+    "subdomain": "Fixed-Prep Predicates",
+    "meaningZh": "努力应对，设法攻克（棘手的社会、伦理或政策难题）",
+    "meaningRu": "бороться с, пытаться разрешить (сложную дилемму или кризис)",
+    "registerVariants": {
+      "B1": "try hard to deal with",
+      "B2": "struggle to solve",
+      "C1": "grapple with demographic aging",
+      "C2": "grapple dialectically with regulatory trade-offs"
+    },
+    "examples": [
+      {
+        "en": "Universities worldwide are grappling with how to preserve authentic writing assessment in the AI era.",
+        "zh": "全球高校正努力应对如何在人工智能时代守护真实写作评估这一难题。",
+        "ru": "Университеты мира ищут способы сохранить подлинную оценку письменных работ в эпоху ИИ.",
+        "contextTag": "CET-6 Writing"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "grapple with a dilemma",
+        "zh": "应对两难困境",
+        "ru": "разрешать дилемму"
+      }
+    ],
+    "fixedPrepRule": "grapple with + [problem/dilemma]",
+    "wordFamily": {
+      "verb": "grapple"
+    },
+    "audioPath": "/audio/cet6__grapple-with.mp3"
+  },
+  {
+    "id": "cet6-emphasize",
+    "headword": "emphasize",
+    "ipa": "/ˈemfəsaɪz/",
+    "pos": "v.",
+    "level": "B2",
+    "domain": "cet6",
+    "subdomain": "Zero-Prep Verbs",
+    "meaningZh": "强调，着重指出（零介词及物动词，绝不加 on/about）",
+    "meaningRu": "подчёркивать, акцентировать (переходный глагол БЕЗ предлога on)",
+    "registerVariants": {
+      "B1": "say strongly",
+      "B2": "emphasize the value of",
+      "C1": "underscore and emphasize",
+      "C2": "foreground empirically"
+    },
+    "examples": [
+      {
+        "en": "Policy analysts emphasize equitable access to eldercare rather than mere infrastructure expansion.",
+        "zh": "政策分析人士强调养老服务的公平可及性，而非单纯的基础设施扩张。",
+        "ru": "Аналитики подчёркивают равный доступ к уходу за пожилыми, а не просто расширение инфраструктуры.",
+        "contextTag": "Zero-Prep Guardrail"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "emphasize the urgency of",
+        "zh": "强调……的紧迫性",
+        "ru": "подчёркивать срочность"
+      },
+      {
+        "phrase": "place emphasis on",
+        "zh": "重视（名词形态用 on）",
+        "ru": "делать акцент на (с сущ. emphasis)"
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "emphasize on digital literacy",
+        "correctForm": "emphasize digital literacy",
+        "explanationZh": "动词 emphasize 后禁止加 on；只有名词 emphasis 才搭配 on。",
+        "explanationRu": "После глагола emphasize предлог on запрещён; on используется только с существительным emphasis."
+      }
+    ],
+    "zeroPrepFlag": true,
+    "wordFamily": {
+      "verb": "emphasize",
+      "noun": "emphasis",
+      "adj": "emphatic",
+      "adv": "emphatically"
+    },
+    "audioPath": "/audio/cet6__emphasize.mp3"
+  },
+  {
+    "id": "cet6-notwithstanding",
+    "headword": "notwithstanding",
+    "ipa": "/ˌnɒtwɪθˈstændɪŋ/",
+    "pos": "prep. / adv.",
+    "level": "C2",
+    "domain": "cet6",
+    "subdomain": "Academic Connectors",
+    "meaningZh": "尽管，虽然（高阶正式让步介词，可前置或后置）",
+    "meaningRu": "несмотря на, вопреки (высокий академический предлог уступки)",
+    "registerVariants": {
+      "B1": "even with",
+      "B2": "despite / in spite of",
+      "C1": "notwithstanding initial skepticism",
+      "C2": "methodological caveats notwithstanding"
+    },
+    "examples": [
+      {
+        "en": "Notwithstanding short-term fiscal pressures, green grid investments yielded rapid productivity dividends.",
+        "zh": "尽管存在短期财政压力，绿色电网投资仍带来了迅速的生产率红利。",
+        "ru": "Несмотря на краткосрочное бюджетное давление, инвестиции в «зелёные» сети быстро повысили производительность.",
+        "contextTag": "CET-6 C1/C2 Concession"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "notwithstanding these limitations",
+        "zh": "尽管存在这些局限",
+        "ru": "несмотря на эти ограничения"
+      }
+    ],
+    "wordFamily": {
+      "prep": "notwithstanding"
+    },
+    "audioPath": "/audio/cet6__notwithstanding.mp3"
+  },
+  {
+    "id": "cet6-paradoxically",
+    "headword": "paradoxically",
+    "ipa": "/ˌpærəˈdɒksɪkli/",
+    "pos": "adv.",
+    "level": "C1",
+    "domain": "cet6",
+    "subdomain": "Attitude & Shift Signals",
+    "meaningZh": "矛盾的是，出人意料地（六级听力与阅读高频转折信号词）",
+    "meaningRu": "парадоксальным образом (ключевой маркер поворота в аудировании и чтении CET-6)",
+    "registerVariants": {
+      "B1": "surprisingly",
+      "B2": "ironically",
+      "C1": "paradoxically",
+      "C2": "counterintuitively and paradoxically"
+    },
+    "examples": [
+      {
+        "en": "Paradoxically, hyper-connectivity through social apps has coincided with rising urban solitude.",
+        "zh": "矛盾的是，社交应用带来的高度互联却与日益加剧的城市孤独感相伴而生。",
+        "ru": "Парадоксальным образом гиперсвязность соцсетей совпала с ростом городского одиночества.",
+        "contextTag": "CET-6 Listening Attitude Shift"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "paradoxically enough",
+        "zh": "颇具讽刺意味的是",
+        "ru": "как ни парадоксально"
+      }
+    ],
+    "wordFamily": {
+      "noun": "paradox",
+      "adj": "paradoxical",
+      "adv": "paradoxically"
+    },
+    "audioPath": "/audio/cet6__paradoxically.mp3"
+  },
+  {
+    "id": "cet6-culminate-in",
+    "headword": "culminate in",
+    "ipa": "/ˈkʌlmɪneɪt ɪn/",
+    "pos": "v. phr.",
+    "level": "C1",
+    "domain": "cet6",
+    "subdomain": "Fixed-Prep Predicates",
+    "meaningZh": "以……告终；最终达到（某高潮或结果）",
+    "meaningRu": "завершаться, достигать кульминации в чём-либо",
+    "registerVariants": {
+      "B1": "end up in",
+      "B2": "finally lead to",
+      "C1": "culminate in a landmark accord",
+      "C2": "culminate in systemic institutional reform"
+    },
+    "examples": [
+      {
+        "en": "Years of community preservation efforts culminated in UNESCO recognition of the local craft.",
+        "zh": "多年的社区保护努力最终使这项地方非遗工艺获得联合国教科文组织认可。",
+        "ru": "Многолетние усилия сообщества завершились признанием ремесла наследием ЮНЕСКО.",
+        "contextTag": "CET-6 Cultural Heritage Translation"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "culminate in a breakthrough",
+        "zh": "最终促成突破",
+        "ru": "завершиться прорывом"
+      }
+    ],
+    "fixedPrepRule": "culminate in + [final outcome]",
+    "wordFamily": {
+      "verb": "culminate",
+      "noun": "culmination"
+    },
+    "audioPath": "/audio/cet6__culminate-in.mp3"
+  },
+  {
+    "id": "cet6-deprive",
+    "headword": "deprive",
+    "ipa": "/dɪˈpraɪv/",
+    "pos": "v.",
+    "level": "B2",
+    "domain": "cet6",
+    "subdomain": "Fixed-Prep Predicates",
+    "meaningZh": "剥夺，使丧失（固定搭配 deprive A of B）",
+    "meaningRu": "лишать чего-либо (жёсткая конструкция deprive A of B)",
+    "registerVariants": {
+      "B1": "take away from",
+      "B2": "deny someone access to",
+      "C1": "deprive learners of productive struggle",
+      "C2": "systematically deprive cohorts of agency"
+    },
+    "examples": [
+      {
+        "en": "Over-automating homework deprives students of the productive struggle needed for mastery.",
+        "zh": "过度自动化完成作业会剥夺学生形成深度掌握所需的有效思维磨砺。",
+        "ru": "Чрезмерная автоматизация заданий лишает студентов продуктивного усилия, нужного для освоения.",
+        "contextTag": "CET-6 Fixed Prep"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "deprive A of B",
+        "zh": "剥夺 A 的 B",
+        "ru": "лишать A права/возможности B"
+      },
+      {
+        "phrase": "sleep-deprived",
+        "zh": "睡眠不足的",
+        "ru": "страдающий от недосыпа"
+      }
+    ],
+    "fixedPrepRule": "deprive [person] of [resource]",
+    "wordFamily": {
+      "verb": "deprive",
+      "noun": "deprivation",
+      "adj": "deprived"
+    },
+    "audioPath": "/audio/cet6__deprive.mp3"
+  },
+  {
+    "id": "cet-scrutinize",
+    "headword": "scrutinize",
+    "ipa": "/ˈskruːtɪnaɪz/",
+    "pos": "v.",
+    "level": "C1",
+    "domain": "cet6",
+    "subdomain": "High-Frequency Verbs",
+    "meaningZh": "仔细审视，严格核查",
+    "meaningRu": "тщательно изучать, подвергать проверке",
+    "registerVariants": {
+      "B1": "check closely",
+      "B2": "scrutinize",
+      "C1": "scrutinize (academic register)",
+      "C2": "forensically scrutinize empirical claims"
+    },
+    "examples": [
+      {
+        "en": "Reviewers scrutinize statistical methodologies before endorsing novel policy claims.",
+        "zh": "审稿人在认可新政策主张前会严格核查其统计方法。",
+        "ru": "Рецензенты тщательно проверяют статистическую методологию выводов.",
+        "contextTag": "High-Frequency Verbs"
+      }
+    ],
+    "collocations": [],
+    "audioPath": "/audio/cet6__scrutinize.mp3"
+  },
+  {
+    "id": "cet-corroborate",
+    "headword": "corroborate",
+    "ipa": "/kəˈrɒbəreɪt/",
+    "pos": "v.",
+    "level": "C2",
+    "domain": "cet6",
+    "subdomain": "High-Frequency Verbs",
+    "meaningZh": "佐证，证实（以独立证据支持既有假说）",
+    "meaningRu": "подтверждать, подкреплять доказательствами",
+    "registerVariants": {
+      "B1": "back up",
+      "B2": "corroborate",
+      "C1": "corroborate (academic register)",
+      "C2": "independently corroborate experimental findings"
+    },
+    "examples": [
+      {
+        "en": "Archival trade records corroborate the archaeologists’ dating of the maritime route.",
+        "zh": "档案贸易记录佐证了考古学家对该海运航线的断代。",
+        "ru": "Архивные записи подтверждают датировку торгового маршрута.",
+        "contextTag": "High-Frequency Verbs"
+      }
+    ],
+    "collocations": [],
+    "audioPath": "/audio/cet6__corroborate.mp3"
+  },
+  {
+    "id": "cet-ubiquitous",
+    "headword": "ubiquitous",
+    "ipa": "/juːˈbɪkwɪtəs/",
+    "pos": "adj.",
+    "level": "C1",
+    "domain": "cet6",
+    "subdomain": "Attitude & Description",
+    "meaningZh": "无处不在的，极为普遍的",
+    "meaningRu": "вездесущий, повсеместный",
+    "registerVariants": {
+      "B1": "everywhere",
+      "B2": "ubiquitous",
+      "C1": "ubiquitous (academic register)",
+      "C2": "pervasively ubiquitous digital sensors"
+    },
+    "examples": [
+      {
+        "en": "Ubiquitous smartphone connectivity has blurred the boundary between work and rest.",
+        "zh": "无处不在的智能手机连接模糊了工作与休息的边界。",
+        "ru": "Повсеместная связь смартфонов размыла границу между работой и отдыхом.",
+        "contextTag": "Attitude & Description"
+      }
+    ],
+    "collocations": [],
+    "audioPath": "/audio/cet6__ubiquitous.mp3"
+  },
+  {
+    "id": "cet-ephemeral",
+    "headword": "ephemeral",
+    "ipa": "/ɪˈfemərəl/",
+    "pos": "adj.",
+    "level": "C2",
+    "domain": "cet6",
+    "subdomain": "Attitude & Description",
+    "meaningZh": "短暂的，转瞬即逝的",
+    "meaningRu": "эфемерный, мимолетный",
+    "registerVariants": {
+      "B1": "short-lived",
+      "B2": "ephemeral",
+      "C1": "ephemeral (academic register)",
+      "C2": "ephemeral viral attention cycles"
+    },
+    "examples": [
+      {
+        "en": "Scholars contrast ephemeral short-video trends with enduring literary traditions.",
+        "zh": "学者们将转瞬即逝的短视频风潮与历久弥新的文学传统相对照。",
+        "ru": "Исследователи противопоставляют мимолётные тренды устойчивым традициям.",
+        "contextTag": "Attitude & Description"
+      }
+    ],
+    "collocations": [],
+    "audioPath": "/audio/cet6__ephemeral.mp3"
+  },
+  {
+    "id": "cet-pragmatic",
+    "headword": "pragmatic",
+    "ipa": "/præɡˈmætɪk/",
+    "pos": "adj.",
+    "level": "C1",
+    "domain": "cet6",
+    "subdomain": "Attitude & Description",
+    "meaningZh": "务实的，注重实效的",
+    "meaningRu": "прагматичный, практический",
+    "registerVariants": {
+      "B1": "practical",
+      "B2": "pragmatic",
+      "C1": "pragmatic (academic register)",
+      "C2": "calibrated pragmatic governance"
+    },
+    "examples": [
+      {
+        "en": "A pragmatic policy roadmap balances climate ambition with regional employment stability.",
+        "zh": "务实的政策路线图在气候雄心与区域就业稳定之间取得平衡。",
+        "ru": "Прагматичная дорожная карта совмещает климатические цели и занятость.",
+        "contextTag": "Attitude & Description"
+      }
+    ],
+    "collocations": [],
+    "audioPath": "/audio/cet6__pragmatic.mp3"
+  },
+  {
+    "id": "cet-unprecedented",
+    "headword": "unprecedented",
+    "ipa": "/ʌnˈpresɪdentɪd/",
+    "pos": "adj.",
+    "level": "B2",
+    "domain": "cet6",
+    "subdomain": "CET-6 Core Adjectives",
+    "meaningZh": "史无前例的，空前的",
+    "meaningRu": "беспрецедентный, небывалый",
+    "registerVariants": {
+      "B1": "never seen before",
+      "B2": "unprecedented",
+      "C1": "unprecedented (academic register)",
+      "C2": "historically unprecedented demographic shift"
+    },
+    "examples": [
+      {
+        "en": "Museums reported unprecedented summer attendance following digital exhibition upgrades.",
+        "zh": "数字展览升级后，各大博物馆录得空前的暑期客流量。",
+        "ru": "После цифрового обновления музеи зафиксировали беспрецедентную посещаемость.",
+        "contextTag": "CET-6 Core Adjectives"
+      }
+    ],
+    "collocations": [],
+    "audioPath": "/audio/cet6__unprecedented.mp3"
+  },
+  {
+    "id": "cet-foster",
+    "headword": "foster",
+    "ipa": "/ˈfɒstər/",
+    "pos": "v.",
+    "level": "B2",
+    "domain": "cet6",
+    "subdomain": "High-Frequency Verbs",
+    "meaningZh": "培育，促进（创新、归属感、合作）",
+    "meaningRu": "способствовать, взращивать, развивать",
+    "registerVariants": {
+      "B1": "encourage",
+      "B2": "foster",
+      "C1": "foster (academic register)",
+      "C2": "institutionally foster interdisciplinary synergy"
+    },
+    "examples": [
+      {
+        "en": "Open science repositories foster transparent replication across international labs.",
+        "zh": "开放科学数据仓库促进了跨国实验室间的透明复现。",
+        "ru": "Открытые репозитории способствуют прозрачной воспроизводимости исследований.",
+        "contextTag": "High-Frequency Verbs"
+      }
+    ],
+    "collocations": [],
+    "audioPath": "/audio/cet6__foster.mp3"
+  },
+  {
+    "id": "cet-undermine",
+    "headword": "undermine",
+    "ipa": "/ˌʌndərˈmaɪn/",
+    "pos": "v.",
+    "level": "B2",
+    "domain": "cet6",
+    "subdomain": "High-Frequency Verbs",
+    "meaningZh": "逐渐削弱，破坏根基",
+    "meaningRu": "подрывать, ослаблять",
+    "registerVariants": {
+      "B1": "weaken slowly",
+      "B2": "undermine",
+      "C1": "undermine (academic register)",
+      "C2": "insidiously undermine epistemic trust"
+    },
+    "examples": [
+      {
+        "en": "Unverified synthetic citations undermine public trust in academic publishing.",
+        "zh": "未经核实的合成引文会削弱公众对学术出版的信任。",
+        "ru": "Непроверенные синтетические ссылки подрывают доверие к публикациям.",
+        "contextTag": "High-Frequency Verbs"
+      }
+    ],
+    "collocations": [],
+    "audioPath": "/audio/cet6__undermine.mp3"
+  },
+  {
+    "id": "cet-reconcile",
+    "headword": "reconcile",
+    "ipa": "/ˈrekənsaɪl/",
+    "pos": "v.",
+    "level": "C1",
+    "domain": "cet6",
+    "subdomain": "High-Frequency Verbs",
+    "meaningZh": "调和，使一致（矛盾或数据差异）",
+    "meaningRu": "примирять, согласовывать противоречия",
+    "registerVariants": {
+      "B1": "bring together",
+      "B2": "reconcile",
+      "C1": "reconcile (academic register)",
+      "C2": "dialectically reconcile competing imperatives"
+    },
+    "examples": [
+      {
+        "en": "Urban planners seek to reconcile heritage conservation with modern transit density.",
+        "zh": "城市规划者力求在历史遗产保护与现代交通密度之间达成调和。",
+        "ru": "Градостроители стремятся согласовать охрану наследия и плотность транспорта.",
+        "contextTag": "High-Frequency Verbs"
+      }
+    ],
+    "collocations": [],
+    "audioPath": "/audio/cet6__reconcile.mp3"
+  },
+  {
+    "id": "cet-catalyst",
+    "headword": "catalyst",
+    "ipa": "/ˈkætəlɪst/",
+    "pos": "n.",
+    "level": "C1",
+    "domain": "cet6",
+    "subdomain": "Abstract Nouns",
+    "meaningZh": "催化剂，促成变革的关键动因",
+    "meaningRu": "катализатор, мощный стимул перемен",
+    "registerVariants": {
+      "B1": "trigger for change",
+      "B2": "catalyst",
+      "C1": "catalyst (academic register)",
+      "C2": "structural institutional catalyst"
+    },
+    "examples": [
+      {
+        "en": "The replication debate served as a catalyst for transparent research standards.",
+        "zh": "可重复性争论成为了推动透明科研标准的催化剂。",
+        "ru": "Дискуссия о воспроизводимости стала катализатором открытых стандартов науки.",
+        "contextTag": "Abstract Nouns"
+      }
+    ],
+    "collocations": [],
+    "audioPath": "/audio/cet6__catalyst.mp3"
+  },
+  {
+    "id": "b1::complete",
+    "headword": "complete",
+    "ipa": "/kəmˈpliːt/",
+    "pos": "v.",
+    "level": "B1",
+    "domain": "cet6",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "完成、使完整",
+    "meaningRu": "завершать, доводить до конца",
+    "registerVariants": {
+      "B1": "finish all parts",
+      "B2": "complete the assignment",
+      "C1": "bring the longitudinal protocol to completion",
+      "C2": "culminate the empirical phase"
+    },
+    "examples": [
+      {
+        "en": "Empirical researchers frequently complete the assignment.",
+        "zh": "complete（完成、使完整）的学术语境示例。",
+        "ru": "Академический контекст употребления «complete» (завершать, доводить до конца).",
+        "contextTag": "CET6 · B1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "complete a clinical trial",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/cet6__complete.mp3"
+  },
+  {
+    "id": "cet6::marry",
+    "headword": "marry",
+    "ipa": "/ˈmæri/",
+    "pos": "v.",
+    "level": "B1",
+    "domain": "cet6",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "嫁；娶；与……结婚",
+    "meaningRu": "жениться на; выходить замуж за",
+    "registerVariants": {
+      "B1": "marry",
+      "B2": "get married to",
+      "C1": "wed",
+      "C2": "enter into matrimony with"
+    },
+    "examples": [
+      {
+        "en": "In longitudinal studies, researchers routinely marry key variables to strengthen validity.",
+        "zh": "核心语境：嫁；娶；与……结婚",
+        "ru": "Контекст: жениться на; выходить замуж за",
+        "contextTag": "CET6 · B1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "marry young",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "be married to",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "marry tradition with innovation",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "She decided to marry with her college classmate.",
+        "correctForm": "She decided to marry her college classmate.",
+        "explanationZh": "Chinese joint-action prepositions '跟/和' ('跟……结婚') lead learners to insert 'with' after 'marry'.",
+        "explanationRu": "Chinese joint-action prepositions '跟/和' ('跟……结婚') lead learners to insert 'with' after 'marry'."
+      },
+      {
+        "language": "ruslish",
+        "wrongForm": "He has been married with a violinist for ten years.",
+        "correctForm": "He has been married to a violinist for ten years.",
+        "explanationZh": "ESL teacher guides flag 'married with' as a recurrent Russian-speaker error; English 'married' takes 'to'.",
+        "explanationRu": "ESL teacher guides flag 'married with' as a recurrent Russian-speaker error; English 'married' takes 'to'."
+      }
+    ],
+    "zeroPrepFlag": true,
+    "fixedPrepRule": "Active verb 'marry' takes a direct object (no preposition); participial 'be married' requires 'to'.",
+    "audioPath": "/audio/cet6__marry.mp3"
+  },
+  {
+    "id": "cet6::enter",
+    "headword": "enter",
+    "ipa": "/ˈen.tər/",
+    "pos": "v.",
+    "level": "B1",
+    "domain": "cet6",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "进入（场所/行业/市场，零介词动词，不加 into）",
+    "meaningRu": "входить, выходить на рынок (без лишнего into для пространств и рынков)",
+    "registerVariants": {
+      "B1": "go into a room",
+      "B2": "enter the semiconductor market",
+      "C1": "penetrate capital-intensive markets",
+      "C2": "overcome incumbent barriers to market entry"
+    },
+    "examples": [
+      {
+        "en": "Empirical researchers frequently enter the semiconductor market.",
+        "zh": "enter（进入（场所/行业/市场，零介词动词，不加 into））的学术语境示例。",
+        "ru": "Академический контекст употребления «enter» (входить, выходить на рынок (без лишнего into для пространств и рынков)).",
+        "contextTag": "CET6 · B1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "enter the labor market",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "New firms entered into the EV market.",
+        "correctForm": "New firms entered the EV market.",
+        "explanationZh": "Zero-prep verb for spaces and markets; reserve 'enter into' strictly for formal treaties/contracts.",
+        "explanationRu": "Zero-prep verb for spaces and markets; reserve 'enter into' strictly for formal treaties/contracts."
+      }
+    ],
+    "zeroPrepFlag": true,
+    "audioPath": "/audio/cet6__enter.mp3"
+  },
+  {
+    "id": "b1::enthusiasm",
+    "headword": "enthusiasm",
+    "ipa": "/ɪnˈθjuːziæzəm/",
+    "pos": "n.",
+    "level": "B1",
+    "domain": "cet6",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "热情，热忱",
+    "meaningRu": "энтузиазм",
+    "registerVariants": {
+      "B1": "Strong excitement and interest.",
+      "B2": "In everyday use, it describes strong excitement and interest.",
+      "C1": "In academic cet6 contexts, it denotes strong excitement and interest.",
+      "C2": "Within cet6 discourse, it refers precisely to strong excitement and interest."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines enthusiasm as a central construct across empirical investigations.",
+        "zh": "核心语境：热情，热忱",
+        "ru": "Контекст: энтузиазм",
+        "contextTag": "CET6 · B1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "great enthusiasm",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "enthusiasm for learning",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "with enthusiasm",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "The situation is more and more enthusiasm.",
+        "correctForm": "The situation is becoming increasingly enthusiasm.",
+        "explanationZh": "比较级渐进变化用 becoming increasingly，不用 more and more",
+        "explanationRu": "比较级渐进变化用 becoming increasingly，不用 more and more"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/cet6__enthusiasm.mp3"
+  },
+  {
+    "id": "b1::generous",
+    "headword": "generous",
+    "ipa": "/ˈdʒenərəs/",
+    "pos": "n.",
+    "level": "B1",
+    "domain": "cet6",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "慷慨的；丰富的",
+    "meaningRu": "щедрый; обильный",
+    "registerVariants": {
+      "B1": "Willing to give; plentiful.",
+      "B2": "In everyday use, it describes willing to give; plentiful.",
+      "C1": "In academic cet6 contexts, it denotes willing to give; plentiful.",
+      "C2": "Within cet6 discourse, it refers precisely to willing to give; plentiful."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines generous as a central construct across empirical investigations.",
+        "zh": "核心语境：慷慨的；丰富的",
+        "ru": "Контекст: щедрый; обильный",
+        "contextTag": "CET6 · B1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "generous donation",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "generous support",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "generous amount",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "He is a generous man.",
+        "correctForm": "The data show a generous pattern.",
+        "explanationZh": "generous 为抽象概念，不可直接修饰人",
+        "explanationRu": "generous 为抽象概念，不可直接修饰人"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/cet6__generous.mp3"
+  },
+  {
+    "id": "cet6::discuss",
+    "headword": "discuss",
+    "ipa": "/dɪˈskʌs/",
+    "pos": "v.",
+    "level": "B1",
+    "domain": "cet6",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "讨论；商议（及物动词，直接接宾语）",
+    "meaningRu": "обсуждать (переходный глагол, без предлога)",
+    "registerVariants": {
+      "B1": "talk about",
+      "B2": "discuss",
+      "C1": "deliberate on",
+      "C2": "interrogate"
+    },
+    "examples": [
+      {
+        "en": "Empirical researchers frequently discuss.",
+        "zh": "discuss（讨论；商议（及物动词，直接接宾语））的学术语境示例。",
+        "ru": "Академический контекст употребления «discuss» (обсуждать (переходный глагол, без предлога)).",
+        "contextTag": "CET6 · B1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "discuss the proposal",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "discuss an issue in depth",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "widely discussed",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "We need to discuss about the digital divide.",
+        "correctForm": "We need to discuss the digital divide.",
+        "explanationZh": "Chinese learners apply L1 coverb patterns ('关于……讨论') directly to English verbs and insert 'about' after transitive 'discuss'.",
+        "explanationRu": "Chinese learners apply L1 coverb patterns ('关于……讨论') directly to English verbs and insert 'about' after transitive 'discuss'."
+      },
+      {
+        "language": "ruslish",
+        "wrongForm": "Scholars discussed about this policy.",
+        "correctForm": "Scholars discussed this policy.",
+        "explanationZh": "Russian learners often confuse transitive verbs with prepositional frames ('говорить о') and insert unnecessary prepositions.",
+        "explanationRu": "Russian learners often confuse transitive verbs with prepositional frames ('говорить о') and insert unnecessary prepositions."
+      }
+    ],
+    "zeroPrepFlag": true,
+    "fixedPrepRule": "Transitive zero-preposition verb: takes a direct object with NO 'about' or 'on'.",
+    "audioPath": "/audio/cet6__discuss.mp3"
+  },
+  {
+    "id": "cet6::refuse",
+    "headword": "refuse",
+    "ipa": "/rɪˈfjuːz/",
+    "pos": "v.",
+    "level": "B1",
+    "domain": "cet6",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "拒绝；回绝",
+    "meaningRu": "отказываться от; отвергать",
+    "registerVariants": {
+      "B1": "say no to",
+      "B2": "refuse",
+      "C1": "decline",
+      "C2": "repudiate"
+    },
+    "examples": [
+      {
+        "en": "Empirical researchers frequently refuse.",
+        "zh": "refuse（拒绝；回绝）的学术语境示例。",
+        "ru": "Академический контекст употребления «refuse» (отказываться от; отвергать).",
+        "contextTag": "CET6 · B1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "refuse an invitation",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "flatly refuse",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "refuse to compromise",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "ruslish",
+        "wrongForm": "Many elders refuse from digital banking services.",
+        "correctForm": "Many elders refuse digital banking services.",
+        "explanationZh": "Russian 'отказаться от' uses 'от', leading learners to insert 'from' after 'refuse'.",
+        "explanationRu": "Russian 'отказаться от' uses 'от', leading learners to insert 'from' after 'refuse'."
+      }
+    ],
+    "zeroPrepFlag": true,
+    "fixedPrepRule": "Takes a direct noun object or 'to + infinitive'; never 'refuse from'.",
+    "audioPath": "/audio/cet6__refuse.mp3"
+  },
+  {
+    "id": "cet6::depend",
+    "headword": "depend",
+    "ipa": "/dɪˈpend/",
+    "pos": "v.",
+    "level": "B1",
+    "domain": "cet6",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "取决于；依赖",
+    "meaningRu": "зависеть от",
+    "registerVariants": {
+      "B1": "depend on",
+      "B2": "rely on",
+      "C1": "be contingent upon",
+      "C2": "hinge on"
+    },
+    "examples": [
+      {
+        "en": "In longitudinal studies, researchers routinely depend key variables to strengthen validity.",
+        "zh": "核心语境：取决于；依赖",
+        "ru": "Контекст: зависеть от",
+        "contextTag": "CET6 · B1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "depend heavily on",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "depend on local funding",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "it depends",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "ruslish",
+        "wrongForm": "Heritage preservation depends from community participation.",
+        "correctForm": "Heritage preservation depends on community participation.",
+        "explanationZh": "Russian 'зависеть от' maps literally to 'from', producing the pervasive Ruslish error 'depend from'.",
+        "explanationRu": "Russian 'зависеть от' maps literally to 'from', producing the pervasive Ruslish error 'depend from'."
+      }
+    ],
+    "zeroPrepFlag": false,
+    "fixedPrepRule": "Always takes 'on' or 'upon' before a noun or gerund (never 'from').",
+    "audioPath": "/audio/cet6__depend.mp3"
+  },
+  {
+    "id": "cet6::interested",
+    "headword": "interested",
+    "ipa": "/ˈɪntrəstɪd/",
+    "pos": "adj.",
+    "level": "B1",
+    "domain": "cet6",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "感兴趣的；关心的",
+    "meaningRu": "заинтересованный в",
+    "registerVariants": {
+      "B1": "interested in",
+      "B2": "curious about",
+      "C1": "invested in",
+      "C2": "absorbed by"
+    },
+    "examples": [
+      {
+        "en": "Recent peer-reviewed findings emphasize the interested dimension of contemporary academic inquiry.",
+        "zh": "核心语境：感兴趣的；关心的",
+        "ru": "Контекст: заинтересованный в",
+        "contextTag": "CET6 · B1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "keenly interested in",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "express interest in",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "interested in pursuing",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "ruslish",
+        "wrongForm": "Young artisans are interested by digital storytelling.",
+        "correctForm": "Young artisans are interested in digital storytelling.",
+        "explanationZh": "Russian learners frequently substitute 'by' for 'in' ('interested by' instead of 'interested in').",
+        "explanationRu": "Russian learners frequently substitute 'by' for 'in' ('interested by' instead of 'interested in')."
+      },
+      {
+        "language": "chinglish",
+        "wrongForm": "I am very interest in this topic.",
+        "correctForm": "I am very interested in this topic.",
+        "explanationZh": "Chinese lacks morphological suffixes separating verbs, nouns, and participial adjectives, causing base-form substitution.",
+        "explanationRu": "Chinese lacks morphological suffixes separating verbs, nouns, and participial adjectives, causing base-form substitution."
+      }
+    ],
+    "zeroPrepFlag": false,
+    "fixedPrepRule": "Requires 'in' before nouns/gerunds ('interested in doing'), never 'by'.",
+    "audioPath": "/audio/cet6__interested.mp3"
+  },
+  {
+    "id": "cet6::listen",
+    "headword": "listen",
+    "ipa": "/ˈlɪsn/",
+    "pos": "v.",
+    "level": "B1",
+    "domain": "cet6",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "倾听；听取",
+    "meaningRu": "слушать (кого-то / что-то)",
+    "registerVariants": {
+      "B1": "listen to",
+      "B2": "pay attention to",
+      "C1": "heed",
+      "C2": "attend closely to"
+    },
+    "examples": [
+      {
+        "en": "In longitudinal studies, researchers routinely listen key variables to strengthen validity.",
+        "zh": "核心语境：倾听；听取",
+        "ru": "Контекст: слушать (кого-то / что-то)",
+        "contextTag": "CET6 · B1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "listen attentively to",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "listen to stakeholders",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "listen for subtle cues",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "ruslish",
+        "wrongForm": "Candidates must listen the recording carefully.",
+        "correctForm": "Candidates must listen to the recording carefully.",
+        "explanationZh": "Russian 'слушать' governs the accusative case directly without a preposition, so Russian speakers often drop 'to'.",
+        "explanationRu": "Russian 'слушать' governs the accusative case directly without a preposition, so Russian speakers often drop 'to'."
+      }
+    ],
+    "zeroPrepFlag": false,
+    "fixedPrepRule": "Intransitive verb requiring 'to' before any auditory target (or 'for' when listening out for a cue).",
+    "audioPath": "/audio/cet6__listen.mp3"
+  },
+  {
+    "id": "b2::lack",
+    "headword": "lack",
+    "ipa": "/læk/",
+    "pos": "v.",
+    "level": "B2",
+    "domain": "cet6",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "缺乏、欠缺（作动词时为零介词及物动词）",
+    "meaningRu": "испытывать нехватку (как глагол — без предлога of)",
+    "registerVariants": {
+      "B1": "do not have enough",
+      "B2": "lack empirical evidence",
+      "C1": "remain devoid of empirical grounding",
+      "C2": "suffer from an acute evidentiary deficit"
+    },
+    "examples": [
+      {
+        "en": "Empirical researchers frequently lack empirical evidence.",
+        "zh": "lack（缺乏、欠缺（作动词时为零介词及物动词））的学术语境示例。",
+        "ru": "Академический контекст употребления «lack» (испытывать нехватку (как глагол — без предлога of)).",
+        "contextTag": "CET6 · B2"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "lack empirical grounding",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "The study lacked of control groups.",
+        "correctForm": "The study lacked adequate control groups.",
+        "explanationZh": "Verb 'lack' takes a direct object; only the noun 'a lack of' takes 'of'.",
+        "explanationRu": "Verb 'lack' takes a direct object; only the noun 'a lack of' takes 'of'."
+      }
+    ],
+    "zeroPrepFlag": true,
+    "audioPath": "/audio/cet6__lack.mp3"
+  },
+  {
+    "id": "cet6::serve",
+    "headword": "serve",
+    "ipa": "/sɜːv/",
+    "pos": "v.",
+    "level": "B2",
+    "domain": "cet6",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "服务于（社会/公众，零介词动词，不加 for）",
+    "meaningRu": "служить (обществу/цели — переходный глагол без for)",
+    "registerVariants": {
+      "B1": "help people",
+      "B2": "serve society effectively",
+      "C1": "advance the public interest",
+      "C2": "discharge a civic mandate"
+    },
+    "examples": [
+      {
+        "en": "Empirical researchers frequently serve society effectively.",
+        "zh": "serve（服务于（社会/公众，零介词动词，不加 for））的学术语境示例。",
+        "ru": "Академический контекст употребления «serve» (служить (обществу/цели — переходный глагол без for)).",
+        "contextTag": "CET6 · B2"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "serve the public interest",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "Public research should serve for society.",
+        "correctForm": "Public research should serve society.",
+        "explanationZh": "Chinese '为……服务' triggers redundant 'for'; 'serve + society' takes zero preposition.",
+        "explanationRu": "Chinese '为……服务' triggers redundant 'for'; 'serve + society' takes zero preposition."
+      }
+    ],
+    "zeroPrepFlag": true,
+    "audioPath": "/audio/cet6__serve.mp3"
+  },
+  {
+    "id": "b2::abundant",
+    "headword": "abundant",
+    "ipa": "/əˈbʌndənt/",
+    "pos": "n.",
+    "level": "B2",
+    "domain": "cet6",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "丰富的，充裕的",
+    "meaningRu": "обильный, богатый",
+    "registerVariants": {
+      "B1": "Existing in large quantities.",
+      "B2": "In everyday use, it describes existing in large quantities.",
+      "C1": "In academic cet6 contexts, it denotes existing in large quantities.",
+      "C2": "Within cet6 discourse, it refers precisely to existing in large quantities."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines abundant as a central construct across empirical investigations.",
+        "zh": "核心语境：丰富的，充裕的",
+        "ru": "Контекст: обильный, богатый",
+        "contextTag": "CET6 · B2"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "abundant evidence",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "abundant natural resources",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "abundant supply of food",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "The resources here are very abundant.",
+        "correctForm": "This region has abundant natural resources.",
+        "explanationZh": "abundant 直接作定语或表语，不说 very abundant 修饰资源句",
+        "explanationRu": "abundant 直接作定语或表语，不说 very abundant 修饰资源句"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/cet6__abundant.mp3"
+  },
+  {
+    "id": "b2::compulsory",
+    "headword": "compulsory",
+    "ipa": "/kəmˈpʌlsəri/",
+    "pos": "n.",
+    "level": "B2",
+    "domain": "cet6",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "强制的，必修的",
+    "meaningRu": "обязательный",
+    "registerVariants": {
+      "B1": "Required by rule or law.",
+      "B2": "In everyday use, it describes required by rule or law.",
+      "C1": "In academic cet6 contexts, it denotes required by rule or law.",
+      "C2": "Within cet6 discourse, it refers precisely to required by rule or law."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines compulsory as a central construct across empirical investigations.",
+        "zh": "核心语境：强制的，必修的",
+        "ru": "Контекст: обязательный",
+        "contextTag": "CET6 · B2"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "compulsory education",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "compulsory course",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "make attendance compulsory",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "ruslish",
+        "wrongForm": "compulsory for all students to attend",
+        "correctForm": "attendance is compulsory for all students",
+        "explanationZh": "用 it is compulsory for sb to do / sth is compulsory for sb",
+        "explanationRu": "用 it is compulsory for sb to do / sth is compulsory for sb"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/cet6__compulsory.mp3"
+  },
+  {
+    "id": "b2::controversial",
+    "headword": "controversial",
+    "ipa": "/ˌkɒntrəˈvɜːʃl/",
+    "pos": "n.",
+    "level": "B2",
+    "domain": "cet6",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "有争议的",
+    "meaningRu": "спорный, вызывающий споры",
+    "registerVariants": {
+      "B1": "Causing public disagreement.",
+      "B2": "In everyday use, it describes causing public disagreement.",
+      "C1": "In academic cet6 contexts, it denotes causing public disagreement.",
+      "C2": "Within cet6 discourse, it refers precisely to causing public disagreement."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines controversial as a central construct across empirical investigations.",
+        "zh": "核心语境：有争议的",
+        "ru": "Контекст: спорный, вызывающий споры",
+        "contextTag": "CET6 · B2"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "controversial issue",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "highly controversial decision",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "remain controversial",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "ruslish",
+        "wrongForm": "it is very controversial important",
+        "correctForm": "it is of controversial importance",
+        "explanationZh": "正式语体用 of + 名词结构",
+        "explanationRu": "正式语体用 of + 名词结构"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/cet6__controversial.mp3"
+  },
+  {
+    "id": "b2::dilemma",
+    "headword": "dilemma",
+    "ipa": "/dɪˈlemə/",
+    "pos": "n.",
+    "level": "B2",
+    "domain": "cet6",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "两难困境",
+    "meaningRu": "дилемма",
+    "registerVariants": {
+      "B1": "A difficult choice between two options.",
+      "B2": "In everyday use, it describes a difficult choice between two options.",
+      "C1": "In academic cet6 contexts, it denotes a difficult choice between two options.",
+      "C2": "Within cet6 discourse, it refers precisely to a difficult choice between two options."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines dilemma as a central construct across empirical investigations.",
+        "zh": "核心语境：两难困境",
+        "ru": "Контекст: дилемма",
+        "contextTag": "CET6 · B2"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "face a dilemma",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "ethical dilemma",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "resolve a dilemma",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "This is very dilemma so we should know it.",
+        "correctForm": "This concept is dilemma.",
+        "explanationZh": "避免口语松散句式，学术表达直接陈述概念",
+        "explanationRu": "避免口语松散句式，学术表达直接陈述概念"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/cet6__dilemma.mp3"
+  },
+  {
+    "id": "b2::hypothesis",
+    "headword": "hypothesis",
+    "ipa": "/haɪˈpɒθəsɪs/",
+    "pos": "n.",
+    "level": "B2",
+    "domain": "cet6",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "假设，假说",
+    "meaningRu": "гипотеза",
+    "registerVariants": {
+      "B1": "A proposed explanation to be tested.",
+      "B2": "In everyday use, it describes a proposed explanation to be tested.",
+      "C1": "In academic cet6 contexts, it denotes a proposed explanation to be tested.",
+      "C2": "Within cet6 discourse, it refers precisely to a proposed explanation to be tested."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines hypothesis as a central construct across empirical investigations.",
+        "zh": "核心语境：假设，假说",
+        "ru": "Контекст: гипотеза",
+        "contextTag": "CET6 · B2"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "test a hypothesis",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "hypothesis testing",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "working hypothesis",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "ruslish",
+        "wrongForm": "in despite of hypothesis",
+        "correctForm": "despite hypothesis / in spite of hypothesis",
+        "explanationZh": "despite 不加 of，或固定用 in spite of",
+        "explanationRu": "despite 不加 of，或固定用 in spite of"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/cet6__hypothesis.mp3"
+  },
+  {
+    "id": "b2::implement",
+    "headword": "implement",
+    "ipa": "/ˈɪmplɪment/",
+    "pos": "n.",
+    "level": "B2",
+    "domain": "cet6",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "实施，执行",
+    "meaningRu": "внедрять, осуществлять",
+    "registerVariants": {
+      "B1": "To put a plan into effect.",
+      "B2": "In everyday use, it describes to put a plan into effect.",
+      "C1": "In academic cet6 contexts, it denotes to put a plan into effect.",
+      "C2": "Within cet6 discourse, it refers precisely to to put a plan into effect."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines implement as a central construct across empirical investigations.",
+        "zh": "核心语境：实施，执行",
+        "ru": "Контекст: внедрять, осуществлять",
+        "contextTag": "CET6 · B2"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "implement a policy",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "implement reforms",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "implement effectively",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "The government implemented the new policy strongly.",
+        "correctForm": "The government implemented the new policy rigorously.",
+        "explanationZh": "副词搭配用 rigorously/effectively，不用 strongly",
+        "explanationRu": "副词搭配用 rigorously/effectively，不用 strongly"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/cet6__implement.mp3"
+  },
+  {
+    "id": "b2::inevitable",
+    "headword": "inevitable",
+    "ipa": "/ɪnˈevɪtəbl/",
+    "pos": "n.",
+    "level": "B2",
+    "domain": "cet6",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "不可避免的",
+    "meaningRu": "неизбежный",
+    "registerVariants": {
+      "B1": "Certain to happen.",
+      "B2": "In everyday use, it describes certain to happen.",
+      "C1": "In academic cet6 contexts, it denotes certain to happen.",
+      "C2": "Within cet6 discourse, it refers precisely to certain to happen."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines inevitable as a central construct across empirical investigations.",
+        "zh": "核心语境：不可避免的",
+        "ru": "Контекст: неизбежный",
+        "contextTag": "CET6 · B2"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "inevitable consequence",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "seem inevitable",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "inevitably lead to",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "The situation is more and more inevitable.",
+        "correctForm": "The situation is becoming increasingly inevitable.",
+        "explanationZh": "比较级渐进变化用 becoming increasingly，不用 more and more",
+        "explanationRu": "比较级渐进变化用 becoming increasingly，不用 more and more"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/cet6__inevitable.mp3"
+  },
+  {
+    "id": "b2::initiative",
+    "headword": "initiative",
+    "ipa": "/ɪˈnɪʃətɪv/",
+    "pos": "n.",
+    "level": "B2",
+    "domain": "cet6",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "倡议；主动性",
+    "meaningRu": "инициатива",
+    "registerVariants": {
+      "B1": "A new plan; willingness to act.",
+      "B2": "In everyday use, it describes a new plan; willingness to act.",
+      "C1": "In academic cet6 contexts, it denotes a new plan; willingness to act.",
+      "C2": "Within cet6 discourse, it refers precisely to a new plan; willingness to act."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines initiative as a central construct across empirical investigations.",
+        "zh": "核心语境：倡议；主动性",
+        "ru": "Контекст: инициатива",
+        "contextTag": "CET6 · B2"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "take the initiative",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "government initiative",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "peace initiative",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "He is a initiative man.",
+        "correctForm": "The data show a initiative pattern.",
+        "explanationZh": "initiative 为抽象概念，不可直接修饰人",
+        "explanationRu": "initiative 为抽象概念，不可直接修饰人"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/cet6__initiative.mp3"
+  },
+  {
+    "id": "b2::obstacle",
+    "headword": "obstacle",
+    "ipa": "/ˈɒbstəkl/",
+    "pos": "n.",
+    "level": "B2",
+    "domain": "cet6",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "障碍",
+    "meaningRu": "препятствие",
+    "registerVariants": {
+      "B1": "Something that blocks progress.",
+      "B2": "In everyday use, it describes something that blocks progress.",
+      "C1": "In academic cet6 contexts, it denotes something that blocks progress.",
+      "C2": "Within cet6 discourse, it refers precisely to something that blocks progress."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines obstacle as a central construct across empirical investigations.",
+        "zh": "核心语境：障碍",
+        "ru": "Контекст: препятствие",
+        "contextTag": "CET6 · B2"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "overcome an obstacle",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "major obstacle",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "obstacle to progress",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "ruslish",
+        "wrongForm": "it is very obstacle important",
+        "correctForm": "it is of obstacle importance",
+        "explanationZh": "正式语体用 of + 名词结构",
+        "explanationRu": "正式语体用 of + 名词结构"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/cet6__obstacle.mp3"
+  },
+  {
+    "id": "b2::reluctant",
+    "headword": "reluctant",
+    "ipa": "/rɪˈlʌktənt/",
+    "pos": "n.",
+    "level": "B2",
+    "domain": "cet6",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "不情愿的",
+    "meaningRu": "неохотный",
+    "registerVariants": {
+      "B1": "Unwilling.",
+      "B2": "In everyday use, it describes unwilling.",
+      "C1": "In academic cet6 contexts, it denotes unwilling.",
+      "C2": "Within cet6 discourse, it refers precisely to unwilling."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines reluctant as a central construct across empirical investigations.",
+        "zh": "核心语境：不情愿的",
+        "ru": "Контекст: неохотный",
+        "contextTag": "CET6 · B2"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "reluctant to admit",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "reluctant agreement",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "remain reluctant",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "The situation is more and more reluctant.",
+        "correctForm": "The situation is becoming increasingly reluctant.",
+        "explanationZh": "比较级渐进变化用 becoming increasingly，不用 more and more",
+        "explanationRu": "比较级渐进变化用 becoming increasingly，不用 more and more"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/cet6__reluctant.mp3"
+  },
+  {
+    "id": "b2::suspicion",
+    "headword": "suspicion",
+    "ipa": "/səˈspɪʃn/",
+    "pos": "n.",
+    "level": "B2",
+    "domain": "cet6",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "怀疑，猜疑",
+    "meaningRu": "подозрение",
+    "registerVariants": {
+      "B1": "A feeling of doubt.",
+      "B2": "In everyday use, it describes a feeling of doubt.",
+      "C1": "In academic cet6 contexts, it denotes a feeling of doubt.",
+      "C2": "Within cet6 discourse, it refers precisely to a feeling of doubt."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines suspicion as a central construct across empirical investigations.",
+        "zh": "核心语境：怀疑，猜疑",
+        "ru": "Контекст: подозрение",
+        "contextTag": "CET6 · B2"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "arouse suspicion",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "under suspicion",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "reasonable suspicion",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "ruslish",
+        "wrongForm": "this allows to understand suspicion",
+        "correctForm": "this enables us to understand suspicion",
+        "explanationZh": "allow/enable 后接宾语 + to do",
+        "explanationRu": "allow/enable 后接宾语 + to do"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/cet6__suspicion.mp3"
+  },
+  {
+    "id": "b2::tackle",
+    "headword": "tackle",
+    "ipa": "/ˈtækl/",
+    "pos": "n.",
+    "level": "B2",
+    "domain": "cet6",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "处理，应对",
+    "meaningRu": "решать, справляться",
+    "registerVariants": {
+      "B1": "To deal with a problem.",
+      "B2": "In everyday use, it describes to deal with a problem.",
+      "C1": "In academic cet6 contexts, it denotes to deal with a problem.",
+      "C2": "Within cet6 discourse, it refers precisely to to deal with a problem."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines tackle as a central construct across empirical investigations.",
+        "zh": "核心语境：处理，应对",
+        "ru": "Контекст: решать, справляться",
+        "contextTag": "CET6 · B2"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "tackle a problem",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "tackle climate change",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "tackle corruption",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "The situation is more and more tackle.",
+        "correctForm": "The situation is becoming increasingly tackle.",
+        "explanationZh": "比较级渐进变化用 becoming increasingly，不用 more and more",
+        "explanationRu": "比较级渐进变化用 becoming increasingly，不用 more and more"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/cet6__tackle.mp3"
+  },
+  {
+    "id": "b2::undergo",
+    "headword": "undergo",
+    "ipa": "/ˌʌndəˈɡəʊ/",
+    "pos": "n.",
+    "level": "B2",
+    "domain": "cet6",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "经历，经受",
+    "meaningRu": "проходить, подвергаться",
+    "registerVariants": {
+      "B1": "To experience something.",
+      "B2": "In everyday use, it describes to experience something.",
+      "C1": "In academic cet6 contexts, it denotes to experience something.",
+      "C2": "Within cet6 discourse, it refers precisely to to experience something."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines undergo as a central construct across empirical investigations.",
+        "zh": "核心语境：经历，经受",
+        "ru": "Контекст: проходить, подвергаться",
+        "contextTag": "CET6 · B2"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "undergo surgery",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "undergo change",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "undergo training",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "The city underwent great changes happened.",
+        "correctForm": "The city underwent great changes.",
+        "explanationZh": "undergo 直接接名词变化，不加 happen 从句",
+        "explanationRu": "undergo 直接接名词变化，不加 happen 从句"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/cet6__undergo.mp3"
+  },
+  {
+    "id": "b2::welfare",
+    "headword": "welfare",
+    "ipa": "/ˈwelfeə/",
+    "pos": "n.",
+    "level": "B2",
+    "domain": "cet6",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "福利；幸福",
+    "meaningRu": "благополучие, соцобеспечение",
+    "registerVariants": {
+      "B1": "Well-being; social support.",
+      "B2": "In everyday use, it describes well-being; social support.",
+      "C1": "In academic cet6 contexts, it denotes well-being; social support.",
+      "C2": "Within cet6 discourse, it refers precisely to well-being; social support."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines welfare as a central construct across empirical investigations.",
+        "zh": "核心语境：福利；幸福",
+        "ru": "Контекст: благополучие, соцобеспечение",
+        "contextTag": "CET6 · B2"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "social welfare",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "welfare system",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "child welfare",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "He is a welfare man.",
+        "correctForm": "The data show a welfare pattern.",
+        "explanationZh": "welfare 为抽象概念，不可直接修饰人",
+        "explanationRu": "welfare 为抽象概念，不可直接修饰人"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/cet6__welfare.mp3"
+  },
+  {
+    "id": "b2::dedicate",
+    "headword": "dedicate",
+    "ipa": "/ˈdedɪkeɪt/",
+    "pos": "n.",
+    "level": "B2",
+    "domain": "cet6",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "致力于，奉献",
+    "meaningRu": "посвящать",
+    "registerVariants": {
+      "B1": "To give time or effort.",
+      "B2": "In everyday use, it describes to give time or effort.",
+      "C1": "In academic cet6 contexts, it denotes to give time or effort.",
+      "C2": "Within cet6 discourse, it refers precisely to to give time or effort."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines dedicate as a central construct across empirical investigations.",
+        "zh": "核心语境：致力于，奉献",
+        "ru": "Контекст: посвящать",
+        "contextTag": "CET6 · B2"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "dedicate to",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "dedicated teacher",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "dedicate resources",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "ruslish",
+        "wrongForm": "this allows to understand dedicate",
+        "correctForm": "this enables us to understand dedicate",
+        "explanationZh": "allow/enable 后接宾语 + to do",
+        "explanationRu": "allow/enable 后接宾语 + to do"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/cet6__dedicate.mp3"
+  },
+  {
+    "id": "b2::discriminate",
+    "headword": "discriminate",
+    "ipa": "/dɪˈskrɪmɪneɪt/",
+    "pos": "n.",
+    "level": "B2",
+    "domain": "cet6",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "歧视；区分",
+    "meaningRu": "дискриминировать; различать",
+    "registerVariants": {
+      "B1": "To treat unfairly; distinguish.",
+      "B2": "In everyday use, it describes to treat unfairly; distinguish.",
+      "C1": "In academic cet6 contexts, it denotes to treat unfairly; distinguish.",
+      "C2": "Within cet6 discourse, it refers precisely to to treat unfairly; distinguish."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines discriminate as a central construct across empirical investigations.",
+        "zh": "核心语境：歧视；区分",
+        "ru": "Контекст: дискриминировать; различать",
+        "contextTag": "CET6 · B2"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "discriminate against",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "discriminate between",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "racial discrimination",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "He is a discriminate man.",
+        "correctForm": "The data show a discriminate pattern.",
+        "explanationZh": "discriminate 为抽象概念，不可直接修饰人",
+        "explanationRu": "discriminate 为抽象概念，不可直接修饰人"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/cet6__discriminate.mp3"
+  },
+  {
+    "id": "cet6::approach",
+    "headword": "approach",
+    "ipa": "/əˈprəʊtʃ/",
+    "pos": "v.",
+    "level": "B2",
+    "domain": "cet6",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "接近；着手处理；方法",
+    "meaningRu": "приближаться к; подходить к (проблеме)",
+    "registerVariants": {
+      "B1": "come near",
+      "B2": "approach",
+      "C1": "address",
+      "C2": "grapple with"
+    },
+    "examples": [
+      {
+        "en": "Empirical researchers frequently approach.",
+        "zh": "approach（接近；着手处理；方法）的学术语境示例。",
+        "ru": "Академический контекст употребления «approach» (приближаться к; подходить к (проблеме)).",
+        "contextTag": "CET6 · B2"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "approach the threshold",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "approach a problem systematically",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "a holistic approach to",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "As we approach to the deadline, anxiety rises.",
+        "correctForm": "As we approach the deadline, anxiety rises.",
+        "explanationZh": "Chinese directional coverbs ('向/朝……') encourage inserting 'to' after transitive 'approach'.",
+        "explanationRu": "Chinese directional coverbs ('向/朝……') encourage inserting 'to' after transitive 'approach'."
+      },
+      {
+        "language": "ruslish",
+        "wrongForm": "Researchers approached to the issue differently.",
+        "correctForm": "Researchers approached the issue differently.",
+        "explanationZh": "Russian 'подходить к' requires 'к', prompting Ruslish learners to add an erroneous 'to' after the English verb.",
+        "explanationRu": "Russian 'подходить к' requires 'к', prompting Ruslish learners to add an erroneous 'to' after the English verb."
+      }
+    ],
+    "zeroPrepFlag": true,
+    "fixedPrepRule": "Verb 'approach' takes a direct object with NO 'to'; only the noun 'approach' takes 'to' ('an approach to teaching').",
+    "audioPath": "/audio/cet6__approach.mp3"
+  },
+  {
+    "id": "c1::ambiguous",
+    "headword": "ambiguous",
+    "ipa": "/æmˈbɪɡjuəs/",
+    "pos": "n.",
+    "level": "C1",
+    "domain": "cet6",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "有歧义的，含糊的",
+    "meaningRu": "двусмысленный, неоднозначный",
+    "registerVariants": {
+      "B1": "Having more than one possible meaning.",
+      "B2": "In everyday use, it describes having more than one possible meaning.",
+      "C1": "In academic cet6 contexts, it denotes having more than one possible meaning.",
+      "C2": "Within cet6 discourse, it refers precisely to having more than one possible meaning."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines ambiguous as a central construct across empirical investigations.",
+        "zh": "核心语境：有歧义的，含糊的",
+        "ru": "Контекст: двусмысленный, неоднозначный",
+        "contextTag": "CET6 · C1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "ambiguous wording",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "highly ambiguous statement",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "remain ambiguous",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "His words are very ambiguous so I can't understand.",
+        "correctForm": "His wording is ambiguous, leaving room for misinterpretation.",
+        "explanationZh": "ambiguous 本身含“难以理解”，不必再加 so I can't understand",
+        "explanationRu": "ambiguous 本身含“难以理解”，不必再加 so I can't understand"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/cet6__ambiguous.mp3"
+  },
+  {
+    "id": "c1::deduct",
+    "headword": "deduct",
+    "ipa": "/dɪˈdʌkt/",
+    "pos": "n.",
+    "level": "C1",
+    "domain": "cet6",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "扣除，减去",
+    "meaningRu": "вычитать, удерживать",
+    "registerVariants": {
+      "B1": "To subtract an amount.",
+      "B2": "In everyday use, it describes to subtract an amount.",
+      "C1": "In academic cet6 contexts, it denotes to subtract an amount.",
+      "C2": "Within cet6 discourse, it refers precisely to to subtract an amount."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines deduct as a central construct across empirical investigations.",
+        "zh": "核心语境：扣除，减去",
+        "ru": "Контекст: вычитать, удерживать",
+        "contextTag": "CET6 · C1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "deduct taxes",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "deduct costs from revenue",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "automatically deduct fees",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "The company deducted money on his salary.",
+        "correctForm": "The company deducted money from his salary.",
+        "explanationZh": "deduct sth from sth，介词用 from",
+        "explanationRu": "deduct sth from sth，介词用 from"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/cet6__deduct.mp3"
+  },
+  {
+    "id": "c1::deteriorate",
+    "headword": "deteriorate",
+    "ipa": "/dɪˈtɪəriəreɪt/",
+    "pos": "n.",
+    "level": "C1",
+    "domain": "cet6",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "恶化，变坏",
+    "meaningRu": "ухудшаться",
+    "registerVariants": {
+      "B1": "To become progressively worse.",
+      "B2": "In everyday use, it describes to become progressively worse.",
+      "C1": "In academic cet6 contexts, it denotes to become progressively worse.",
+      "C2": "Within cet6 discourse, it refers precisely to to become progressively worse."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines deteriorate as a central construct across empirical investigations.",
+        "zh": "核心语境：恶化，变坏",
+        "ru": "Контекст: ухудшаться",
+        "contextTag": "CET6 · C1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "deteriorate rapidly",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "deteriorating health",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "relations deteriorate",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "His health is deteriorating more and more bad.",
+        "correctForm": "His health is deteriorating rapidly.",
+        "explanationZh": "deteriorate 已含变差义，不接 bad",
+        "explanationRu": "deteriorate 已含变差义，不接 bad"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/cet6__deteriorate.mp3"
+  },
+  {
+    "id": "c1::elaborate",
+    "headword": "elaborate",
+    "ipa": "/ɪˈlæbəreɪt/",
+    "pos": "n.",
+    "level": "C1",
+    "domain": "cet6",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "详细阐述；详尽的",
+    "meaningRu": "разрабатывать детально; детальный",
+    "registerVariants": {
+      "B1": "To explain in detail; detailed.",
+      "B2": "In everyday use, it describes to explain in detail; detailed.",
+      "C1": "In academic cet6 contexts, it denotes to explain in detail; detailed.",
+      "C2": "Within cet6 discourse, it refers precisely to to explain in detail; detailed."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines elaborate as a central construct across empirical investigations.",
+        "zh": "核心语境：详细阐述；详尽的",
+        "ru": "Контекст: разрабатывать детально; детальный",
+        "contextTag": "CET6 · C1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "elaborate on a point",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "elaborate design",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "elaborate plan",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "He elaborated his idea.",
+        "correctForm": "He elaborated on his idea.",
+        "explanationZh": "表“详细说明”用 elaborate on，不带宾语",
+        "explanationRu": "表“详细说明”用 elaborate on，不带宾语"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/cet6__elaborate.mp3"
+  },
+  {
+    "id": "c1::fluctuate",
+    "headword": "fluctuate",
+    "ipa": "/ˈflʌktʃueɪt/",
+    "pos": "n.",
+    "level": "C1",
+    "domain": "cet6",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "波动，起伏",
+    "meaningRu": "колебаться",
+    "registerVariants": {
+      "B1": "To change level irregularly.",
+      "B2": "In everyday use, it describes to change level irregularly.",
+      "C1": "In academic cet6 contexts, it denotes to change level irregularly.",
+      "C2": "Within cet6 discourse, it refers precisely to to change level irregularly."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines fluctuate as a central construct across empirical investigations.",
+        "zh": "核心语境：波动，起伏",
+        "ru": "Контекст: колебаться",
+        "contextTag": "CET6 · C1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "prices fluctuate",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "fluctuate widely",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "fluctuating demand",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "ruslish",
+        "wrongForm": "it is very fluctuate important",
+        "correctForm": "it is of fluctuate importance",
+        "explanationZh": "正式语体用 of + 名词结构",
+        "explanationRu": "正式语体用 of + 名词结构"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/cet6__fluctuate.mp3"
+  },
+  {
+    "id": "c1::incentive",
+    "headword": "incentive",
+    "ipa": "/ɪnˈsentɪv/",
+    "pos": "n.",
+    "level": "C1",
+    "domain": "cet6",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "激励，诱因",
+    "meaningRu": "стимул",
+    "registerVariants": {
+      "B1": "Something that motivates action.",
+      "B2": "In everyday use, it describes something that motivates action.",
+      "C1": "In academic cet6 contexts, it denotes something that motivates action.",
+      "C2": "Within cet6 discourse, it refers precisely to something that motivates action."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines incentive as a central construct across empirical investigations.",
+        "zh": "核心语境：激励，诱因",
+        "ru": "Контекст: стимул",
+        "contextTag": "CET6 · C1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "economic incentive",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "provide an incentive",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "incentive to work",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "ruslish",
+        "wrongForm": "this allows to understand incentive",
+        "correctForm": "this enables us to understand incentive",
+        "explanationZh": "allow/enable 后接宾语 + to do",
+        "explanationRu": "allow/enable 后接宾语 + to do"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/cet6__incentive.mp3"
+  },
+  {
+    "id": "c1::infrastructure",
+    "headword": "infrastructure",
+    "ipa": "/ˈɪnfrəstrʌktʃə/",
+    "pos": "n.",
+    "level": "C1",
+    "domain": "cet6",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "基础设施",
+    "meaningRu": "инфраструктура",
+    "registerVariants": {
+      "B1": "Basic facilities of a country.",
+      "B2": "In everyday use, it describes basic facilities of a country.",
+      "C1": "In academic cet6 contexts, it denotes basic facilities of a country.",
+      "C2": "Within cet6 discourse, it refers precisely to basic facilities of a country."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines infrastructure as a central construct across empirical investigations.",
+        "zh": "核心语境：基础设施",
+        "ru": "Контекст: инфраструктура",
+        "contextTag": "CET6 · C1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "transport infrastructure",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "infrastructure investment",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "develop infrastructure",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "China has made great infrastructure.",
+        "correctForm": "China has invested heavily in infrastructure.",
+        "explanationZh": "不可说 make infrastructure，用 invest in / build",
+        "explanationRu": "不可说 make infrastructure，用 invest in / build"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/cet6__infrastructure.mp3"
+  },
+  {
+    "id": "c1::integrity",
+    "headword": "integrity",
+    "ipa": "/ɪnˈteɡrəti/",
+    "pos": "n.",
+    "level": "C1",
+    "domain": "cet6",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "正直；完整性",
+    "meaningRu": "честность; целостность",
+    "registerVariants": {
+      "B1": "Honesty; wholeness.",
+      "B2": "In everyday use, it describes honesty; wholeness.",
+      "C1": "In academic cet6 contexts, it denotes honesty; wholeness.",
+      "C2": "Within cet6 discourse, it refers precisely to honesty; wholeness."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines integrity as a central construct across empirical investigations.",
+        "zh": "核心语境：正直；完整性",
+        "ru": "Контекст: честность; целостность",
+        "contextTag": "CET6 · C1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "personal integrity",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "data integrity",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "maintain integrity",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "ruslish",
+        "wrongForm": "in despite of integrity",
+        "correctForm": "despite integrity / in spite of integrity",
+        "explanationZh": "despite 不加 of，或固定用 in spite of",
+        "explanationRu": "despite 不加 of，或固定用 in spite of"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/cet6__integrity.mp3"
+  },
+  {
+    "id": "c1::legitimate",
+    "headword": "legitimate",
+    "ipa": "/lɪˈdʒɪtɪmət/",
+    "pos": "n.",
+    "level": "C1",
+    "domain": "cet6",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "合法的；正当的",
+    "meaningRu": "законный, обоснованный",
+    "registerVariants": {
+      "B1": "Lawful; justified.",
+      "B2": "In everyday use, it describes lawful; justified.",
+      "C1": "In academic cet6 contexts, it denotes lawful; justified.",
+      "C2": "Within cet6 discourse, it refers precisely to lawful; justified."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines legitimate as a central construct across empirical investigations.",
+        "zh": "核心语境：合法的；正当的",
+        "ru": "Контекст: законный, обоснованный",
+        "contextTag": "CET6 · C1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "legitimate reason",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "legitimate government",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "legitimate concern",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "He has a legitimate reason so he can leave.",
+        "correctForm": "His reason for leaving is legitimate.",
+        "explanationZh": "形容词作表语直接修饰名词，不加 so 引导结果",
+        "explanationRu": "形容词作表语直接修饰名词，不加 so 引导结果"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/cet6__legitimate.mp3"
+  },
+  {
+    "id": "c1::manipulate",
+    "headword": "manipulate",
+    "ipa": "/məˈnɪpjuleɪt/",
+    "pos": "n.",
+    "level": "C1",
+    "domain": "cet6",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "操纵；巧妙处理",
+    "meaningRu": "манипулировать",
+    "registerVariants": {
+      "B1": "To control skillfully, often unfairly.",
+      "B2": "In everyday use, it describes to control skillfully, often unfairly.",
+      "C1": "In academic cet6 contexts, it denotes to control skillfully, often unfairly.",
+      "C2": "Within cet6 discourse, it refers precisely to to control skillfully, often unfairly."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines manipulate as a central construct across empirical investigations.",
+        "zh": "核心语境：操纵；巧妙处理",
+        "ru": "Контекст: манипулировать",
+        "contextTag": "CET6 · C1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "manipulate data",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "manipulate public opinion",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "manipulate variables",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "ruslish",
+        "wrongForm": "this allows to understand manipulate",
+        "correctForm": "this enables us to understand manipulate",
+        "explanationZh": "allow/enable 后接宾语 + to do",
+        "explanationRu": "allow/enable 后接宾语 + to do"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/cet6__manipulate.mp3"
+  },
+  {
+    "id": "c1::notion",
+    "headword": "notion",
+    "ipa": "/ˈnəʊʃn/",
+    "pos": "n.",
+    "level": "C1",
+    "domain": "cet6",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "概念，观念",
+    "meaningRu": "понятие",
+    "registerVariants": {
+      "B1": "An idea or belief.",
+      "B2": "In everyday use, it describes an idea or belief.",
+      "C1": "In academic cet6 contexts, it denotes an idea or belief.",
+      "C2": "Within cet6 discourse, it refers precisely to an idea or belief."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines notion as a central construct across empirical investigations.",
+        "zh": "核心语境：概念，观念",
+        "ru": "Контекст: понятие",
+        "contextTag": "CET6 · C1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "vague notion",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "common notion",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "reject the notion",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "The situation is more and more notion.",
+        "correctForm": "The situation is becoming increasingly notion.",
+        "explanationZh": "比较级渐进变化用 becoming increasingly，不用 more and more",
+        "explanationRu": "比较级渐进变化用 becoming increasingly，不用 more and more"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/cet6__notion.mp3"
+  },
+  {
+    "id": "c1::persistent",
+    "headword": "persistent",
+    "ipa": "/pəˈsɪstənt/",
+    "pos": "n.",
+    "level": "C1",
+    "domain": "cet6",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "持续的；执着的",
+    "meaningRu": "упорный, настойчивый",
+    "registerVariants": {
+      "B1": "Continuing firmly.",
+      "B2": "In everyday use, it describes continuing firmly.",
+      "C1": "In academic cet6 contexts, it denotes continuing firmly.",
+      "C2": "Within cet6 discourse, it refers precisely to continuing firmly."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines persistent as a central construct across empirical investigations.",
+        "zh": "核心语境：持续的；执着的",
+        "ru": "Контекст: упорный, настойчивый",
+        "contextTag": "CET6 · C1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "persistent problem",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "persistent efforts",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "persistent rumors",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "He is a persistent man.",
+        "correctForm": "The data show a persistent pattern.",
+        "explanationZh": "persistent 为抽象概念，不可直接修饰人",
+        "explanationRu": "persistent 为抽象概念，不可直接修饰人"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/cet6__persistent.mp3"
+  },
+  {
+    "id": "c1::plausible",
+    "headword": "plausible",
+    "ipa": "/ˈplɔːzəbl/",
+    "pos": "n.",
+    "level": "C1",
+    "domain": "cet6",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "貌似合理的",
+    "meaningRu": "правдоподобный",
+    "registerVariants": {
+      "B1": "Seeming reasonable or likely true.",
+      "B2": "In everyday use, it describes seeming reasonable or likely true.",
+      "C1": "In academic cet6 contexts, it denotes seeming reasonable or likely true.",
+      "C2": "Within cet6 discourse, it refers precisely to seeming reasonable or likely true."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines plausible as a central construct across empirical investigations.",
+        "zh": "核心语境：貌似合理的",
+        "ru": "Контекст: правдоподобный",
+        "contextTag": "CET6 · C1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "plausible explanation",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "plausible excuse",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "barely plausible",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "ruslish",
+        "wrongForm": "in despite of plausible",
+        "correctForm": "despite plausible / in spite of plausible",
+        "explanationZh": "despite 不加 of，或固定用 in spite of",
+        "explanationRu": "despite 不加 of，或固定用 in spite of"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/cet6__plausible.mp3"
+  },
+  {
+    "id": "c1::predominant",
+    "headword": "predominant",
+    "ipa": "/prɪˈdɒmɪnənt/",
+    "pos": "n.",
+    "level": "C1",
+    "domain": "cet6",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "占主导地位的",
+    "meaningRu": "преобладающий",
+    "registerVariants": {
+      "B1": "Most important or common.",
+      "B2": "In everyday use, it describes most important or common.",
+      "C1": "In academic cet6 contexts, it denotes most important or common.",
+      "C2": "Within cet6 discourse, it refers precisely to most important or common."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines predominant as a central construct across empirical investigations.",
+        "zh": "核心语境：占主导地位的",
+        "ru": "Контекст: преобладающий",
+        "contextTag": "CET6 · C1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "predominant view",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "predominant factor",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "predominantly urban",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "This is very predominant so we should know it.",
+        "correctForm": "This concept is predominant.",
+        "explanationZh": "避免口语松散句式，学术表达直接陈述概念",
+        "explanationRu": "避免口语松散句式，学术表达直接陈述概念"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/cet6__predominant.mp3"
+  },
+  {
+    "id": "c1::profound",
+    "headword": "profound",
+    "ipa": "/prəˈfaʊnd/",
+    "pos": "n.",
+    "level": "C1",
+    "domain": "cet6",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "深远的；深刻的",
+    "meaningRu": "глубокий, значительный",
+    "registerVariants": {
+      "B1": "Very great or deep.",
+      "B2": "In everyday use, it describes very great or deep.",
+      "C1": "In academic cet6 contexts, it denotes very great or deep.",
+      "C2": "Within cet6 discourse, it refers precisely to very great or deep."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines profound as a central construct across empirical investigations.",
+        "zh": "核心语境：深远的；深刻的",
+        "ru": "Контекст: глубокий, значительный",
+        "contextTag": "CET6 · C1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "profound effect",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "profound understanding",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "profound implications",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "ruslish",
+        "wrongForm": "this allows to understand profound",
+        "correctForm": "this enables us to understand profound",
+        "explanationZh": "allow/enable 后接宾语 + to do",
+        "explanationRu": "allow/enable 后接宾语 + to do"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/cet6__profound.mp3"
+  },
+  {
+    "id": "c1::respective",
+    "headword": "respective",
+    "ipa": "/rɪˈspektɪv/",
+    "pos": "n.",
+    "level": "C1",
+    "domain": "cet6",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "各自的",
+    "meaningRu": "соответственный",
+    "registerVariants": {
+      "B1": "Belonging separately to each.",
+      "B2": "In everyday use, it describes belonging separately to each.",
+      "C1": "In academic cet6 contexts, it denotes belonging separately to each.",
+      "C2": "Within cet6 discourse, it refers precisely to belonging separately to each."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines respective as a central construct across empirical investigations.",
+        "zh": "核心语境：各自的",
+        "ru": "Контекст: соответственный",
+        "contextTag": "CET6 · C1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "respective fields",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "their respective roles",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "respective governments",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "They went back to the respective homes.",
+        "correctForm": "They went back to their respective homes.",
+        "explanationZh": "respective 前必须有 their/our 等限定词",
+        "explanationRu": "respective 前必须有 their/our 等限定词"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/cet6__respective.mp3"
+  },
+  {
+    "id": "c1::scrutiny",
+    "headword": "scrutiny",
+    "ipa": "/ˈskruːtəni/",
+    "pos": "n.",
+    "level": "C1",
+    "domain": "cet6",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "仔细审查",
+    "meaningRu": "тщательная проверка",
+    "registerVariants": {
+      "B1": "Careful examination.",
+      "B2": "In everyday use, it describes careful examination.",
+      "C1": "In academic cet6 contexts, it denotes careful examination.",
+      "C2": "Within cet6 discourse, it refers precisely to careful examination."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines scrutiny as a central construct across empirical investigations.",
+        "zh": "核心语境：仔细审查",
+        "ru": "Контекст: тщательная проверка",
+        "contextTag": "CET6 · C1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "under scrutiny",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "close scrutiny",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "public scrutiny",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "He is a scrutiny man.",
+        "correctForm": "The data show a scrutiny pattern.",
+        "explanationZh": "scrutiny 为抽象概念，不可直接修饰人",
+        "explanationRu": "scrutiny 为抽象概念，不可直接修饰人"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/cet6__scrutiny.mp3"
+  },
+  {
+    "id": "c1::subsequent",
+    "headword": "subsequent",
+    "ipa": "/ˈsʌbsɪkwənt/",
+    "pos": "n.",
+    "level": "C1",
+    "domain": "cet6",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "随后的",
+    "meaningRu": "последующий",
+    "registerVariants": {
+      "B1": "Coming after in time.",
+      "B2": "In everyday use, it describes coming after in time.",
+      "C1": "In academic cet6 contexts, it denotes coming after in time.",
+      "C2": "Within cet6 discourse, it refers precisely to coming after in time."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines subsequent as a central construct across empirical investigations.",
+        "zh": "核心语境：随后的",
+        "ru": "Контекст: последующий",
+        "contextTag": "CET6 · C1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "subsequent events",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "subsequent analysis",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "subsequent to the decision",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "ruslish",
+        "wrongForm": "in despite of subsequent",
+        "correctForm": "despite subsequent / in spite of subsequent",
+        "explanationZh": "despite 不加 of，或固定用 in spite of",
+        "explanationRu": "despite 不加 of，或固定用 in spite of"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/cet6__subsequent.mp3"
+  },
+  {
+    "id": "c1::substantial",
+    "headword": "substantial",
+    "ipa": "/səbˈstænʃl/",
+    "pos": "n.",
+    "level": "C1",
+    "domain": "cet6",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "大量的；实质性的",
+    "meaningRu": "значительный, существенный",
+    "registerVariants": {
+      "B1": "Large in amount; solid.",
+      "B2": "In everyday use, it describes large in amount; solid.",
+      "C1": "In academic cet6 contexts, it denotes large in amount; solid.",
+      "C2": "Within cet6 discourse, it refers precisely to large in amount; solid."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines substantial as a central construct across empirical investigations.",
+        "zh": "核心语境：大量的；实质性的",
+        "ru": "Контекст: значительный, существенный",
+        "contextTag": "CET6 · C1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "substantial evidence",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "substantial increase",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "substantial difference",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "This is very substantial so we should know it.",
+        "correctForm": "This concept is substantial.",
+        "explanationZh": "避免口语松散句式，学术表达直接陈述概念",
+        "explanationRu": "避免口语松散句式，学术表达直接陈述概念"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/cet6__substantial.mp3"
+  },
+  {
+    "id": "c1::tentative",
+    "headword": "tentative",
+    "ipa": "/ˈtentətɪv/",
+    "pos": "n.",
+    "level": "C1",
+    "domain": "cet6",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "试探性的；暂定的",
+    "meaningRu": "предварительный, неуверенный",
+    "registerVariants": {
+      "B1": "Not yet final; uncertain.",
+      "B2": "In everyday use, it describes not yet final; uncertain.",
+      "C1": "In academic cet6 contexts, it denotes not yet final; uncertain.",
+      "C2": "Within cet6 discourse, it refers precisely to not yet final; uncertain."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines tentative as a central construct across empirical investigations.",
+        "zh": "核心语境：试探性的；暂定的",
+        "ru": "Контекст: предварительный, неуверенный",
+        "contextTag": "CET6 · C1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "tentative conclusion",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "tentative plan",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "tentative steps",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "ruslish",
+        "wrongForm": "it is very tentative important",
+        "correctForm": "it is of tentative importance",
+        "explanationZh": "正式语体用 of + 名词结构",
+        "explanationRu": "正式语体用 of + 名词结构"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/cet6__tentative.mp3"
+  },
+  {
+    "id": "c1::thereby",
+    "headword": "thereby",
+    "ipa": "/ˌðeəˈbaɪ/",
+    "pos": "n.",
+    "level": "C1",
+    "domain": "cet6",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "从而，由此",
+    "meaningRu": "тем самым",
+    "registerVariants": {
+      "B1": "By that means.",
+      "B2": "In everyday use, it describes by that means.",
+      "C1": "In academic cet6 contexts, it denotes by that means.",
+      "C2": "Within cet6 discourse, it refers precisely to by that means."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines thereby as a central construct across empirical investigations.",
+        "zh": "核心语境：从而，由此",
+        "ru": "Контекст: тем самым",
+        "contextTag": "CET6 · C1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "thereby reducing costs",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "thereby improving efficiency",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "thereby creating",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "He is a thereby man.",
+        "correctForm": "The data show a thereby pattern.",
+        "explanationZh": "thereby 为抽象概念，不可直接修饰人",
+        "explanationRu": "thereby 为抽象概念，不可直接修饰人"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/cet6__thereby.mp3"
+  },
+  {
+    "id": "c1::threshold",
+    "headword": "threshold",
+    "ipa": "/ˈθreʃhəʊld/",
+    "pos": "n.",
+    "level": "C1",
+    "domain": "cet6",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "门槛；临界点",
+    "meaningRu": "порог",
+    "registerVariants": {
+      "B1": "A limit or starting point.",
+      "B2": "In everyday use, it describes a limit or starting point.",
+      "C1": "In academic cet6 contexts, it denotes a limit or starting point.",
+      "C2": "Within cet6 discourse, it refers precisely to a limit or starting point."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines threshold as a central construct across empirical investigations.",
+        "zh": "核心语境：门槛；临界点",
+        "ru": "Контекст: порог",
+        "contextTag": "CET6 · C1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "pain threshold",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "threshold value",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "cross the threshold",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "ruslish",
+        "wrongForm": "in despite of threshold",
+        "correctForm": "despite threshold / in spite of threshold",
+        "explanationZh": "despite 不加 of，或固定用 in spite of",
+        "explanationRu": "despite 不加 of，或固定用 in spite of"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/cet6__threshold.mp3"
+  },
+  {
+    "id": "c1::transparency",
+    "headword": "transparency",
+    "ipa": "/trænsˈpærənsi/",
+    "pos": "n.",
+    "level": "C1",
+    "domain": "cet6",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "透明度",
+    "meaningRu": "прозрачность",
+    "registerVariants": {
+      "B1": "Openness; clarity.",
+      "B2": "In everyday use, it describes openness; clarity.",
+      "C1": "In academic cet6 contexts, it denotes openness; clarity.",
+      "C2": "Within cet6 discourse, it refers precisely to openness; clarity."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines transparency as a central construct across empirical investigations.",
+        "zh": "核心语境：透明度",
+        "ru": "Контекст: прозрачность",
+        "contextTag": "CET6 · C1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "financial transparency",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "government transparency",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "transparency in decision-making",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "This is very transparency so we should know it.",
+        "correctForm": "This concept is transparency.",
+        "explanationZh": "避免口语松散句式，学术表达直接陈述概念",
+        "explanationRu": "避免口语松散句式，学术表达直接陈述概念"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/cet6__transparency.mp3"
+  },
+  {
+    "id": "c1::undertake",
+    "headword": "undertake",
+    "ipa": "/ˌʌndəˈteɪk/",
+    "pos": "n.",
+    "level": "C1",
+    "domain": "cet6",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "承担，着手做",
+    "meaningRu": "предпринимать",
+    "registerVariants": {
+      "B1": "To commit to a task.",
+      "B2": "In everyday use, it describes to commit to a task.",
+      "C1": "In academic cet6 contexts, it denotes to commit to a task.",
+      "C2": "Within cet6 discourse, it refers precisely to to commit to a task."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines undertake as a central construct across empirical investigations.",
+        "zh": "核心语境：承担，着手做",
+        "ru": "Контекст: предпринимать",
+        "contextTag": "CET6 · C1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "undertake a study",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "undertake responsibility",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "undertake reforms",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "The situation is more and more undertake.",
+        "correctForm": "The situation is becoming increasingly undertake.",
+        "explanationZh": "比较级渐进变化用 becoming increasingly，不用 more and more",
+        "explanationRu": "比较级渐进变化用 becoming increasingly，不用 more and more"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/cet6__undertake.mp3"
+  },
+  {
+    "id": "c1::violate",
+    "headword": "violate",
+    "ipa": "/ˈvaɪəleɪt/",
+    "pos": "n.",
+    "level": "C1",
+    "domain": "cet6",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "违反，侵犯",
+    "meaningRu": "нарушать",
+    "registerVariants": {
+      "B1": "To break a rule or law.",
+      "B2": "In everyday use, it describes to break a rule or law.",
+      "C1": "In academic cet6 contexts, it denotes to break a rule or law.",
+      "C2": "Within cet6 discourse, it refers precisely to to break a rule or law."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines violate as a central construct across empirical investigations.",
+        "zh": "核心语境：违反，侵犯",
+        "ru": "Контекст: нарушать",
+        "contextTag": "CET6 · C1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "violate the law",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "violate human rights",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "violate an agreement",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "ruslish",
+        "wrongForm": "it is very violate important",
+        "correctForm": "it is of violate importance",
+        "explanationZh": "正式语体用 of + 名词结构",
+        "explanationRu": "正式语体用 of + 名词结构"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/cet6__violate.mp3"
+  },
+  {
+    "id": "c1::withstand",
+    "headword": "withstand",
+    "ipa": "/wɪðˈstænd/",
+    "pos": "n.",
+    "level": "C1",
+    "domain": "cet6",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "承受，抵挡",
+    "meaningRu": "выдерживать",
+    "registerVariants": {
+      "B1": "To resist or endure.",
+      "B2": "In everyday use, it describes to resist or endure.",
+      "C1": "In academic cet6 contexts, it denotes to resist or endure.",
+      "C2": "Within cet6 discourse, it refers precisely to to resist or endure."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines withstand as a central construct across empirical investigations.",
+        "zh": "核心语境：承受，抵挡",
+        "ru": "Контекст: выдерживать",
+        "contextTag": "CET6 · C1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "withstand pressure",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "withstand scrutiny",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "withstand attacks",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "ruslish",
+        "wrongForm": "in despite of withstand",
+        "correctForm": "despite withstand / in spite of withstand",
+        "explanationZh": "despite 不加 of，或固定用 in spite of",
+        "explanationRu": "despite 不加 of，或固定用 in spite of"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/cet6__withstand.mp3"
+  },
+  {
+    "id": "c1::advocate",
+    "headword": "advocate",
+    "ipa": "/ˈædvəkeɪt/",
+    "pos": "n.",
+    "level": "C1",
+    "domain": "cet6",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "提倡，拥护",
+    "meaningRu": "выступать в поддержку",
+    "registerVariants": {
+      "B1": "To publicly support.",
+      "B2": "In everyday use, it describes to publicly support.",
+      "C1": "In academic cet6 contexts, it denotes to publicly support.",
+      "C2": "Within cet6 discourse, it refers precisely to to publicly support."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines advocate as a central construct across empirical investigations.",
+        "zh": "核心语境：提倡，拥护",
+        "ru": "Контекст: выступать в поддержку",
+        "contextTag": "CET6 · C1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "advocate reform",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "advocate for change",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "strongly advocate",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "This is very advocate so we should know it.",
+        "correctForm": "This concept is advocate.",
+        "explanationZh": "避免口语松散句式，学术表达直接陈述概念",
+        "explanationRu": "避免口语松散句式，学术表达直接陈述概念"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/cet6__advocate.mp3"
+  },
+  {
+    "id": "c1::allegation",
+    "headword": "allegation",
+    "ipa": "/ˌæləˈɡeɪʃn/",
+    "pos": "n.",
+    "level": "C1",
+    "domain": "cet6",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "指控，说法",
+    "meaningRu": "утверждение, обвинение",
+    "registerVariants": {
+      "B1": "An unproven claim.",
+      "B2": "In everyday use, it describes an unproven claim.",
+      "C1": "In academic cet6 contexts, it denotes an unproven claim.",
+      "C2": "Within cet6 discourse, it refers precisely to an unproven claim."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines allegation as a central construct across empirical investigations.",
+        "zh": "核心语境：指控，说法",
+        "ru": "Контекст: утверждение, обвинение",
+        "contextTag": "CET6 · C1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "serious allegation",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "deny the allegation",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "allegation of fraud",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "ruslish",
+        "wrongForm": "this allows to understand allegation",
+        "correctForm": "this enables us to understand allegation",
+        "explanationZh": "allow/enable 后接宾语 + to do",
+        "explanationRu": "allow/enable 后接宾语 + to do"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/cet6__allegation.mp3"
+  },
+  {
+    "id": "c1::coherent",
+    "headword": "coherent",
+    "ipa": "/kəʊˈhɪərənt/",
+    "pos": "n.",
+    "level": "C1",
+    "domain": "cet6",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "连贯的，条理清楚的",
+    "meaningRu": "связный, последовательный",
+    "registerVariants": {
+      "B1": "Logical and consistent.",
+      "B2": "In everyday use, it describes logical and consistent.",
+      "C1": "In academic cet6 contexts, it denotes logical and consistent.",
+      "C2": "Within cet6 discourse, it refers precisely to logical and consistent."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines coherent as a central construct across empirical investigations.",
+        "zh": "核心语境：连贯的，条理清楚的",
+        "ru": "Контекст: связный, последовательный",
+        "contextTag": "CET6 · C1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "coherent argument",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "coherent policy",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "coherent narrative",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "ruslish",
+        "wrongForm": "it is very coherent important",
+        "correctForm": "it is of coherent importance",
+        "explanationZh": "正式语体用 of + 名词结构",
+        "explanationRu": "正式语体用 of + 名词结构"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/cet6__coherent.mp3"
+  },
+  {
+    "id": "c1::coincide",
+    "headword": "coincide",
+    "ipa": "/ˌkəʊɪnˈsaɪd/",
+    "pos": "n.",
+    "level": "C1",
+    "domain": "cet6",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "同时发生；一致",
+    "meaningRu": "совпадать",
+    "registerVariants": {
+      "B1": "To happen at the same time; agree.",
+      "B2": "In everyday use, it describes to happen at the same time; agree.",
+      "C1": "In academic cet6 contexts, it denotes to happen at the same time; agree.",
+      "C2": "Within cet6 discourse, it refers precisely to to happen at the same time; agree."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines coincide as a central construct across empirical investigations.",
+        "zh": "核心语境：同时发生；一致",
+        "ru": "Контекст: совпадать",
+        "contextTag": "CET6 · C1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "coincide with",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "views coincide",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "coinciding interests",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "He is a coincide man.",
+        "correctForm": "The data show a coincide pattern.",
+        "explanationZh": "coincide 为抽象概念，不可直接修饰人",
+        "explanationRu": "coincide 为抽象概念，不可直接修饰人"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/cet6__coincide.mp3"
+  },
+  {
+    "id": "c1::commence",
+    "headword": "commence",
+    "ipa": "/kəˈmens/",
+    "pos": "n.",
+    "level": "C1",
+    "domain": "cet6",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "开始，着手",
+    "meaningRu": "начинать",
+    "registerVariants": {
+      "B1": "To begin formally.",
+      "B2": "In everyday use, it describes to begin formally.",
+      "C1": "In academic cet6 contexts, it denotes to begin formally.",
+      "C2": "Within cet6 discourse, it refers precisely to to begin formally."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines commence as a central construct across empirical investigations.",
+        "zh": "核心语境：开始，着手",
+        "ru": "Контекст: начинать",
+        "contextTag": "CET6 · C1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "commence proceedings",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "commence work",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "commence immediately",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "ruslish",
+        "wrongForm": "in despite of commence",
+        "correctForm": "despite commence / in spite of commence",
+        "explanationZh": "despite 不加 of，或固定用 in spite of",
+        "explanationRu": "despite 不加 of，或固定用 in spite of"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/cet6__commence.mp3"
+  },
+  {
+    "id": "c1::comply",
+    "headword": "comply",
+    "ipa": "/kəmˈplaɪ/",
+    "pos": "n.",
+    "level": "C1",
+    "domain": "cet6",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "遵守，服从",
+    "meaningRu": "соблюдать, подчиняться",
+    "registerVariants": {
+      "B1": "To act according to rules.",
+      "B2": "In everyday use, it describes to act according to rules.",
+      "C1": "In academic cet6 contexts, it denotes to act according to rules.",
+      "C2": "Within cet6 discourse, it refers precisely to to act according to rules."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines comply as a central construct across empirical investigations.",
+        "zh": "核心语境：遵守，服从",
+        "ru": "Контекст: соблюдать, подчиняться",
+        "contextTag": "CET6 · C1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "comply with regulations",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "comply fully",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "refuse to comply",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "This is very comply so we should know it.",
+        "correctForm": "This concept is comply.",
+        "explanationZh": "避免口语松散句式，学术表达直接陈述概念",
+        "explanationRu": "避免口语松散句式，学术表达直接陈述概念"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/cet6__comply.mp3"
+  },
+  {
+    "id": "c1::conceive",
+    "headword": "conceive",
+    "ipa": "/kənˈsiːv/",
+    "pos": "n.",
+    "level": "C1",
+    "domain": "cet6",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "构想；认为",
+    "meaningRu": "задумывать, представлять",
+    "registerVariants": {
+      "B1": "To form an idea; to imagine.",
+      "B2": "In everyday use, it describes to form an idea; to imagine.",
+      "C1": "In academic cet6 contexts, it denotes to form an idea; to imagine.",
+      "C2": "Within cet6 discourse, it refers precisely to to form an idea; to imagine."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines conceive as a central construct across empirical investigations.",
+        "zh": "核心语境：构想；认为",
+        "ru": "Контекст: задумывать, представлять",
+        "contextTag": "CET6 · C1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "conceive a plan",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "conceive of as",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "difficult to conceive",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "ruslish",
+        "wrongForm": "this allows to understand conceive",
+        "correctForm": "this enables us to understand conceive",
+        "explanationZh": "allow/enable 后接宾语 + to do",
+        "explanationRu": "allow/enable 后接宾语 + to do"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/cet6__conceive.mp3"
+  },
+  {
+    "id": "c1::constrain",
+    "headword": "constrain",
+    "ipa": "/kənˈstreɪn/",
+    "pos": "n.",
+    "level": "C1",
+    "domain": "cet6",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "限制，约束",
+    "meaningRu": "ограничивать",
+    "registerVariants": {
+      "B1": "To restrict.",
+      "B2": "In everyday use, it describes to restrict.",
+      "C1": "In academic cet6 contexts, it denotes to restrict.",
+      "C2": "Within cet6 discourse, it refers precisely to to restrict."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines constrain as a central construct across empirical investigations.",
+        "zh": "核心语境：限制，约束",
+        "ru": "Контекст: ограничивать",
+        "contextTag": "CET6 · C1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "constrain growth",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "fiscal constraints",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "constrained by budget",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "The situation is more and more constrain.",
+        "correctForm": "The situation is becoming increasingly constrain.",
+        "explanationZh": "比较级渐进变化用 becoming increasingly，不用 more and more",
+        "explanationRu": "比较级渐进变化用 becoming increasingly，不用 more and more"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/cet6__constrain.mp3"
+  },
+  {
+    "id": "c1::contemplate",
+    "headword": "contemplate",
+    "ipa": "/ˈkɒntempleɪt/",
+    "pos": "n.",
+    "level": "C1",
+    "domain": "cet6",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "沉思；考虑",
+    "meaningRu": "размышлять, обдумывать",
+    "registerVariants": {
+      "B1": "To consider deeply.",
+      "B2": "In everyday use, it describes to consider deeply.",
+      "C1": "In academic cet6 contexts, it denotes to consider deeply.",
+      "C2": "Within cet6 discourse, it refers precisely to to consider deeply."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines contemplate as a central construct across empirical investigations.",
+        "zh": "核心语境：沉思；考虑",
+        "ru": "Контекст: размышлять, обдумывать",
+        "contextTag": "CET6 · C1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "contemplate change",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "contemplate the future",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "contemplate doing",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "ruslish",
+        "wrongForm": "it is very contemplate important",
+        "correctForm": "it is of contemplate importance",
+        "explanationZh": "正式语体用 of + 名词结构",
+        "explanationRu": "正式语体用 of + 名词结构"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/cet6__contemplate.mp3"
+  },
+  {
+    "id": "c1::convene",
+    "headword": "convene",
+    "ipa": "/kənˈviːn/",
+    "pos": "n.",
+    "level": "C1",
+    "domain": "cet6",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "召集，召开",
+    "meaningRu": "созывать",
+    "registerVariants": {
+      "B1": "To bring together formally.",
+      "B2": "In everyday use, it describes to bring together formally.",
+      "C1": "In academic cet6 contexts, it denotes to bring together formally.",
+      "C2": "Within cet6 discourse, it refers precisely to to bring together formally."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines convene as a central construct across empirical investigations.",
+        "zh": "核心语境：召集，召开",
+        "ru": "Контекст: созывать",
+        "contextTag": "CET6 · C1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "convene a meeting",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "convene parliament",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "convene a panel",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "He is a convene man.",
+        "correctForm": "The data show a convene pattern.",
+        "explanationZh": "convene 为抽象概念，不可直接修饰人",
+        "explanationRu": "convene 为抽象概念，不可直接修饰人"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/cet6__convene.mp3"
+  },
+  {
+    "id": "c1::culminate",
+    "headword": "culminate",
+    "ipa": "/ˈkʌlmɪneɪt/",
+    "pos": "n.",
+    "level": "C1",
+    "domain": "cet6",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "达到顶点，告终",
+    "meaningRu": "завершаться",
+    "registerVariants": {
+      "B1": "To reach a final point.",
+      "B2": "In everyday use, it describes to reach a final point.",
+      "C1": "In academic cet6 contexts, it denotes to reach a final point.",
+      "C2": "Within cet6 discourse, it refers precisely to to reach a final point."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines culminate as a central construct across empirical investigations.",
+        "zh": "核心语境：达到顶点，告终",
+        "ru": "Контекст: завершаться",
+        "contextTag": "CET6 · C1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "culminate in",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "culminate in victory",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "culminate in crisis",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "This is very culminate so we should know it.",
+        "correctForm": "This concept is culminate.",
+        "explanationZh": "避免口语松散句式，学术表达直接陈述概念",
+        "explanationRu": "避免口语松散句式，学术表达直接陈述概念"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/cet6__culminate.mp3"
+  },
+  {
+    "id": "c1::deviate",
+    "headword": "deviate",
+    "ipa": "/ˈdiːvieɪt/",
+    "pos": "n.",
+    "level": "C1",
+    "domain": "cet6",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "偏离",
+    "meaningRu": "отклоняться",
+    "registerVariants": {
+      "B1": "To depart from a norm.",
+      "B2": "In everyday use, it describes to depart from a norm.",
+      "C1": "In academic cet6 contexts, it denotes to depart from a norm.",
+      "C2": "Within cet6 discourse, it refers precisely to to depart from a norm."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines deviate as a central construct across empirical investigations.",
+        "zh": "核心语境：偏离",
+        "ru": "Контекст: отклоняться",
+        "contextTag": "CET6 · C1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "deviate from the plan",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "deviate from norms",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "slightly deviate",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "The situation is more and more deviate.",
+        "correctForm": "The situation is becoming increasingly deviate.",
+        "explanationZh": "比较级渐进变化用 becoming increasingly，不用 more and more",
+        "explanationRu": "比较级渐进变化用 becoming increasingly，不用 more and more"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/cet6__deviate.mp3"
+  },
+  {
+    "id": "c1::diminish",
+    "headword": "diminish",
+    "ipa": "/dɪˈmɪnɪʃ/",
+    "pos": "n.",
+    "level": "C1",
+    "domain": "cet6",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "减少，削弱",
+    "meaningRu": "уменьшать",
+    "registerVariants": {
+      "B1": "To become smaller.",
+      "B2": "In everyday use, it describes to become smaller.",
+      "C1": "In academic cet6 contexts, it denotes to become smaller.",
+      "C2": "Within cet6 discourse, it refers precisely to to become smaller."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines diminish as a central construct across empirical investigations.",
+        "zh": "核心语境：减少，削弱",
+        "ru": "Контекст: уменьшать",
+        "contextTag": "CET6 · C1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "diminish returns",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "diminishing influence",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "gradually diminish",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "ruslish",
+        "wrongForm": "it is very diminish important",
+        "correctForm": "it is of diminish importance",
+        "explanationZh": "正式语体用 of + 名词结构",
+        "explanationRu": "正式语体用 of + 名词结构"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/cet6__diminish.mp3"
+  },
+  {
+    "id": "c1::displace",
+    "headword": "displace",
+    "ipa": "/dɪsˈpleɪs/",
+    "pos": "n.",
+    "level": "C1",
+    "domain": "cet6",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "取代；使流离失所",
+    "meaningRu": "вытеснять; перемещать",
+    "registerVariants": {
+      "B1": "To replace; to force to move.",
+      "B2": "In everyday use, it describes to replace; to force to move.",
+      "C1": "In academic cet6 contexts, it denotes to replace; to force to move.",
+      "C2": "Within cet6 discourse, it refers precisely to to replace; to force to move."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines displace as a central construct across empirical investigations.",
+        "zh": "核心语境：取代；使流离失所",
+        "ru": "Контекст: вытеснять; перемещать",
+        "contextTag": "CET6 · C1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "displace workers",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "displaced persons",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "displace fossil fuels",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "ruslish",
+        "wrongForm": "in despite of displace",
+        "correctForm": "despite displace / in spite of displace",
+        "explanationZh": "despite 不加 of，或固定用 in spite of",
+        "explanationRu": "despite 不加 of，或固定用 in spite of"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/cet6__displace.mp3"
+  },
+  {
+    "id": "cet6::vulnerable",
+    "headword": "vulnerable",
+    "ipa": "/ˈvʌlnərəbl/",
+    "pos": "adj.",
+    "level": "C1",
+    "domain": "cet6",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "易受伤害的；脆弱的",
+    "meaningRu": "уязвимый (для / перед)",
+    "registerVariants": {
+      "B1": "weak",
+      "B2": "at risk",
+      "C1": "vulnerable",
+      "C2": "susceptible"
+    },
+    "examples": [
+      {
+        "en": "Empirical researchers frequently vulnerable.",
+        "zh": "vulnerable（易受伤害的；脆弱的）的学术语境示例。",
+        "ru": "Академический контекст употребления «vulnerable» (уязвимый (для / перед)).",
+        "contextTag": "CET6 · C1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "vulnerable to digital exclusion",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "economically vulnerable",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "render communities vulnerable",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "ruslish",
+        "wrongForm": "Rural networks are vulnerable for extreme weather.",
+        "correctForm": "Rural networks are vulnerable to extreme weather.",
+        "explanationZh": "Russian-to-English preposition mismatches frequently substitute 'for' where English adjectives require 'to'.",
+        "explanationRu": "Russian-to-English preposition mismatches frequently substitute 'for' where English adjectives require 'to'."
+      }
+    ],
+    "zeroPrepFlag": false,
+    "fixedPrepRule": "Always pairs with 'to' ('vulnerable to X'), never 'for' or 'against'.",
+    "audioPath": "/audio/cet6__vulnerable.mp3"
+  },
+  {
+    "id": "cet6::subtle",
+    "headword": "subtle",
+    "ipa": "/ˈsʌtl/",
+    "pos": "adj.",
+    "level": "C1",
+    "domain": "cet6",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "微妙的；细微的；精巧的",
+    "meaningRu": "тонкий; едва уловимый",
+    "registerVariants": {
+      "B1": "small",
+      "B2": "slight",
+      "C1": "subtle",
+      "C2": "nuanced"
+    },
+    "examples": [
+      {
+        "en": "Empirical researchers frequently subtle.",
+        "zh": "subtle（微妙的；细微的；精巧的）的学术语境示例。",
+        "ru": "Академический контекст употребления «subtle» (тонкий; едва уловимый).",
+        "contextTag": "CET6 · C1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "subtle distinction",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "subtle shift in tone",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "subtle thermal fluctuations",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "There is a delicate and subtle tiny difference.",
+        "correctForm": "There is a subtle distinction.",
+        "explanationZh": "Stacking near-synonyms reflects Chinglish lexical redundancy.",
+        "explanationRu": "Stacking near-synonyms reflects Chinglish lexical redundancy."
+      }
+    ],
+    "zeroPrepFlag": false,
+    "fixedPrepRule": "CET-6 core adjective with silent 'b' (/ˈsʌtl/); signals calibrated academic nuance.",
+    "audioPath": "/audio/cet6__subtle.mp3"
+  },
+  {
+    "id": "c2::augment",
+    "headword": "augment",
+    "ipa": "/ɔːɡˈment/",
+    "pos": "n.",
+    "level": "C2",
+    "domain": "cet6",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "增加，增强",
+    "meaningRu": "увеличивать",
+    "registerVariants": {
+      "B1": "To increase or enlarge.",
+      "B2": "In everyday use, it describes to increase or enlarge.",
+      "C1": "In academic cet6 contexts, it denotes to increase or enlarge.",
+      "C2": "Within cet6 discourse, it refers precisely to to increase or enlarge."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines augment as a central construct across empirical investigations.",
+        "zh": "核心语境：增加，增强",
+        "ru": "Контекст: увеличивать",
+        "contextTag": "CET6 · C2"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "augment income",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "augment the data",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "augment staff",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "The situation is more and more augment.",
+        "correctForm": "The situation is becoming increasingly augment.",
+        "explanationZh": "比较级渐进变化用 becoming increasingly，不用 more and more",
+        "explanationRu": "比较级渐进变化用 becoming increasingly，不用 more and more"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/cet6__augment.mp3"
+  },
+  {
+    "id": "c2::corrode",
+    "headword": "corrode",
+    "ipa": "/kəˈrəʊd/",
+    "pos": "n.",
+    "level": "C2",
+    "domain": "cet6",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "腐蚀，侵蚀",
+    "meaningRu": "разъедать, корродировать",
+    "registerVariants": {
+      "B1": "To gradually destroy.",
+      "B2": "In everyday use, it describes to gradually destroy.",
+      "C1": "In academic cet6 contexts, it denotes to gradually destroy.",
+      "C2": "Within cet6 discourse, it refers precisely to to gradually destroy."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines corrode as a central construct across empirical investigations.",
+        "zh": "核心语境：腐蚀，侵蚀",
+        "ru": "Контекст: разъедать, корродировать",
+        "contextTag": "CET6 · C2"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "corrode metal",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "corrode trust",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "corroding influence",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "ruslish",
+        "wrongForm": "in despite of corrode",
+        "correctForm": "despite corrode / in spite of corrode",
+        "explanationZh": "despite 不加 of，或固定用 in spite of",
+        "explanationRu": "despite 不加 of，或固定用 in spite of"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/cet6__corrode.mp3"
+  }
+]

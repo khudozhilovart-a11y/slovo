@@ -1,0 +1,400 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* =========================================================================
+   SLOVO 2.0 — WARM DAYLIGHT PAPER + SOFT INDIGO & AMBER
+   4 Tactile Optical Materials:
+     1. Crystal    — Crisp daylight glass with warm indigo/amber caustics
+     2. Prismatic  — Spectral edge refraction (zero interior text blur)
+     3. Smoked     — Velvety architectural smoked glass with amber rim
+     4. Paper      — Matte linen daylight paper (zero blur / zero GPU)
+   Strict Invariants:
+     - WCAG AA/AAA text contrast in both Day and Night modes
+     - Zero nested backdrop-filter (glass-on-glass prohibited)
+     - 60-30-10 calm academic color budget
+   ========================================================================= */
+
+:root {
+  /* 60% Warm Daylight Paper Canvas */
+  --slovo-bg: #FAF7F2;
+  --slovo-bg-elevated: #FFFFFF;
+  --slovo-bg-subtle: #F2ECE1;
+  --slovo-surface-solid: #FFFFFF;
+
+  /* Friendly High-Contrast Warm Slate Ink */
+  --slovo-ink: #1E2433;
+  --slovo-ink-muted: #586074;
+  --slovo-ink-faint: #7E879B;
+  --slovo-border: rgba(30, 36, 51, 0.09);
+  --slovo-border-strong: rgba(30, 36, 51, 0.17);
+
+  /* 10% Friendly Primary & Secondary Accents (Soft Indigo + Warm Amber) */
+  --slovo-primary: #4353B8;
+  --slovo-primary-hover: #3543A0;
+  --slovo-primary-soft: rgba(67, 83, 184, 0.10);
+  --slovo-amber: #D48625;
+  --slovo-amber-soft: rgba(212, 134, 37, 0.13);
+
+  /* Backward-compatible semantic aliases used across workspaces */
+  --slovo-emerald: var(--slovo-primary);
+  --slovo-emerald-hover: var(--slovo-primary-hover);
+  --slovo-emerald-soft: var(--slovo-primary-soft);
+  --slovo-gold: var(--slovo-amber);
+  --slovo-gold-soft: var(--slovo-amber-soft);
+
+  /* Dual-coded semantic feedback */
+  --slovo-success: #1E7D5C;
+  --slovo-success-soft: rgba(30, 125, 92, 0.11);
+  --slovo-danger: #C84742;
+  --slovo-danger-soft: rgba(200, 71, 66, 0.11);
+  --slovo-warn: #B8721B;
+  --slovo-warn-soft: rgba(212, 134, 37, 0.13);
+
+  /* Default Crystal Glass Tokens (Day) — Elevated Dual-Bevel Optical Depth */
+  --glass-bg: rgba(255, 253, 249, 0.72);
+  --glass-bg-fallback: rgba(255, 253, 249, 0.95);
+  --glass-specular: rgba(255, 255, 255, 0.94);
+  --glass-border: rgba(255, 255, 255, 0.84);
+  --glass-shadow:
+    0 22px 48px -20px rgba(45, 56, 108, 0.16),
+    0 6px 16px -8px rgba(30, 36, 51, 0.08),
+    0 0 0 1px rgba(30, 36, 51, 0.05),
+    0 1.5px 0 rgba(255, 255, 255, 0.96) inset,
+    0 -1px 0 rgba(67, 83, 184, 0.06) inset;
+  --glass-filter: blur(14px) saturate(1.26) brightness(1.03);
+}
+
+.dark {
+  /* Serene Deep Indigo-Ink Evening Study Canvas */
+  --slovo-bg: #0E111B;
+  --slovo-bg-elevated: #161B2B;
+  --slovo-bg-subtle: #1D2438;
+  --slovo-surface-solid: #161B2B;
+
+  /* Warm Cream Ink with optical dark-mode comfort */
+  --slovo-ink: #F4EFE6;
+  --slovo-ink-muted: #A9B2C6;
+  --slovo-ink-faint: #78829A;
+  --slovo-border: rgba(244, 239, 230, 0.10);
+  --slovo-border-strong: rgba(244, 239, 230, 0.20);
+
+  /* Soft Luminous Indigo + Warm Amber (Night) */
+  --slovo-primary: #7D8DFF;
+  --slovo-primary-hover: #95A3FF;
+  --slovo-primary-soft: rgba(125, 141, 255, 0.16);
+  --slovo-amber: #F0AB48;
+  --slovo-amber-soft: rgba(240, 171, 72, 0.17);
+
+  --slovo-emerald: var(--slovo-primary);
+  --slovo-emerald-hover: var(--slovo-primary-hover);
+  --slovo-emerald-soft: var(--slovo-primary-soft);
+  --slovo-gold: var(--slovo-amber);
+  --slovo-gold-soft: var(--slovo-amber-soft);
+
+  --slovo-success: #48B88E;
+  --slovo-success-soft: rgba(72, 184, 142, 0.16);
+  --slovo-danger: #EF7D78;
+  --slovo-danger-soft: rgba(239, 125, 120, 0.16);
+  --slovo-warn: #F0AB48;
+  --slovo-warn-soft: rgba(240, 171, 72, 0.16);
+
+  /* Default Crystal Glass Tokens (Night) */
+  --glass-bg: rgba(22, 27, 43, 0.72);
+  --glass-bg-fallback: rgba(22, 27, 43, 0.95);
+  --glass-specular: rgba(244, 239, 230, 0.20);
+  --glass-border: rgba(244, 239, 230, 0.17);
+  --glass-shadow:
+    0 24px 54px -18px rgba(3, 5, 14, 0.72),
+    0 6px 18px -8px rgba(0, 0, 0, 0.48),
+    0 1.5px 0 rgba(244, 239, 230, 0.14) inset,
+    0 -1px 0 rgba(125, 141, 255, 0.10) inset;
+  --glass-filter: blur(14px) saturate(1.22) brightness(0.93);
+}
+
+/* =========================================================================
+   MATERIAL-SPECIFIC OPTICAL TUNING (CRYSTAL · PRISMATIC · SMOKED · PAPER)
+   ========================================================================= */
+
+/* Prismatic Refraction: Luminous clear glass + subtle iridescent bezel dispersion */
+body[data-material="prismatic"] {
+  --glass-bg: rgba(255, 254, 252, 0.60);
+  --glass-border: rgba(120, 134, 224, 0.34);
+  --glass-shadow:
+    0 16px 40px -16px rgba(67, 83, 184, 0.18),
+    0 0 0 1px rgba(212, 134, 37, 0.14),
+    0 1px 0 rgba(255, 255, 255, 0.96) inset;
+  --glass-filter: blur(14px) saturate(1.42) contrast(1.03);
+}
+
+html.dark body[data-material="prismatic"] {
+  --glass-bg: rgba(24, 29, 48, 0.60);
+  --glass-border: rgba(145, 160, 255, 0.28);
+  --glass-shadow:
+    0 20px 48px -16px rgba(8, 10, 24, 0.68),
+    0 0 0 1px rgba(240, 171, 72, 0.16),
+    0 1px 0 rgba(186, 198, 255, 0.18) inset;
+  --glass-filter: blur(14px) saturate(1.36) contrast(1.04);
+}
+
+/* Smoked Glass: Velvety low-glare optical tint + warm amber rim */
+body[data-material="smoked"] {
+  --glass-bg: rgba(239, 233, 222, 0.78);
+  --glass-border: rgba(54, 62, 84, 0.16);
+  --glass-specular: rgba(255, 244, 224, 0.56);
+  --glass-shadow:
+    0 18px 42px -18px rgba(24, 29, 44, 0.22),
+    0 1px 0 rgba(255, 250, 240, 0.68) inset;
+  --glass-filter: blur(20px) saturate(1.05) brightness(0.97);
+}
+
+html.dark body[data-material="smoked"] {
+  --glass-bg: rgba(15, 18, 28, 0.80);
+  --glass-border: rgba(240, 171, 72, 0.18);
+  --glass-specular: rgba(240, 171, 72, 0.14);
+  --glass-shadow:
+    0 22px 50px -16px rgba(0, 0, 0, 0.74),
+    0 1px 0 rgba(240, 171, 72, 0.15) inset;
+  --glass-filter: blur(20px) saturate(1.04) brightness(0.84);
+}
+
+html {
+  background-color: var(--slovo-bg);
+  color: var(--slovo-ink);
+  font-family: 'Plus Jakarta Sans', 'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  color-scheme: light;
+}
+
+html.dark {
+  color-scheme: dark;
+  letter-spacing: 0.008em;
+}
+
+body {
+  margin: 0;
+  min-height: 100dvh;
+  background-color: var(--slovo-bg);
+  color: var(--slovo-ink);
+  overflow-x: hidden;
+}
+
+/* Warm CSS ambient gradient fallback behind WebGL shader canvas */
+body[data-material="crystal"],
+body[data-material="prismatic"],
+body[data-material="smoked"] {
+  background-image:
+    radial-gradient(66rem 44rem at 12% -6%, rgba(67, 83, 184, 0.09), transparent 62%),
+    radial-gradient(56rem 38rem at 88% 8%, rgba(212, 134, 37, 0.10), transparent 58%),
+    radial-gradient(50rem 36rem at 52% 96%, rgba(67, 83, 184, 0.06), transparent 60%);
+  background-attachment: fixed;
+}
+
+html.dark body[data-material="crystal"],
+html.dark body[data-material="prismatic"],
+html.dark body[data-material="smoked"] {
+  background-image:
+    radial-gradient(64rem 42rem at 14% -8%, rgba(125, 141, 255, 0.12), transparent 62%),
+    radial-gradient(52rem 36rem at 86% 10%, rgba(240, 171, 72, 0.09), transparent 58%);
+}
+
+.font-display {
+  font-family: 'Fraunces', Georgia, 'Songti SC', serif;
+  line-height: 1.32;
+  text-wrap: balance;
+}
+
+.font-mono-tabular {
+  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Concentric Radii System: 28px -> 24px -> 16px -> 12px */
+.radius-outer { border-radius: 28px; }
+.radius-card { border-radius: 24px; }
+.radius-inner { border-radius: 16px; }
+.radius-control { border-radius: 12px; }
+
+/* Liquid Glass Optical Surface — Never nested inside another .slovo-liquid-surface */
+.slovo-liquid-surface {
+  position: relative;
+  background: var(--glass-bg-fallback);
+  border: 1px solid var(--glass-border);
+  box-shadow: var(--glass-shadow);
+  transition: background-color 180ms ease, border-color 180ms ease, box-shadow 180ms ease;
+}
+
+@supports (backdrop-filter: blur(8px)) {
+  .slovo-liquid-surface {
+    background: var(--glass-bg);
+    backdrop-filter: var(--glass-filter);
+    -webkit-backdrop-filter: var(--glass-filter);
+  }
+}
+
+/* Prismatic dispersion micro-rim along the outer bezel only */
+.slovo-glass-prismatic::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  padding: 1px;
+  background: linear-gradient(
+    130deg,
+    rgba(110, 130, 255, 0.55) 0%,
+    rgba(255, 255, 255, 0.45) 36%,
+    rgba(240, 171, 72, 0.48) 72%,
+    rgba(110, 130, 255, 0.38) 100%
+  );
+  -webkit-mask:
+    linear-gradient(#fff 0 0) content-box,
+    linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  pointer-events: none;
+  z-index: 2;
+}
+
+/* Enforce zero nested backdrop-filter (no glass-on-glass) */
+.slovo-liquid-surface .slovo-liquid-surface,
+.slovo-liquid-surface .no-nested-glass {
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  background: var(--slovo-bg-subtle);
+  box-shadow: none;
+  border-color: var(--slovo-border);
+}
+
+.slovo-liquid-surface .slovo-glass-prismatic::before {
+  display: none;
+}
+
+/* Warm Paper Editorial Matte Surface (Zero blur, elevated tactile folio card) */
+.slovo-basic-surface {
+  position: relative;
+  background: var(--slovo-bg-elevated);
+  border: 1px solid var(--slovo-border);
+  box-shadow:
+    0 10px 26px -16px rgba(30, 36, 51, 0.12),
+    0 2px 6px -2px rgba(30, 36, 51, 0.05),
+    0 1px 0 rgba(255, 255, 255, 0.75) inset;
+}
+
+/* Earned Mastery Rim (Warm Amber Gold, revealed ONLY on earned mastery) */
+.slovo-idun-rim {
+  border-color: rgba(212, 134, 37, 0.62) !important;
+  box-shadow:
+    0 0 0 1px rgba(212, 134, 37, 0.30),
+    0 14px 36px -14px rgba(212, 134, 37, 0.28) !important;
+}
+
+/* Interactive English word token styling */
+.slovo-word-token {
+  cursor: pointer;
+  border-radius: 5px;
+  padding: 0 2px;
+  transition: background-color 140ms cubic-bezier(0.16, 1, 0.3, 1), color 140ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.slovo-word-token:hover {
+  background-color: var(--slovo-primary-soft);
+  color: var(--slovo-primary);
+}
+
+.slovo-word-token:focus-visible {
+  outline: 2px solid var(--slovo-primary);
+  outline-offset: 1px;
+}
+
+/* Safe-area bottom padding helper for mobile dock */
+.pb-safe-dock {
+  padding-bottom: max(0.75rem, env(safe-area-inset-bottom));
+}
+
+/* Subtle custom scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--slovo-border-strong);
+  border-radius: 999px;
+}
+
+/* Reactive Studio Audio Button 3-Bar Equalizer */
+@keyframes slovo-eq {
+  0%, 100% {
+    transform: scaleY(0.35);
+    opacity: 0.75;
+  }
+  50% {
+    transform: scaleY(1);
+    opacity: 1;
+  }
+}
+
+.slovo-eq-bar {
+  display: inline-block;
+  width: 3px;
+  height: 14px;
+  border-radius: 999px;
+  background-color: currentColor;
+  transform-origin: bottom center;
+  animation: slovo-eq 760ms ease-in-out infinite;
+}
+
+.slovo-eq-bar:nth-child(2) {
+  height: 16px;
+  animation-delay: 140ms;
+}
+
+.slovo-eq-bar:nth-child(3) {
+  height: 11px;
+  animation-delay: 280ms;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .slovo-eq-bar {
+    animation: none;
+    transform: scaleY(0.85);
+  }
+}
+
+/* High-legibility floating audio dock overlay (prevents background text bleed-through) */
+.slovo-floating-dock {
+  background: rgba(255, 253, 249, 0.94);
+  border: 1px solid rgba(67, 83, 184, 0.18);
+  box-shadow:
+    0 22px 48px -16px rgba(30, 36, 51, 0.22),
+    0 6px 16px -6px rgba(30, 36, 51, 0.10),
+    0 1px 0 rgba(255, 255, 255, 0.95) inset;
+  backdrop-filter: blur(20px) saturate(1.25);
+  -webkit-backdrop-filter: blur(20px) saturate(1.25);
+}
+
+html.dark .slovo-floating-dock {
+  background: rgba(20, 25, 41, 0.94);
+  border: 1px solid rgba(145, 160, 255, 0.22);
+  box-shadow:
+    0 24px 54px -14px rgba(2, 4, 12, 0.78),
+    0 1px 0 rgba(244, 239, 230, 0.12) inset;
+}
+
+body[data-material="paper"] .slovo-floating-dock {
+  background: var(--slovo-bg-elevated);
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+}
+
+/* Gentle bottom fade mask for scrollable study deck queues */
+.slovo-scroll-fade {
+  mask-image: linear-gradient(to bottom, #000 0%, #000 88%, transparent 100%);
+  -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 88%, transparent 100%);
+}
+

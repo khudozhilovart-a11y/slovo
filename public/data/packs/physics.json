@@ -1,0 +1,2371 @@
+[
+  {
+    "id": "phy-asymptotic",
+    "headword": "asymptotic",
+    "ipa": "/ˌæsɪmpˈtɒtɪk/",
+    "pos": "adj.",
+    "level": "C2",
+    "domain": "physics",
+    "subdomain": "Calculus & Analysis",
+    "meaningZh": "渐近的（无限趋近某一极限曲线或数值但永不相交/重合）",
+    "meaningRu": "асимптотический (бесконечно приближающийся к пределу, не достигая его)",
+    "registerVariants": {
+      "B1": "getting endlessly closer",
+      "B2": "approaching a fixed limit",
+      "C1": "asymptotic convergence",
+      "C2": "asymptotic stability in dynamical systems"
+    },
+    "examples": [
+      {
+        "en": "Algorithmic error exhibits asymptotic decay as the training sample size approaches infinity.",
+        "zh": "随着训练样本量趋于无穷，算法误差呈现渐近衰减特性。",
+        "ru": "Ошибка алгоритма демонстрирует асимптотическое затухание при росте объёма выборки.",
+        "contextTag": "Applied Mathematics"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "asymptotic behavior",
+        "zh": "渐近行为",
+        "ru": "асимптотическое поведение"
+      },
+      {
+        "phrase": "asymptotic bound",
+        "zh": "渐近界",
+        "ru": "асимптотическая оценка"
+      }
+    ],
+    "wordFamily": {
+      "noun": "asymptote",
+      "adj": "asymptotic",
+      "adv": "asymptotically"
+    },
+    "audioPath": "/audio/physics__asymptotic.mp3"
+  },
+  {
+    "id": "phy-stochastic",
+    "headword": "stochastic",
+    "ipa": "/stəˈkæstɪk/",
+    "pos": "adj.",
+    "level": "C2",
+    "domain": "physics",
+    "subdomain": "Probability & Statistics",
+    "meaningZh": "随机过程的（具有概率分布特征、可统计分析但不可精确单次预测的）",
+    "meaningRu": "стохастический (вероятностный, подчиняющийся статистическим законам)",
+    "registerVariants": {
+      "B1": "random",
+      "B2": "probabilistic",
+      "C1": "stochastic process",
+      "C2": "stochastic differential modeling"
+    },
+    "examples": [
+      {
+        "en": "Financial volatility and Brownian motion are both modeled as continuous-time stochastic processes.",
+        "zh": "金融波动率与布朗运动均被建模为连续时间随机过程。",
+        "ru": "Финансовая волатильность и броуновское движение моделируются как непрерывные стохастические процессы.",
+        "contextTag": "Statistics & Physics"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "stochastic resonance",
+        "zh": "随机共振",
+        "ru": "стохастический резонанс"
+      },
+      {
+        "phrase": "stochastic gradient",
+        "zh": "随机梯度",
+        "ru": "стохастический градиент"
+      }
+    ],
+    "wordFamily": {
+      "adj": "stochastic",
+      "adv": "stochastically"
+    },
+    "audioPath": "/audio/physics__stochastic.mp3"
+  },
+  {
+    "id": "phy-orthogonal",
+    "headword": "orthogonal",
+    "ipa": "/ɔːrˈθɒɡənəl/",
+    "pos": "adj.",
+    "level": "C2",
+    "domain": "physics",
+    "subdomain": "Linear Algebra",
+    "meaningZh": "正交的；统计上彼此独立、互不相关的",
+    "meaningRu": "ортогональный (перпендикулярный; статистически независимый)",
+    "registerVariants": {
+      "B1": "at right angles / unrelated",
+      "B2": "perpendicular or independent",
+      "C1": "orthogonal dimensions",
+      "C2": "mutually orthogonal eigenvectors"
+    },
+    "examples": [
+      {
+        "en": "Factor analysis rotates personality dimensions to ensure that core traits remain statistically orthogonal.",
+        "zh": "因素分析通过旋转人格维度以确保核心特质在统计上保持正交独立。",
+        "ru": "Факторный анализ вращает оси черт личности, чтобы базовые факторы оставались статистически ортогональными.",
+        "contextTag": "Linear Algebra & Psychometrics"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "orthogonal basis",
+        "zh": "正交基",
+        "ru": "ортогональный базис"
+      },
+      {
+        "phrase": "orthogonal to the issue",
+        "zh": "与该问题正交无关",
+        "ru": "ортогонален данной проблеме"
+      }
+    ],
+    "wordFamily": {
+      "noun": "orthogonality",
+      "adj": "orthogonal",
+      "adv": "orthogonally"
+    },
+    "audioPath": "/audio/physics__orthogonal.mp3"
+  },
+  {
+    "id": "phy-eigenvalue",
+    "headword": "eigenvalue",
+    "ipa": "/ˈaɪɡənˌvæljuː/",
+    "pos": "n.",
+    "level": "C2",
+    "domain": "physics",
+    "subdomain": "Linear Algebra & Quantum",
+    "meaningZh": "特征值（线性变换下特征向量伸缩的比例因子，亦用于量子观测量）",
+    "meaningRu": "собственное значение (коэффициент растяжения собственного вектора; спектр оператора)",
+    "registerVariants": {
+      "B1": "scaling factor of a matrix",
+      "B2": "characteristic root",
+      "C1": "principal eigenvalue",
+      "C2": "Hamiltonian energy eigenvalue"
+    },
+    "examples": [
+      {
+        "en": "Principal component analysis ranks latent variables according to the magnitude of their eigenvalues.",
+        "zh": "主成分分析依据特征值的大小对潜在变量进行排序。",
+        "ru": "Метод главных компонент ранжирует латентные факторы по величине их собственных значений.",
+        "contextTag": "Linear Algebra"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "eigenvalue decomposition",
+        "zh": "特征值分解",
+        "ru": "спектральное разложение"
+      }
+    ],
+    "wordFamily": {
+      "noun": "eigenvector"
+    },
+    "audioPath": "/audio/physics__eigenvalue.mp3"
+  },
+  {
+    "id": "phy-entropy",
+    "headword": "entropy",
+    "ipa": "/ˈentrəpi/",
+    "pos": "n.",
+    "level": "C1",
+    "domain": "physics",
+    "subdomain": "Thermodynamics & Information",
+    "meaningZh": "熵（热力学系统无序度或信息论中的不确定性度量）",
+    "meaningRu": "энтропия (мера беспорядка в термодинамике и неопределённости в теории информации)",
+    "registerVariants": {
+      "B1": "disorder or randomness",
+      "B2": "measure of uncertainty",
+      "C1": "thermodynamic and Shannon entropy",
+      "C2": "irreversible entropy production"
+    },
+    "examples": [
+      {
+        "en": "According to the second law of thermodynamics, the total entropy of an isolated system never decreases.",
+        "zh": "根据热力学第二定律，孤立系统的总熵永不减少。",
+        "ru": "Согласно второму закону термодинамики, полная энтропия замкнутой системы никогда не убывает.",
+        "contextTag": "Thermodynamics"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "information entropy",
+        "zh": "信息熵",
+        "ru": "информационная энтропия"
+      },
+      {
+        "phrase": "entropy increase",
+        "zh": "熵增",
+        "ru": "рост энтропии"
+      }
+    ],
+    "wordFamily": {
+      "noun": "entropy",
+      "adj": "entropic"
+    },
+    "audioPath": "/audio/physics__entropy.mp3"
+  },
+  {
+    "id": "phy-equilibrium",
+    "headword": "equilibrium",
+    "ipa": "/ˌiːkwɪˈlɪbriəm/",
+    "pos": "n.",
+    "level": "B2",
+    "domain": "physics",
+    "subdomain": "Classical Physics & Game Theory",
+    "meaningZh": "平衡态，均衡（热力学、力学或博弈论中的稳定均衡状态）",
+    "meaningRu": "равновесие (устойчивый баланс в физике, термодинамике и теории игр)",
+    "registerVariants": {
+      "B1": "steady balance",
+      "B2": "dynamic equilibrium",
+      "C1": "thermal and Nash equilibrium",
+      "C2": "perturbed non-equilibrium steady state"
+    },
+    "examples": [
+      {
+        "en": "Once thermal equilibrium is attained, net heat transfer between the two reservoirs ceases.",
+        "zh": "一旦达到热平衡，两个热源之间的净热传递便会停止。",
+        "ru": "По достижении теплового равновесия чистый перенос тепла между резервуарами прекращается.",
+        "contextTag": "Physics & Economics"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "dynamic equilibrium",
+        "zh": "动态平衡",
+        "ru": "динамическое равновесие"
+      },
+      {
+        "phrase": "Nash equilibrium",
+        "zh": "纳什均衡",
+        "ru": "равновесие Нэша"
+      }
+    ],
+    "wordFamily": {
+      "noun": "equilibria",
+      "verb": "equilibrate"
+    },
+    "audioPath": "/audio/physics__equilibrium.mp3"
+  },
+  {
+    "id": "phy-inertia",
+    "headword": "inertia",
+    "ipa": "/ɪˈnɜːrʃə/",
+    "pos": "n.",
+    "level": "B2",
+    "domain": "physics",
+    "subdomain": "Classical Mechanics",
+    "meaningZh": "惯性（物体抵抗运动状态改变的性质；亦喻组织或制度惰性）",
+    "meaningRu": "инерция (сопротивление изменению состояния движения; институциональная инертность)",
+    "registerVariants": {
+      "B1": "resistance to change",
+      "B2": "physical or institutional inertia",
+      "C1": "rotational inertia",
+      "C2": "bureaucratic path-dependent inertia"
+    },
+    "examples": [
+      {
+        "en": "Institutional inertia frequently delays curricular reform even after empirical consensus emerges.",
+        "zh": "即使实证共识已然形成，制度惯性仍常拖延课程体系改革。",
+        "ru": "Институциональная инерция нередко задерживает реформу образования даже при наличии научного консенсуса.",
+        "contextTag": "Physics & Management"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "overcome institutional inertia",
+        "zh": "克服制度惯性",
+        "ru": "преодолеть институциональную инерцию"
+      }
+    ],
+    "wordFamily": {
+      "noun": "inertia",
+      "adj": "inertial"
+    },
+    "audioPath": "/audio/physics__inertia.mp3"
+  },
+  {
+    "id": "phy-superposition",
+    "headword": "superposition",
+    "ipa": "/ˌsuːpərpəˈzɪʃən/",
+    "pos": "n.",
+    "level": "C1",
+    "domain": "physics",
+    "subdomain": "Quantum Physics",
+    "meaningZh": "叠加态（量子系统在观测前同时处于多个线性组合本征态的原理）",
+    "meaningRu": "суперпозиция (линейная комбинация состояний квантовой системы или волн)",
+    "registerVariants": {
+      "B1": "overlapping states",
+      "B2": "wave superposition",
+      "C1": "quantum superposition",
+      "C2": "coherent quantum superposition prior to decoherence"
+    },
+    "examples": [
+      {
+        "en": "Quantum qubits exploit coherent superposition to explore vast computational spaces in parallel.",
+        "zh": "量子比特利用相干叠加态并行探索庞大的计算状态空间。",
+        "ru": "Кубиты используют когерентную суперпозицию для параллельного перебора огромных пространств состояний.",
+        "contextTag": "Quantum Mechanics"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "principle of superposition",
+        "zh": "叠加原理",
+        "ru": "принцип суперпозиции"
+      }
+    ],
+    "wordFamily": {
+      "verb": "superpose",
+      "noun": "superposition"
+    },
+    "audioPath": "/audio/physics__superposition.mp3"
+  },
+  {
+    "id": "phy-isotropic",
+    "headword": "isotropic",
+    "ipa": "/ˌaɪsəˈtrɒpɪk/",
+    "pos": "adj.",
+    "level": "C2",
+    "domain": "physics",
+    "subdomain": "Materials & Cosmology",
+    "meaningZh": "各向同性的（在所有空间方向上物理性质完全相同的）",
+    "meaningRu": "изотропный (обладающий одинаковыми физическими свойствами во всех направлениях)",
+    "registerVariants": {
+      "B1": "the same in every direction",
+      "B2": "directionally uniform",
+      "C1": "isotropic medium",
+      "C2": "homogeneous and isotropic cosmological principle"
+    },
+    "examples": [
+      {
+        "en": "Optical glass such as BK7 is manufactured to be optically isotropic, avoiding birefringence.",
+        "zh": "诸如 BK7 的光学玻璃经过精密工艺制成各向同性介质，以避免双折射现象。",
+        "ru": "Оптическое стекло BK7 изготавливается изотропным, чтобы исключить двойное лучепреломление.",
+        "contextTag": "Optics & Physics"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "isotropic radiation",
+        "zh": "各向同性辐射",
+        "ru": "изотропное излучение"
+      }
+    ],
+    "wordFamily": {
+      "noun": "isotropy",
+      "adj": "isotropic",
+      "adj2": "anisotropic"
+    },
+    "audioPath": "/audio/physics__isotropic.mp3"
+  },
+  {
+    "id": "phy-variance",
+    "headword": "variance",
+    "ipa": "/ˈveəriəns/",
+    "pos": "n.",
+    "level": "B2",
+    "domain": "physics",
+    "subdomain": "Statistics & Probability",
+    "meaningZh": "方差（衡量随机变量观测值偏离均值离散程度的平方指标）",
+    "meaningRu": "дисперсия (мера разброса значений относительно среднего)",
+    "registerVariants": {
+      "B1": "spread of data",
+      "B2": "variance",
+      "C1": "variance (academic register)",
+      "C2": "explained versus residual variance"
+    },
+    "examples": [
+      {
+        "en": "High variance across small samples can mask subtle experimental effects.",
+        "zh": "小样本中的高方差往往会掩盖细微的实验效应。",
+        "ru": "Высокая дисперсия в малых выборках способна скрыть реальный эффект.",
+        "contextTag": "Statistics & Probability"
+      }
+    ],
+    "collocations": [],
+    "audioPath": "/audio/physics__variance.mp3"
+  },
+  {
+    "id": "phy-convergence",
+    "headword": "convergence",
+    "ipa": "/kənˈvɜːrdʒəns/",
+    "pos": "n.",
+    "level": "C1",
+    "domain": "physics",
+    "subdomain": "Calculus & Analysis",
+    "meaningZh": "收敛（数列、级数或迭代算法逼近稳定极限的性质）",
+    "meaningRu": "сходимость (приближение последовательности к пределу)",
+    "registerVariants": {
+      "B1": "settling on one value",
+      "B2": "convergence",
+      "C1": "convergence (academic register)",
+      "C2": "quadratic numerical convergence"
+    },
+    "examples": [
+      {
+        "en": "Careful step-size tuning guarantees rapid convergence of gradient optimization.",
+        "zh": "精细调节步长可确保梯度优化算法快速收敛。",
+        "ru": "Подбор шага гарантирует быструю сходимость градиентной оптимизации.",
+        "contextTag": "Calculus & Analysis"
+      }
+    ],
+    "collocations": [],
+    "audioPath": "/audio/physics__convergence.mp3"
+  },
+  {
+    "id": "phy-thermodynamics",
+    "headword": "thermodynamics",
+    "ipa": "/ˌθɜːrmoʊdaɪˈnæmɪks/",
+    "pos": "n.",
+    "level": "B2",
+    "domain": "physics",
+    "subdomain": "Thermodynamics",
+    "meaningZh": "热力学（研究热量、功、熵与能量转换定律的物理学分支）",
+    "meaningRu": "термодинамика",
+    "registerVariants": {
+      "B1": "heat and energy physics",
+      "B2": "thermodynamics",
+      "C1": "thermodynamics (academic register)",
+      "C2": "non-equilibrium thermodynamics"
+    },
+    "examples": [
+      {
+        "en": "Thermodynamics sets an absolute ceiling on the conversion efficiency of thermal engines.",
+        "zh": "热力学为热机的能量转换效率设定了绝对理论上限。",
+        "ru": "Термодинамика задаёт фундаментальный предел КПД тепловых машин.",
+        "contextTag": "Thermodynamics"
+      }
+    ],
+    "collocations": [],
+    "audioPath": "/audio/physics__thermodynamics.mp3"
+  },
+  {
+    "id": "phy-quantum-decoherence",
+    "headword": "quantum decoherence",
+    "ipa": "/ˈkwɒntəm ˌdiːkoʊˈhɪərəns/",
+    "pos": "n. phr.",
+    "level": "C2",
+    "domain": "physics",
+    "subdomain": "Quantum Physics",
+    "meaningZh": "量子退相干（量子系统因与环境相互作用而丧失相干叠加性的过程）",
+    "meaningRu": "квантовая декогеренция",
+    "registerVariants": {
+      "B1": "loss of quantum state",
+      "B2": "quantum decoherence",
+      "C1": "quantum decoherence (academic register)",
+      "C2": "environment-induced quantum decoherence"
+    },
+    "examples": [
+      {
+        "en": "Cryogenic shielding slows quantum decoherence inside superconducting processors.",
+        "zh": "极低温屏蔽可延缓超导量子处理器内部的量子退相干过程。",
+        "ru": "Криогенное экранирование замедляет квантовую декогеренцию процессоров.",
+        "contextTag": "Quantum Physics"
+      }
+    ],
+    "collocations": [],
+    "audioPath": "/audio/physics__quantum-decoherence.mp3"
+  },
+  {
+    "id": "phy-bayesian",
+    "headword": "bayesian",
+    "ipa": "/ˈbeɪziən/",
+    "pos": "adj.",
+    "level": "C1",
+    "domain": "physics",
+    "subdomain": "Statistics & Probability",
+    "meaningZh": "贝叶斯的（随新实证证据动态更新先验概率的推断方法）",
+    "meaningRu": "байесовский (обновление априорных вероятностей с учётом новых данных)",
+    "registerVariants": {
+      "B1": "probability-updating",
+      "B2": "bayesian",
+      "C1": "bayesian (academic register)",
+      "C2": "hierarchical Bayesian inference"
+    },
+    "examples": [
+      {
+        "en": "Bayesian brain theories model perception as continuous updating of prior beliefs.",
+        "zh": "贝叶斯大脑理论将知觉建模为对先验信念的持续概率更新。",
+        "ru": "Байесовские модели мозга описывают восприятие как обновление априорных оценок.",
+        "contextTag": "Statistics & Probability"
+      }
+    ],
+    "collocations": [],
+    "audioPath": "/audio/physics__bayesian.mp3"
+  },
+  {
+    "id": "phy-causality",
+    "headword": "causality",
+    "ipa": "/kɔːˈzæləti/",
+    "pos": "n.",
+    "level": "C1",
+    "domain": "physics",
+    "subdomain": "Physics & Logic",
+    "meaningZh": "因果律（原因先于结果并决定结果的必然联系）",
+    "meaningRu": "причинность, каузальность",
+    "registerVariants": {
+      "B1": "cause and effect",
+      "B2": "causality",
+      "C1": "causality (academic register)",
+      "C2": "relativistic and counterfactual causality"
+    },
+    "examples": [
+      {
+        "en": "Observational correlation alone never establishes causality without controlled intervention.",
+        "zh": "缺乏对照干预时，单纯的观测相关性永远无法确立因果关系。",
+        "ru": "Одна лишь корреляция без контроля не доказывает причинность.",
+        "contextTag": "Physics & Logic"
+      }
+    ],
+    "collocations": [],
+    "audioPath": "/audio/physics__causality.mp3"
+  },
+  {
+    "id": "b1::discover",
+    "headword": "discover",
+    "ipa": "/dɪˈskʌv.ər/",
+    "pos": "v.",
+    "level": "B1",
+    "domain": "physics",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "发现（客观存在但此前未知的规律或现象）",
+    "meaningRu": "обнаруживать, делать научное открытие",
+    "registerVariants": {
+      "B1": "find something new",
+      "B2": "discover an unexpected pattern",
+      "C1": "uncover an underlying regularity",
+      "C2": "elucidate a previously unobserved mechanism"
+    },
+    "examples": [
+      {
+        "en": "Empirical researchers frequently discover an unexpected pattern.",
+        "zh": "discover（发现（客观存在但此前未知的规律或现象））的学术语境示例。",
+        "ru": "Академический контекст употребления «discover» (обнаруживать, делать научное открытие).",
+        "contextTag": "PHYSICS · B1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "discover a causal link",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/physics__discover.mp3"
+  },
+  {
+    "id": "physics::algorithm",
+    "headword": "algorithm",
+    "ipa": "/ˈælɡərɪðəm/",
+    "pos": "n.",
+    "level": "B2",
+    "domain": "physics",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "算法：解决问题的一系列明确、有限的步骤或计算规则",
+    "meaningRu": "алгоритм — конечная последовательность точных предписаний для решения задачи",
+    "registerVariants": {
+      "B1": "a set of steps a computer follows",
+      "B2": "a step-by-step procedure for solving a problem",
+      "C1": "a finite, unambiguous sequence of operations that transforms input into output",
+      "C2": "a well-defined computable procedure terminating in polynomial time on every admissible input"
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines algorithm as a central construct across empirical investigations.",
+        "zh": "核心语境：算法：解决问题的一系列明确、有限的步骤或计算规则",
+        "ru": "Контекст: алгоритм — конечная последовательность точных предписаний для решения задачи",
+        "contextTag": "PHYSICS · B2"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "design an algorithm",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "a greedy algorithm",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "algorithmic trading",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "the algorithm converges",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "arithmetic method",
+        "correctForm": "algorithm",
+        "explanationZh": "算法 ≠ arithmetic (算术); watch the spelling: al-go-rithm.",
+        "explanationRu": "算法 ≠ arithmetic (算术); watch the spelling: al-go-rithm."
+      },
+      {
+        "language": "ruslish",
+        "wrongForm": "algorithm of solving",
+        "correctForm": "an algorithm for solving",
+        "explanationZh": "«Алгоритм решения» → an algorithm FOR solving, not 'of solving'.",
+        "explanationRu": "«Алгоритм решения» → an algorithm FOR solving, not 'of solving'."
+      }
+    ],
+    "zeroPrepFlag": false,
+    "fixedPrepRule": "an algorithm FOR doing sth",
+    "audioPath": "/audio/physics__algorithm.mp3"
+  },
+  {
+    "id": "physics::vector",
+    "headword": "vector",
+    "ipa": "/ˈvektə/",
+    "pos": "n.",
+    "level": "B2",
+    "domain": "physics",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "向量：既有大小又有方向的量；亦指传播媒介（如病媒）或方向性因素",
+    "meaningRu": "вектор — величина, характеризующаяся модулем и направлением",
+    "registerVariants": {
+      "B1": "a quantity with size and direction",
+      "B2": "a quantity that has both magnitude and direction",
+      "C1": "an element of a vector space, defined by magnitude and direction",
+      "C2": "an equivalence class of directed segments under parallel translation, or a member of an abstract normed space"
+    },
+    "examples": [
+      {
+        "en": "An element of a vector space, defined by magnitude and direction.",
+        "zh": "vector（向量：既有大小又有方向的量；亦指传播媒介（如病媒）或方向性因素）的学术语境示例。",
+        "ru": "Академический контекст употребления «vector» (вектор — величина, характеризующаяся модулем и направлением).",
+        "contextTag": "PHYSICS · B2"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "a vector field",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "vector quantities",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "a disease vector",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "resolve a vector into components",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "direction number",
+        "correctForm": "vector",
+        "explanationZh": "向量 is the fixed term 'vector', not 'direction number'.",
+        "explanationRu": "向量 is the fixed term 'vector', not 'direction number'."
+      },
+      {
+        "language": "ruslish",
+        "wrongForm": "vector value",
+        "correctForm": "vector quantity",
+        "explanationZh": "Векторная величина → 'vector quantity', not 'vector value'.",
+        "explanationRu": "Векторная величина → 'vector quantity', not 'vector value'."
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/physics__vector.mp3"
+  },
+  {
+    "id": "physics::quantum",
+    "headword": "quantum",
+    "ipa": "/ˈkwɒntəm/",
+    "pos": "n.",
+    "level": "B2",
+    "domain": "physics",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "量子：能量的最小不可分单位；用于描述微观物理世界的离散性",
+    "meaningRu": "квант — минимальная неделимая порция энергии; квантовый — относящийся к микромиру",
+    "registerVariants": {
+      "B1": "the smallest possible piece of energy",
+      "B2": "a discrete unit of energy at the atomic scale",
+      "C1": "the minimum indivisible quantity by which certain physical properties change",
+      "C2": "a discrete eigenvalue of an observable, quantised per the postulates of quantum mechanics"
+    },
+    "examples": [
+      {
+        "en": "A discrete eigenvalue of an observable, quantised per the postulates of quantum mechanics.",
+        "zh": "quantum（量子：能量的最小不可分单位；用于描述微观物理世界的离散性）的学术语境示例。",
+        "ru": "Академический контекст употребления «quantum» (квант — минимальная неделимая порция энергии; квантовый — относящийся к микромиру).",
+        "contextTag": "PHYSICS · B2"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "quantum mechanics",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "quantum computing",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "a quantum leap",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "quantum entanglement",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "amount-level change",
+        "correctForm": "a quantum change / quantum leap",
+        "explanationZh": "物理学中的量子（跃迁） is 'quantum (leap)', not 'amount level'.",
+        "explanationRu": "物理学中的量子（跃迁） is 'quantum (leap)', not 'amount level'."
+      },
+      {
+        "language": "ruslish",
+        "wrongForm": "quantum of computer",
+        "correctForm": "quantum computing",
+        "explanationZh": "Квантовые вычисления → 'quantum computing', not 'quantum of computer'.",
+        "explanationRu": "Квантовые вычисления → 'quantum computing', not 'quantum of computer'."
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/physics__quantum.mp3"
+  },
+  {
+    "id": "b2::acceleration",
+    "headword": "acceleration",
+    "ipa": "/əkˌseləˈreɪʃn/",
+    "pos": "n.",
+    "level": "B2",
+    "domain": "physics",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "加速度",
+    "meaningRu": "ускорение",
+    "registerVariants": {
+      "B1": "Rate of change of velocity.",
+      "B2": "In everyday use, it describes rate of change of velocity.",
+      "C1": "In academic physics contexts, it denotes rate of change of velocity.",
+      "C2": "Within physics discourse, it refers precisely to rate of change of velocity."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines acceleration as a central construct across empirical investigations.",
+        "zh": "核心语境：加速度",
+        "ru": "Контекст: ускорение",
+        "contextTag": "PHYSICS · B2"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "constant acceleration",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "gravitational acceleration",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "angular acceleration",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "ruslish",
+        "wrongForm": "it is very acceleration important",
+        "correctForm": "it is of acceleration importance",
+        "explanationZh": "正式语体用 of + 名词结构",
+        "explanationRu": "正式语体用 of + 名词结构"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/physics__acceleration.mp3"
+  },
+  {
+    "id": "b2::relativity",
+    "headword": "relativity",
+    "ipa": "/ˌreləˈtɪvəti/",
+    "pos": "n.",
+    "level": "B2",
+    "domain": "physics",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "相对论",
+    "meaningRu": "относительность",
+    "registerVariants": {
+      "B1": "Einstein's theory of space and time.",
+      "B2": "In everyday use, it describes einstein's theory of space and time.",
+      "C1": "In academic physics contexts, it denotes einstein's theory of space and time.",
+      "C2": "Within physics discourse, it refers precisely to einstein's theory of space and time."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines relativity as a central construct across empirical investigations.",
+        "zh": "核心语境：相对论",
+        "ru": "Контекст: относительность",
+        "contextTag": "PHYSICS · B2"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "theory of relativity",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "special relativity",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "general relativity",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "He is a relativity man.",
+        "correctForm": "The data show a relativity pattern.",
+        "explanationZh": "relativity 为抽象概念，不可直接修饰人",
+        "explanationRu": "relativity 为抽象概念，不可直接修饰人"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/physics__relativity.mp3"
+  },
+  {
+    "id": "b2::friction",
+    "headword": "friction",
+    "ipa": "/ˈfrɪkʃn/",
+    "pos": "n.",
+    "level": "B2",
+    "domain": "physics",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "摩擦",
+    "meaningRu": "трение",
+    "registerVariants": {
+      "B1": "Force opposing motion.",
+      "B2": "In everyday use, it describes force opposing motion.",
+      "C1": "In academic physics contexts, it denotes force opposing motion.",
+      "C2": "Within physics discourse, it refers precisely to force opposing motion."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines friction as a central construct across empirical investigations.",
+        "zh": "核心语境：摩擦",
+        "ru": "Контекст: трение",
+        "contextTag": "PHYSICS · B2"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "friction coefficient",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "reduce friction",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "static friction",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "This is very friction so we should know it.",
+        "correctForm": "This concept is friction.",
+        "explanationZh": "避免口语松散句式，学术表达直接陈述概念",
+        "explanationRu": "避免口语松散句式，学术表达直接陈述概念"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/physics__friction.mp3"
+  },
+  {
+    "id": "b2::tension",
+    "headword": "tension",
+    "ipa": "/ˈtenʃn/",
+    "pos": "n.",
+    "level": "B2",
+    "domain": "physics",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "张力",
+    "meaningRu": "натяжение",
+    "registerVariants": {
+      "B1": "Force transmitted through a string.",
+      "B2": "In everyday use, it describes force transmitted through a string.",
+      "C1": "In academic physics contexts, it denotes force transmitted through a string.",
+      "C2": "Within physics discourse, it refers precisely to force transmitted through a string."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines tension as a central construct across empirical investigations.",
+        "zh": "核心语境：张力",
+        "ru": "Контекст: натяжение",
+        "contextTag": "PHYSICS · B2"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "surface tension",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "tension force",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "high tension wire",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "ruslish",
+        "wrongForm": "this allows to understand tension",
+        "correctForm": "this enables us to understand tension",
+        "explanationZh": "allow/enable 后接宾语 + to do",
+        "explanationRu": "allow/enable 后接宾语 + to do"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/physics__tension.mp3"
+  },
+  {
+    "id": "b2::buoyancy",
+    "headword": "buoyancy",
+    "ipa": "/ˈbɔɪənsi/",
+    "pos": "n.",
+    "level": "B2",
+    "domain": "physics",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "浮力",
+    "meaningRu": "архимедова сила, плавучесть",
+    "registerVariants": {
+      "B1": "Upward force of a fluid.",
+      "B2": "In everyday use, it describes upward force of a fluid.",
+      "C1": "In academic physics contexts, it denotes upward force of a fluid.",
+      "C2": "Within physics discourse, it refers precisely to upward force of a fluid."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines buoyancy as a central construct across empirical investigations.",
+        "zh": "核心语境：浮力",
+        "ru": "Контекст: архимедова сила, плавучесть",
+        "contextTag": "PHYSICS · B2"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "buoyant force",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "principle of buoyancy",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "buoyancy of water",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "The situation is more and more buoyancy.",
+        "correctForm": "The situation is becoming increasingly buoyancy.",
+        "explanationZh": "比较级渐进变化用 becoming increasingly，不用 more and more",
+        "explanationRu": "比较级渐进变化用 becoming increasingly，不用 more and more"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/physics__buoyancy.mp3"
+  },
+  {
+    "id": "b2::photon",
+    "headword": "photon",
+    "ipa": "/ˈfəʊtɒn/",
+    "pos": "n.",
+    "level": "B2",
+    "domain": "physics",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "光子",
+    "meaningRu": "фотон",
+    "registerVariants": {
+      "B1": "Quantum of light.",
+      "B2": "In everyday use, it describes quantum of light.",
+      "C1": "In academic physics contexts, it denotes quantum of light.",
+      "C2": "Within physics discourse, it refers precisely to quantum of light."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines photon as a central construct across empirical investigations.",
+        "zh": "核心语境：光子",
+        "ru": "Контекст: фотон",
+        "contextTag": "PHYSICS · B2"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "photon emission",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "single photon",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "photon energy",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "The situation is more and more photon.",
+        "correctForm": "The situation is becoming increasingly photon.",
+        "explanationZh": "比较级渐进变化用 becoming increasingly，不用 more and more",
+        "explanationRu": "比较级渐进变化用 becoming increasingly，不用 more and more"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/physics__photon.mp3"
+  },
+  {
+    "id": "b2::electron",
+    "headword": "electron",
+    "ipa": "/ɪˈlektrɒn/",
+    "pos": "n.",
+    "level": "B2",
+    "domain": "physics",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "电子",
+    "meaningRu": "электрон",
+    "registerVariants": {
+      "B1": "Negatively charged particle.",
+      "B2": "In everyday use, it describes negatively charged particle.",
+      "C1": "In academic physics contexts, it denotes negatively charged particle.",
+      "C2": "Within physics discourse, it refers precisely to negatively charged particle."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines electron as a central construct across empirical investigations.",
+        "zh": "核心语境：电子",
+        "ru": "Контекст: электрон",
+        "contextTag": "PHYSICS · B2"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "free electron",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "electron shell",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "electron spin",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "ruslish",
+        "wrongForm": "it is very electron important",
+        "correctForm": "it is of electron importance",
+        "explanationZh": "正式语体用 of + 名词结构",
+        "explanationRu": "正式语体用 of + 名词结构"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/physics__electron.mp3"
+  },
+  {
+    "id": "b2::proton",
+    "headword": "proton",
+    "ipa": "/ˈprəʊtɒn/",
+    "pos": "n.",
+    "level": "B2",
+    "domain": "physics",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "质子",
+    "meaningRu": "протон",
+    "registerVariants": {
+      "B1": "Positively charged particle.",
+      "B2": "In everyday use, it describes positively charged particle.",
+      "C1": "In academic physics contexts, it denotes positively charged particle.",
+      "C2": "Within physics discourse, it refers precisely to positively charged particle."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines proton as a central construct across empirical investigations.",
+        "zh": "核心语境：质子",
+        "ru": "Контекст: протон",
+        "contextTag": "PHYSICS · B2"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "proton number",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "proton decay",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "proton beam",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "He is a proton man.",
+        "correctForm": "The data show a proton pattern.",
+        "explanationZh": "proton 为抽象概念，不可直接修饰人",
+        "explanationRu": "proton 为抽象概念，不可直接修饰人"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/physics__proton.mp3"
+  },
+  {
+    "id": "b2::neutron",
+    "headword": "neutron",
+    "ipa": "/ˈnjuːtrɒn/",
+    "pos": "n.",
+    "level": "B2",
+    "domain": "physics",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "中子",
+    "meaningRu": "нейтрон",
+    "registerVariants": {
+      "B1": "Neutral particle in nucleus.",
+      "B2": "In everyday use, it describes neutral particle in nucleus.",
+      "C1": "In academic physics contexts, it denotes neutral particle in nucleus.",
+      "C2": "Within physics discourse, it refers precisely to neutral particle in nucleus."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines neutron as a central construct across empirical investigations.",
+        "zh": "核心语境：中子",
+        "ru": "Контекст: нейтрон",
+        "contextTag": "PHYSICS · B2"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "neutron star",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "neutron capture",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "thermal neutron",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "ruslish",
+        "wrongForm": "in despite of neutron",
+        "correctForm": "despite neutron / in spite of neutron",
+        "explanationZh": "despite 不加 of，或固定用 in spite of",
+        "explanationRu": "despite 不加 of，或固定用 in spite of"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/physics__neutron.mp3"
+  },
+  {
+    "id": "b2::amplitude",
+    "headword": "amplitude",
+    "ipa": "/ˈæmplɪtjuːd/",
+    "pos": "n.",
+    "level": "B2",
+    "domain": "physics",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "振幅",
+    "meaningRu": "амплитуда",
+    "registerVariants": {
+      "B1": "Maximum displacement of a wave.",
+      "B2": "In everyday use, it describes maximum displacement of a wave.",
+      "C1": "In academic physics contexts, it denotes maximum displacement of a wave.",
+      "C2": "Within physics discourse, it refers precisely to maximum displacement of a wave."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines amplitude as a central construct across empirical investigations.",
+        "zh": "核心语境：振幅",
+        "ru": "Контекст: амплитуда",
+        "contextTag": "PHYSICS · B2"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "wave amplitude",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "peak amplitude",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "amplitude modulation",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "The situation is more and more amplitude.",
+        "correctForm": "The situation is becoming increasingly amplitude.",
+        "explanationZh": "比较级渐进变化用 becoming increasingly，不用 more and more",
+        "explanationRu": "比较级渐进变化用 becoming increasingly，不用 more and more"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/physics__amplitude.mp3"
+  },
+  {
+    "id": "b2::frequency",
+    "headword": "frequency",
+    "ipa": "/ˈfriːkwənsi/",
+    "pos": "n.",
+    "level": "B2",
+    "domain": "physics",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "频率",
+    "meaningRu": "частота",
+    "registerVariants": {
+      "B1": "Number of cycles per second.",
+      "B2": "In everyday use, it describes number of cycles per second.",
+      "C1": "In academic physics contexts, it denotes number of cycles per second.",
+      "C2": "Within physics discourse, it refers precisely to number of cycles per second."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines frequency as a central construct across empirical investigations.",
+        "zh": "核心语境：频率",
+        "ru": "Контекст: частота",
+        "contextTag": "PHYSICS · B2"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "high frequency",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "frequency spectrum",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "natural frequency",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "ruslish",
+        "wrongForm": "it is very frequency important",
+        "correctForm": "it is of frequency importance",
+        "explanationZh": "正式语体用 of + 名词结构",
+        "explanationRu": "正式语体用 of + 名词结构"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/physics__frequency.mp3"
+  },
+  {
+    "id": "b2::wavelength",
+    "headword": "wavelength",
+    "ipa": "/ˈweɪvleŋkθ/",
+    "pos": "n.",
+    "level": "B2",
+    "domain": "physics",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "波长",
+    "meaningRu": "длина волны",
+    "registerVariants": {
+      "B1": "Distance between wave crests.",
+      "B2": "In everyday use, it describes distance between wave crests.",
+      "C1": "In academic physics contexts, it denotes distance between wave crests.",
+      "C2": "Within physics discourse, it refers precisely to distance between wave crests."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines wavelength as a central construct across empirical investigations.",
+        "zh": "核心语境：波长",
+        "ru": "Контекст: длина волны",
+        "contextTag": "PHYSICS · B2"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "wavelength of light",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "short wavelength",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "wavelength range",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "He is a wavelength man.",
+        "correctForm": "The data show a wavelength pattern.",
+        "explanationZh": "wavelength 为抽象概念，不可直接修饰人",
+        "explanationRu": "wavelength 为抽象概念，不可直接修饰人"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/physics__wavelength.mp3"
+  },
+  {
+    "id": "physics::derivative",
+    "headword": "derivative",
+    "ipa": "/dɪˈrɪvətɪv/",
+    "pos": "n.",
+    "level": "C1",
+    "domain": "physics",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "导数：函数在某点的瞬时变化率；金融中亦指价值依附于标的资产的衍生品",
+    "meaningRu": "производная — предел отношения приращения функции к приращению аргумента; в финансах — дериватив",
+    "registerVariants": {
+      "B1": "how fast something changes",
+      "B2": "the rate of change of a function",
+      "C1": "the limit of the average rate of change as the interval shrinks to zero",
+      "C2": "the linear map best approximating a function locally; in finance, a contract whose value derives from an underlying asset"
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines derivative as a central construct across empirical investigations.",
+        "zh": "核心语境：导数：函数在某点的瞬时变化率；金融中亦指价值依附于标的资产的衍生品",
+        "ru": "Контекст: производная — предел отношения приращения функции к приращению аргумента; в финансах — дериватив",
+        "contextTag": "PHYSICS · C1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "take the derivative of",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "a partial derivative",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "trade financial derivatives",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "the derivative with respect to x",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "the derivation of f(x)",
+        "correctForm": "the derivative of f(x)",
+        "explanationZh": "导数 is 'derivative'; 'derivation' means 推导/来源.",
+        "explanationRu": "导数 is 'derivative'; 'derivation' means 推导/来源."
+      },
+      {
+        "language": "ruslish",
+        "wrongForm": "derivate of the function",
+        "correctForm": "derivative of the function",
+        "explanationZh": "Производная → 'derivative'; 'derivate' is not the standard noun.",
+        "explanationRu": "Производная → 'derivative'; 'derivate' is not the standard noun."
+      }
+    ],
+    "zeroPrepFlag": false,
+    "fixedPrepRule": "the derivative OF f WITH RESPECT TO x",
+    "audioPath": "/audio/physics__derivative.mp3"
+  },
+  {
+    "id": "physics::resonance",
+    "headword": "resonance",
+    "ipa": "/ˈrezənəns/",
+    "pos": "n.",
+    "level": "C1",
+    "domain": "physics",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "共振：系统在匹配频率的驱动下振幅显著增大的现象；引申为情感上的共鸣",
+    "meaningRu": "резонанс — резкое возрастание амплитуды колебаний при совпадении частот; переносно — отклик, сочувствие",
+    "registerVariants": {
+      "B1": "when one thing makes another shake at the same beat",
+      "B2": "the amplification of vibration when frequencies match",
+      "C1": "the reinforced oscillation of a system exposed to a driving force at its natural frequency",
+      "C2": "the divergent amplitude response of a damped oscillator as driving frequency approaches the natural frequency"
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines resonance as a central construct across empirical investigations.",
+        "zh": "核心语境：共振：系统在匹配频率的驱动下振幅显著增大的现象；引申为情感上的共鸣",
+        "ru": "Контекст: резонанс — резкое возрастание амплитуды колебаний при совпадении частот; переносно — отклик, сочувствие",
+        "contextTag": "PHYSICS · C1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "magnetic resonance imaging",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "resonate with the audience",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "a resonance frequency",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "public resonance",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "the resonance of feelings",
+        "correctForm": "emotional resonance with the audience",
+        "explanationZh": "共鸣 in the figurative sense is 'emotional resonance WITH sb', not 'resonance of feelings'.",
+        "explanationRu": "共鸣 in the figurative sense is 'emotional resonance WITH sb', not 'resonance of feelings'."
+      },
+      {
+        "language": "ruslish",
+        "wrongForm": "resonate to the audience",
+        "correctForm": "resonate with the audience",
+        "explanationZh": "Резонировать с кем-то → resonate WITH, not 'resonate to'.",
+        "explanationRu": "Резонировать с кем-то → resonate WITH, not 'resonate to'."
+      }
+    ],
+    "zeroPrepFlag": false,
+    "fixedPrepRule": "resonate WITH sb/sth",
+    "audioPath": "/audio/physics__resonance.mp3"
+  },
+  {
+    "id": "c1::angular momentum",
+    "headword": "angular momentum",
+    "ipa": "/ˈæŋɡjələ məˈmentəm/",
+    "pos": "n.",
+    "level": "C1",
+    "domain": "physics",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "角动量",
+    "meaningRu": "момент импульса",
+    "registerVariants": {
+      "B1": "Rotational equivalent of momentum.",
+      "B2": "In everyday use, it describes rotational equivalent of momentum.",
+      "C1": "In academic physics contexts, it denotes rotational equivalent of momentum.",
+      "C2": "Within physics discourse, it refers precisely to rotational equivalent of momentum."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines angular momentum as a central construct across empirical investigations.",
+        "zh": "核心语境：角动量",
+        "ru": "Контекст: момент импульса",
+        "contextTag": "PHYSICS · C1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "conserve angular momentum",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "angular momentum quantum",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "total angular momentum",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "He is a angular momentum man.",
+        "correctForm": "The data show a angular momentum pattern.",
+        "explanationZh": "angular momentum 为抽象概念，不可直接修饰人",
+        "explanationRu": "angular momentum 为抽象概念，不可直接修饰人"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/physics__angular-momentum.mp3"
+  },
+  {
+    "id": "c1::enthalpy",
+    "headword": "enthalpy",
+    "ipa": "/ˈenθəlpi/",
+    "pos": "n.",
+    "level": "C1",
+    "domain": "physics",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "焓",
+    "meaningRu": "энтальпия",
+    "registerVariants": {
+      "B1": "Total heat content of a system.",
+      "B2": "In everyday use, it describes total heat content of a system.",
+      "C1": "In academic physics contexts, it denotes total heat content of a system.",
+      "C2": "Within physics discourse, it refers precisely to total heat content of a system."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines enthalpy as a central construct across empirical investigations.",
+        "zh": "核心语境：焓",
+        "ru": "Контекст: энтальпия",
+        "contextTag": "PHYSICS · C1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "enthalpy change",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "enthalpy of reaction",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "enthalpy diagram",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "This is very enthalpy so we should know it.",
+        "correctForm": "This concept is enthalpy.",
+        "explanationZh": "避免口语松散句式，学术表达直接陈述概念",
+        "explanationRu": "避免口语松散句式，学术表达直接陈述概念"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/physics__enthalpy.mp3"
+  },
+  {
+    "id": "c1::entanglement",
+    "headword": "entanglement",
+    "ipa": "/ɪnˈtæŋɡlmənt/",
+    "pos": "n.",
+    "level": "C1",
+    "domain": "physics",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "量子纠缠",
+    "meaningRu": "запутанность",
+    "registerVariants": {
+      "B1": "Quantum correlation between particles.",
+      "B2": "In everyday use, it describes quantum correlation between particles.",
+      "C1": "In academic physics contexts, it denotes quantum correlation between particles.",
+      "C2": "Within physics discourse, it refers precisely to quantum correlation between particles."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines entanglement as a central construct across empirical investigations.",
+        "zh": "核心语境：量子纠缠",
+        "ru": "Контекст: запутанность",
+        "contextTag": "PHYSICS · C1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "quantum entanglement",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "entangled particles",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "entanglement entropy",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "ruslish",
+        "wrongForm": "it is very entanglement important",
+        "correctForm": "it is of entanglement importance",
+        "explanationZh": "正式语体用 of + 名词结构",
+        "explanationRu": "正式语体用 of + 名词结构"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/physics__entanglement.mp3"
+  },
+  {
+    "id": "c1::viscosity",
+    "headword": "viscosity",
+    "ipa": "/vɪˈskɒsəti/",
+    "pos": "n.",
+    "level": "C1",
+    "domain": "physics",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "黏度",
+    "meaningRu": "вязкость",
+    "registerVariants": {
+      "B1": "Resistance of a fluid to flow.",
+      "B2": "In everyday use, it describes resistance of a fluid to flow.",
+      "C1": "In academic physics contexts, it denotes resistance of a fluid to flow.",
+      "C2": "Within physics discourse, it refers precisely to resistance of a fluid to flow."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines viscosity as a central construct across empirical investigations.",
+        "zh": "核心语境：黏度",
+        "ru": "Контекст: вязкость",
+        "contextTag": "PHYSICS · C1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "dynamic viscosity",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "low viscosity",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "viscosity of oil",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "ruslish",
+        "wrongForm": "it is very viscosity important",
+        "correctForm": "it is of viscosity importance",
+        "explanationZh": "正式语体用 of + 名词结构",
+        "explanationRu": "正式语体用 of + 名词结构"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/physics__viscosity.mp3"
+  },
+  {
+    "id": "c1::diffraction",
+    "headword": "diffraction",
+    "ipa": "/dɪˈfrækʃn/",
+    "pos": "n.",
+    "level": "C1",
+    "domain": "physics",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "衍射",
+    "meaningRu": "дифракция",
+    "registerVariants": {
+      "B1": "Bending of waves around obstacles.",
+      "B2": "In everyday use, it describes bending of waves around obstacles.",
+      "C1": "In academic physics contexts, it denotes bending of waves around obstacles.",
+      "C2": "Within physics discourse, it refers precisely to bending of waves around obstacles."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines diffraction as a central construct across empirical investigations.",
+        "zh": "核心语境：衍射",
+        "ru": "Контекст: дифракция",
+        "contextTag": "PHYSICS · C1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "electron diffraction",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "diffraction grating",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "x-ray diffraction",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "He is a diffraction man.",
+        "correctForm": "The data show a diffraction pattern.",
+        "explanationZh": "diffraction 为抽象概念，不可直接修饰人",
+        "explanationRu": "diffraction 为抽象概念，不可直接修饰人"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/physics__diffraction.mp3"
+  },
+  {
+    "id": "c1::interference",
+    "headword": "interference",
+    "ipa": "/ˌɪntəˈfɪərəns/",
+    "pos": "n.",
+    "level": "C1",
+    "domain": "physics",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "干涉",
+    "meaningRu": "интерференция",
+    "registerVariants": {
+      "B1": "Superposition creating wave patterns.",
+      "B2": "In everyday use, it describes superposition creating wave patterns.",
+      "C1": "In academic physics contexts, it denotes superposition creating wave patterns.",
+      "C2": "Within physics discourse, it refers precisely to superposition creating wave patterns."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines interference as a central construct across empirical investigations.",
+        "zh": "核心语境：干涉",
+        "ru": "Контекст: интерференция",
+        "contextTag": "PHYSICS · C1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "constructive interference",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "interference pattern",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "wave interference",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "ruslish",
+        "wrongForm": "in despite of interference",
+        "correctForm": "despite interference / in spite of interference",
+        "explanationZh": "despite 不加 of，或固定用 in spite of",
+        "explanationRu": "despite 不加 of，或固定用 in spite of"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/physics__interference.mp3"
+  },
+  {
+    "id": "c1::polarization",
+    "headword": "polarization",
+    "ipa": "/ˌpəʊləraɪˈzeɪʃn/",
+    "pos": "n.",
+    "level": "C1",
+    "domain": "physics",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "偏振",
+    "meaningRu": "поляризация",
+    "registerVariants": {
+      "B1": "Orientation of wave oscillations.",
+      "B2": "In everyday use, it describes orientation of wave oscillations.",
+      "C1": "In academic physics contexts, it denotes orientation of wave oscillations.",
+      "C2": "Within physics discourse, it refers precisely to orientation of wave oscillations."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines polarization as a central construct across empirical investigations.",
+        "zh": "核心语境：偏振",
+        "ru": "Контекст: поляризация",
+        "contextTag": "PHYSICS · C1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "light polarization",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "polarization filter",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "circular polarization",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "This is very polarization so we should know it.",
+        "correctForm": "This concept is polarization.",
+        "explanationZh": "避免口语松散句式，学术表达直接陈述概念",
+        "explanationRu": "避免口语松散句式，学术表达直接陈述概念"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/physics__polarization.mp3"
+  },
+  {
+    "id": "c1::refraction",
+    "headword": "refraction",
+    "ipa": "/rɪˈfrækʃn/",
+    "pos": "n.",
+    "level": "C1",
+    "domain": "physics",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "折射",
+    "meaningRu": "преломление",
+    "registerVariants": {
+      "B1": "Bending of light through media.",
+      "B2": "In everyday use, it describes bending of light through media.",
+      "C1": "In academic physics contexts, it denotes bending of light through media.",
+      "C2": "Within physics discourse, it refers precisely to bending of light through media."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines refraction as a central construct across empirical investigations.",
+        "zh": "核心语境：折射",
+        "ru": "Контекст: преломление",
+        "contextTag": "PHYSICS · C1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "index of refraction",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "refraction of light",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "law of refraction",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "ruslish",
+        "wrongForm": "this allows to understand refraction",
+        "correctForm": "this enables us to understand refraction",
+        "explanationZh": "allow/enable 后接宾语 + to do",
+        "explanationRu": "allow/enable 后接宾语 + to do"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/physics__refraction.mp3"
+  },
+  {
+    "id": "c1::quark",
+    "headword": "quark",
+    "ipa": "/kwɔːk/",
+    "pos": "n.",
+    "level": "C1",
+    "domain": "physics",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "夸克",
+    "meaningRu": "кварк",
+    "registerVariants": {
+      "B1": "Fundamental matter particle.",
+      "B2": "In everyday use, it describes fundamental matter particle.",
+      "C1": "In academic physics contexts, it denotes fundamental matter particle.",
+      "C2": "Within physics discourse, it refers precisely to fundamental matter particle."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines quark as a central construct across empirical investigations.",
+        "zh": "核心语境：夸克",
+        "ru": "Контекст: кварк",
+        "contextTag": "PHYSICS · C1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "up quark",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "quark model",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "quark confinement",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "This is very quark so we should know it.",
+        "correctForm": "This concept is quark.",
+        "explanationZh": "避免口语松散句式，学术表达直接陈述概念",
+        "explanationRu": "避免口语松散句式，学术表达直接陈述概念"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/physics__quark.mp3"
+  },
+  {
+    "id": "c1::lepton",
+    "headword": "lepton",
+    "ipa": "/ˈleptɒn/",
+    "pos": "n.",
+    "level": "C1",
+    "domain": "physics",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "轻子",
+    "meaningRu": "лептон",
+    "registerVariants": {
+      "B1": "Light fundamental particle.",
+      "B2": "In everyday use, it describes light fundamental particle.",
+      "C1": "In academic physics contexts, it denotes light fundamental particle.",
+      "C2": "Within physics discourse, it refers precisely to light fundamental particle."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines lepton as a central construct across empirical investigations.",
+        "zh": "核心语境：轻子",
+        "ru": "Контекст: лептон",
+        "contextTag": "PHYSICS · C1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "electron lepton",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "lepton number",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "charged lepton",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "ruslish",
+        "wrongForm": "this allows to understand lepton",
+        "correctForm": "this enables us to understand lepton",
+        "explanationZh": "allow/enable 后接宾语 + to do",
+        "explanationRu": "allow/enable 后接宾语 + to do"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/physics__lepton.mp3"
+  },
+  {
+    "id": "c1::boson",
+    "headword": "boson",
+    "ipa": "/ˈbəʊzɒn/",
+    "pos": "n.",
+    "level": "C1",
+    "domain": "physics",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "玻色子",
+    "meaningRu": "бозон",
+    "registerVariants": {
+      "B1": "Force-carrying particle.",
+      "B2": "In everyday use, it describes force-carrying particle.",
+      "C1": "In academic physics contexts, it denotes force-carrying particle.",
+      "C2": "Within physics discourse, it refers precisely to force-carrying particle."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines boson as a central construct across empirical investigations.",
+        "zh": "核心语境：玻色子",
+        "ru": "Контекст: бозон",
+        "contextTag": "PHYSICS · C1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "higgs boson",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "gauge boson",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "w boson",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "The situation is more and more boson.",
+        "correctForm": "The situation is becoming increasingly boson.",
+        "explanationZh": "比较级渐进变化用 becoming increasingly，不用 more and more",
+        "explanationRu": "比较级渐进变化用 becoming increasingly，不用 more and more"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/physics__boson.mp3"
+  },
+  {
+    "id": "c1::hadron",
+    "headword": "hadron",
+    "ipa": "/ˈhædrɒn/",
+    "pos": "n.",
+    "level": "C1",
+    "domain": "physics",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "强子",
+    "meaningRu": "адрон",
+    "registerVariants": {
+      "B1": "Composite of quarks.",
+      "B2": "In everyday use, it describes composite of quarks.",
+      "C1": "In academic physics contexts, it denotes composite of quarks.",
+      "C2": "Within physics discourse, it refers precisely to composite of quarks."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines hadron as a central construct across empirical investigations.",
+        "zh": "核心语境：强子",
+        "ru": "Контекст: адрон",
+        "contextTag": "PHYSICS · C1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "large hadron collider",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "hadron physics",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "hadrons and leptons",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "ruslish",
+        "wrongForm": "it is very hadron important",
+        "correctForm": "it is of hadron importance",
+        "explanationZh": "正式语体用 of + 名词结构",
+        "explanationRu": "正式语体用 of + 名词结构"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/physics__hadron.mp3"
+  },
+  {
+    "id": "c1::wave function",
+    "headword": "wave function",
+    "ipa": "/weɪv ˈfʌŋkʃn/",
+    "pos": "n.",
+    "level": "C1",
+    "domain": "physics",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "波函数",
+    "meaningRu": "волновая функция",
+    "registerVariants": {
+      "B1": "Mathematical description of quantum state.",
+      "B2": "In everyday use, it describes mathematical description of quantum state.",
+      "C1": "In academic physics contexts, it denotes mathematical description of quantum state.",
+      "C2": "Within physics discourse, it refers precisely to mathematical description of quantum state."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines wave function as a central construct across empirical investigations.",
+        "zh": "核心语境：波函数",
+        "ru": "Контекст: волновая функция",
+        "contextTag": "PHYSICS · C1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "collapse of the wave function",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "normalize the wave function",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "wave function equation",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "ruslish",
+        "wrongForm": "in despite of wave function",
+        "correctForm": "despite wave function / in spite of wave function",
+        "explanationZh": "despite 不加 of，或固定用 in spite of",
+        "explanationRu": "despite 不加 of，或固定用 in spite of"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/physics__wave-function.mp3"
+  },
+  {
+    "id": "c1::electromagnetism",
+    "headword": "electromagnetism",
+    "ipa": "/ɪˌlektrəʊˈmæɡnətɪzəm/",
+    "pos": "n.",
+    "level": "C1",
+    "domain": "physics",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "电磁学",
+    "meaningRu": "электромагнетизм",
+    "registerVariants": {
+      "B1": "Physics of electric and magnetic fields.",
+      "B2": "In everyday use, it describes physics of electric and magnetic fields.",
+      "C1": "In academic physics contexts, it denotes physics of electric and magnetic fields.",
+      "C2": "Within physics discourse, it refers precisely to physics of electric and magnetic fields."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines electromagnetism as a central construct across empirical investigations.",
+        "zh": "核心语境：电磁学",
+        "ru": "Контекст: электромагнетизм",
+        "contextTag": "PHYSICS · C1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "classical electromagnetism",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "electromagnetism and light",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "electromagnetism theory",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "ruslish",
+        "wrongForm": "in despite of electromagnetism",
+        "correctForm": "despite electromagnetism / in spite of electromagnetism",
+        "explanationZh": "despite 不加 of，或固定用 in spite of",
+        "explanationRu": "despite 不加 of，或固定用 in spite of"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/physics__electromagnetism.mp3"
+  },
+  {
+    "id": "c1::wave-particle duality",
+    "headword": "wave-particle duality",
+    "ipa": "/weɪv ˈpɑːtɪkl djuːˈæləti/",
+    "pos": "n.",
+    "level": "C1",
+    "domain": "physics",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "波粒二象性",
+    "meaningRu": "корпускулярно-волновой дуализм",
+    "registerVariants": {
+      "B1": "Light and matter behave as both wave and particle.",
+      "B2": "In everyday use, it describes light and matter behave as both wave and particle.",
+      "C1": "In academic physics contexts, it denotes light and matter behave as both wave and particle.",
+      "C2": "Within physics discourse, it refers precisely to light and matter behave as both wave and particle."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines wave-particle duality as a central construct across empirical investigations.",
+        "zh": "核心语境：波粒二象性",
+        "ru": "Контекст: корпускулярно-волновой дуализм",
+        "contextTag": "PHYSICS · C1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "wave-particle duality of light",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "demonstrate wave-particle duality",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "principle of wave-particle duality",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "ruslish",
+        "wrongForm": "this allows to understand wave-particle duality",
+        "correctForm": "this enables us to understand wave-particle duality",
+        "explanationZh": "allow/enable 后接宾语 + to do",
+        "explanationRu": "allow/enable 后接宾语 + to do"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/physics__wave-particle-duality.mp3"
+  },
+  {
+    "id": "c2::fermion",
+    "headword": "fermion",
+    "ipa": "/ˈfɜːmiɒn/",
+    "pos": "n.",
+    "level": "C2",
+    "domain": "physics",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "费米子",
+    "meaningRu": "фермион",
+    "registerVariants": {
+      "B1": "Matter particle with half-integer spin.",
+      "B2": "In everyday use, it describes matter particle with half-integer spin.",
+      "C1": "In academic physics contexts, it denotes matter particle with half-integer spin.",
+      "C2": "Within physics discourse, it refers precisely to matter particle with half-integer spin."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines fermion as a central construct across empirical investigations.",
+        "zh": "核心语境：费米子",
+        "ru": "Контекст: фермион",
+        "contextTag": "PHYSICS · C2"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "fermion statistics",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "fermions and bosons",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "elementary fermion",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "He is a fermion man.",
+        "correctForm": "The data show a fermion pattern.",
+        "explanationZh": "fermion 为抽象概念，不可直接修饰人",
+        "explanationRu": "fermion 为抽象概念，不可直接修饰人"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/physics__fermion.mp3"
+  }
+]

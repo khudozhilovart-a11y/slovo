@@ -1,0 +1,221 @@
+{
+  "version": 2,
+  "neeaRubric": {
+    "axes": [
+      {
+        "id": "accuracyRange",
+        "max": 5.0,
+        "labelZh": "语法与词汇准确度/广度",
+        "labelRu": "Точность и богатство грамматики и лексики"
+      },
+      {
+        "id": "sizeCoherence",
+        "max": 5.0,
+        "labelZh": "话语长度与逻辑连贯性",
+        "labelRu": "Объём высказывания и логическая связность"
+      },
+      {
+        "id": "flexibilityAppropriateness",
+        "max": 5.0,
+        "labelZh": "互动灵活性与语域得体性",
+        "labelRu": "Гибкость взаимодействия и уместность регистра"
+      },
+      {
+        "id": "pronunciationIntonation",
+        "max": 5.0,
+        "labelZh": "语音语调与自然重音",
+        "labelRu": "Произношение, ударение и естественная интонация"
+      }
+    ],
+    "gradeCutoffs": {
+      "A": 16.5,
+      "B": 13.5,
+      "C": 10.5,
+      "D": 0
+    }
+  },
+  "topics": [
+    {
+      "id": "set6-01-ai-cognition",
+      "domain": "psychology",
+      "topic": "AI & Cognitive Offloading",
+      "introPrompt": "Briefly introduce yourself, your major, and one study habit that shapes how you learn.",
+      "penQuestion": "Do university students rely too heavily on AI summaries when preparing for exams?",
+      "modelPen": {
+        "point": "Yes—over-reliance on AI summaries often trades genuine retention for a short-term illusion of fluency.",
+        "example": "In my own psychology seminars, classmates who only skimmed AI abstracts struggled to critique experimental designs during live discussions.",
+        "nuance": "That said, AI works remarkably well as a sparring partner once you've drafted your own outline first."
+      },
+      "scalpelPrompt": "Present your view on how generative AI is reshaping deep reading and independent thinking in higher education (60s prep / 90s speak).",
+      "scalpelOutline": [
+        "Hook & Thesis (15s): Frame the tension between instant synthesis and effortful retrieval.",
+        "Pillar 1 (30s): Cognitive offloading—when retrieval is outsourced, working memory fails to build durable schemas.",
+        "Pillar 2 (25s): Productive friction—using AI to quiz or counter-argue student drafts deepens metacognition.",
+        "Synthesis (20s): Universities should pair written work with brief oral defenses rather than futile bans."
+      ],
+      "discussionPrompt": "With your partner, agree on two practical rules universities should adopt for AI use in coursework and exams (180s).",
+      "silentPartnerTactics": [
+        "I'd love to hear your take on lab courses—should AI guidelines differ for STEM versus humanities?",
+        "Building on assessment fairness, what kind of oral check-in do you think feels realistic?",
+        "How do you usually balance speed and deep reading during finals week?"
+      ],
+      "talkativePartnerTactics": [
+        "That's a sharp point about detection tools; if I could just add one caveat on false positives...",
+        "I completely see your angle on efficiency—and to tie that back to our second rule on grading...",
+        "True—and since we have about a minute left, shall we narrow down our top two rules?"
+      ],
+      "zoomOutQuestion": "Twenty years from now, what human cognitive skill will employers value most that algorithms still cannot replicate (45s)?",
+      "modelZoomOutCues": "Ethical judgment under ambiguity · framing the right question before optimizing answers · genuine interpersonal empathy."
+    },
+    {
+      "id": "set6-02-urban-solitude",
+      "domain": "psychology",
+      "topic": "Urban Solitude & Digital Communities",
+      "introPrompt": "Introduce yourself and name one feature of city life that either energizes or drains you.",
+      "penQuestion": "Why do many young adults feel lonely despite living in hyper-connected cities?",
+      "modelPen": {
+        "point": "Physical density and constant messaging rarely substitute for low-pressure, repeated face-to-face contact.",
+        "example": "Many graduates commute past thousands of people daily yet lack a single regular neighborhood club or shared dinner table.",
+        "nuance": "Still, online niche communities can be a lifeline when they act as bridges to real-world meetups."
+      },
+      "scalpelPrompt": "Analyze the paradox of urban loneliness and propose one realistic community-level remedy (60s prep / 90s speak).",
+      "scalpelOutline": [
+        "Hook & Thesis (15s): Contrast high population density with shallow, curated digital interaction.",
+        "Pillar 1 (30s): High mobility erodes 'weak ties'—familiar neighbors and shopkeepers who anchor belonging.",
+        "Pillar 2 (25s): Investing in accessible 'third places' (night libraries, pocket parks, hobby co-ops).",
+        "Synthesis (20s): Mental resilience requires social architecture, not just faster transit."
+      ],
+      "discussionPrompt": "Design two campus or workplace initiatives that genuinely encourage offline friendships (180s).",
+      "silentPartnerTactics": [
+        "Have you noticed any campus space that naturally brings different majors together?",
+        "What's your view on phone-free social hours—would students actually show up?"
+      ],
+      "talkativePartnerTactics": [
+        "You raised a great point on remote work; to bring that back to campus design...",
+        "Agreed—and before time runs out, how would we keep participation consistent past week one?"
+      ],
+      "zoomOutQuestion": "Should urban mental health be treated primarily as an individual lifestyle choice or a public-design responsibility (45s)?",
+      "modelZoomOutCues": "Shared responsibility · individual habits matter, yet urban architecture sets the default cost of connection."
+    },
+    {
+      "id": "set6-03-green-transition",
+      "domain": "economics",
+      "topic": "Green Transition vs. Industrial Jobs",
+      "introPrompt": "Introduce yourself and mention one economic or environmental story you followed recently.",
+      "penQuestion": "Should governments slow down carbon targets if traditional factories face short-term layoffs?",
+      "modelPen": {
+        "point": "Rather than stalling climate targets, policymakers should pair decarbonization with proactive worker retraining.",
+        "example": "Regions that shifted coal technicians into grid-storage and solar maintenance retained both wages and local tax bases.",
+        "nuance": "Admittedly, phasing schedules must remain realistic so industrial towns aren't hollowed out overnight."
+      },
+      "scalpelPrompt": "Evaluate how economies can reconcile rapid decarbonization with regional employment stability (60s prep / 90s speak).",
+      "scalpelOutline": [
+        "Hook & Thesis (15s): Reject the false binary between climate urgency and industrial livelihoods.",
+        "Pillar 1 (30s): Wage insurance and subsidized reskilling reduce political backlash.",
+        "Pillar 2 (25s): Co-locating clean-tech manufacturing hubs in legacy industrial belts.",
+        "Synthesis (20s): A green transition only endures when workers see themselves as beneficiaries."
+      ],
+      "discussionPrompt": "Compare carbon taxes versus clean-energy subsidies and decide which tool works better for emerging economies (180s).",
+      "silentPartnerTactics": [
+        "Between subsidies and carbon pricing, which do you think households accept more readily?",
+        "How would you shield low-income families if electricity bills spike temporarily?"
+      ],
+      "talkativePartnerTactics": [
+        "That's a sharp point on corporate compliance; if I may bridge that to consumer prices...",
+        "Yes, subsidies speed up adoption—though how should we address the fiscal cost?"
+      ],
+      "zoomOutQuestion": "In international climate talks, how should historical emissions be weighed against current industrial capacity (45s)?",
+      "modelZoomOutCues": "Common but differentiated responsibilities · technology transfer & green finance bridge the equity gap."
+    },
+    {
+      "id": "set6-04-generalist-specialist",
+      "domain": "philosophy",
+      "topic": "Interdisciplinary Generalists vs. Hyper-Specialists",
+      "introPrompt": "Introduce yourself and share what drew you to your academic field.",
+      "penQuestion": "Is an interdisciplinary degree an advantage or a risk in today's labor market?",
+      "modelPen": {
+        "point": "It is a major advantage—provided you pair broad lateral literacy with at least one rigorous technical anchor.",
+        "example": "A psychology graduate fluent in statistical modeling can bridge user research and product engineering effortlessly.",
+        "nuance": "Without a core anchor, however, overly broad programs risk leaving graduates underprepared for entry-level screening."
+      },
+      "scalpelPrompt": "Assess whether modern universities should prioritize narrow technical mastery or cross-disciplinary thinking (60s prep / 90s speak).",
+      "scalpelOutline": [
+        "Hook & Thesis (15s): Advocate the 'T-shaped' graduate—deep anchor plus broad synthesis.",
+        "Pillar 1 (30s): Narrow technical tools age quickly under automation.",
+        "Pillar 2 (25s): Complex problems (AI ethics, climate, public health) never fit inside one department.",
+        "Synthesis (20s): Capstone projects should pair students across faculties."
+      ],
+      "discussionPrompt": "Design an ideal first-year university curriculum balancing core major courses and cross-faculty electives (180s).",
+      "silentPartnerTactics": [
+        "If you could make one cross-major course mandatory for every freshman, what would it be?",
+        "Do you think pass/fail grading on electives encourages intellectual curiosity?"
+      ],
+      "talkativePartnerTactics": [
+        "I agree coding literacy matters—and if we pair it with ethics and academic writing...",
+        "Good point on workload; to keep credits manageable, what would you trim?"
+      ],
+      "zoomOutQuestion": "Does higher education exist primarily to supply the job market or to cultivate civic judgment (45s)?",
+      "modelZoomOutCues": "Both are mutually reinforcing · technical employability funds autonomy, while civic judgment directs how technology is used."
+    },
+    {
+      "id": "set6-05-heritage-tourism",
+      "domain": "cet6",
+      "topic": "Cultural Heritage & Commercial Tourism",
+      "introPrompt": "Introduce yourself and name one museum or historic district you found memorable.",
+      "penQuestion": "Does heavy tourism inevitably spoil the authenticity of historic neighborhoods?",
+      "modelPen": {
+        "point": "Tourism does not inevitably ruin heritage—unchecked commercialization without resident protection does.",
+        "example": "Historic quarters that cap peak visitors and reserve affordable leases for local artisans remain vibrant and authentic.",
+        "nuance": "Still, without tourism revenue, many municipalities simply lack the funds to restore fragile architecture."
+      },
+      "scalpelPrompt": "Discuss how historic districts can generate tourism revenue without turning living culture into a theme park (60s prep / 90s speak).",
+      "scalpelOutline": [
+        "Hook & Thesis (15s): Tourism funds preservation, yet rising rents displace original residents.",
+        "Pillar 1 (30s): Timed entry caps and off-peak pricing reduce physical wear.",
+        "Pillar 2 (25s): Protecting artisan workshops and residential housing keeps culture alive.",
+        "Synthesis (20s): Heritage thrives when locals remain stakeholders, not props."
+      ],
+      "discussionPrompt": "Propose three concrete rules for managing a famous historic street during national holidays (180s).",
+      "silentPartnerTactics": [
+        "What's your take on reservation-only entry—is it fair to spontaneous travelers?",
+        "How can independent craft shops survive when chain souvenir stores pay higher rent?"
+      ],
+      "talkativePartnerTactics": [
+        "That's a practical point on ticketing; let's also factor in evening noise for residents...",
+        "Agreed—and to wrap up our three rules, should we include digital audio guides?"
+      ],
+      "zoomOutQuestion": "When a traditional craft loses commercial viability, should the state subsidize it indefinitely or let it evolve (45s)?",
+      "modelZoomOutCues": "Document the core technique via public archives, while encouraging modern design collaborations so the craft earns organic demand."
+    },
+    {
+      "id": "set6-06-attention-economy",
+      "domain": "psychology",
+      "topic": "Short-Video Fatigue & Deep Work",
+      "introPrompt": "Introduce yourself and share one daily habit that helps you protect your focus.",
+      "penQuestion": "Are short-form video platforms permanently shortening young people's attention spans?",
+      "modelPen": {
+        "point": "They don't permanently damage the brain, but they do condition us to expect effortless dopamine hits.",
+        "example": "After an hour of 15-second clips, even a 10-page journal article feels unusually slow and frustrating.",
+        "nuance": "Thankfully, neuroplasticity cuts both ways—two weeks of deliberate long-form reading restores stamina quickly."
+      },
+      "scalpelPrompt": "Explain how the attention economy affects academic focus and propose practical countermeasures (60s prep / 90s speak).",
+      "scalpelOutline": [
+        "Hook & Thesis (15s): Attention is now a monetized resource engineered for compulsive scrolling.",
+        "Pillar 1 (30s): Variable-ratio reward loops erode tolerance for slow, cumulative learning.",
+        "Pillar 2 (25s): Environment design—grayscale screens, scheduled deep-work blocks, paper reading.",
+        "Synthesis (20s): Protecting focus is a design discipline, not mere willpower."
+      ],
+      "discussionPrompt": "Discuss whether platforms or individual users bear greater responsibility for healthy screen habits (180s).",
+      "silentPartnerTactics": [
+        "Which app design feature—autoplay or infinite scroll—do you find hardest to resist?",
+        "Do you think built-in screen-time warnings actually change student behavior?"
+      ],
+      "talkativePartnerTactics": [
+        "I see your point on personal discipline; yet when algorithms are A/B-tested by thousands of engineers...",
+        "Fair point—so perhaps regulation should target minors first while adults rely on transparent tools?"
+      ],
+      "zoomOutQuestion": "In an economy flooded with cheap content, will sustained human attention become the scarcest professional asset (45s)?",
+      "modelZoomOutCues": "Yes—deep synthesis and uninterrupted problem-solving increasingly command a career premium."
+    }
+  ]
+}

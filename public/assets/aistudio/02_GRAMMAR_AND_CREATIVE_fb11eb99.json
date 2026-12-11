@@ -1,0 +1,412 @@
+{
+  "version": 1,
+  "modules": [
+    {
+      "id": "all-12-tenses",
+      "titleEn": "All 12 English Tenses — Academic & CET-6 Precision",
+      "titleZh": "英语十二大时态全景（学术写作与六级高频辨析）",
+      "titleRu": "Все 12 времён английского языка для академического письма и CET-6",
+      "summaryZh": "打通过去、现在、将来 × 一般、进行、完成、完成进行四大体貌，精准区分中文无时态屈折与俄语未完成/完成体造成的迁移陷阱。",
+      "summaryRu": "Система 3×4 (Past/Present/Future × Simple/Continuous/Perfect/Perfect Continuous) с разбором типичных ошибок русско- и китаеязычных студентов.",
+      "lessons": [
+        {
+          "id": "tense-present-simple",
+          "nameEn": "Present Simple",
+          "formula": "S + V(s/es)",
+          "useZh": "客观真理、学术文献普遍结论、常规机制。",
+          "useRu": "Общеизвестные факты, научные закономерности, регулярные процессы.",
+          "exampleEn": "Cognitive load theory posits that working memory has a finite capacity.",
+          "exampleZh": "认知负荷理论认为工作记忆容量有限。",
+          "exampleRu": "Теория когнитивной нагрузки утверждает, что объём рабочей памяти ограничен.",
+          "trapEn": "Wrong: The study is showing that... → Correct: The study shows that..."
+        },
+        {
+          "id": "tense-present-continuous",
+          "nameEn": "Present Continuous",
+          "formula": "S + am/is/are + V-ing",
+          "useZh": "当前正在演变的宏观趋势、暂时性政策变化。",
+          "useRu": "Текущие макротренды и временные изменения в процессе развития.",
+          "exampleEn": "Generative AI is reshaping how undergraduates synthesize primary sources.",
+          "exampleZh": "生成式人工智能正在重塑本科生整合一手文献的方式。",
+          "exampleRu": "Генеративный ИИ прямо сейчас меняет то, как студенты работают с первоисточниками.",
+          "trapEn": "State verbs (consist, lack, belong, resemble) reject -ing in academic prose."
+        },
+        {
+          "id": "tense-present-perfect",
+          "nameEn": "Present Perfect",
+          "formula": "S + have/has + V-ed/en",
+          "useZh": "从过去持续至今的研究脉络或对当下产生直接影响的结果（CET-6阅读/作文最高频）。",
+          "useRu": "Действие или исследование, начавшееся в прошлом и актуальное сейчас (главное время для обзора литературы).",
+          "exampleEn": "Over the past decade, behavioral economists have documented systematic biases in saving.",
+          "exampleZh": "过去十年间，行为经济学家记录了储蓄行为中的系统性偏差。",
+          "exampleRu": "За последнее десятилетие поведенческие экономисты зафиксировали систематические искажения в сбережениях.",
+          "trapEn": "Wrong: In recent years, the policy achieved... → Correct: In recent years, the policy has achieved..."
+        },
+        {
+          "id": "tense-present-perfect-continuous",
+          "nameEn": "Present Perfect Continuous",
+          "formula": "S + have/has + been + V-ing",
+          "useZh": "强调长期持续且仍在进行的探索、争论或实验过程。",
+          "useRu": "Длительный процесс или научная дискуссия, начавшаяся в прошлом и продолжающаяся до сих пор.",
+          "exampleEn": "Neuroscientists have been debating the neural correlates of consciousness since the 1990s.",
+          "exampleZh": "自20世纪90年代以来，神经科学家一直在争论意识的神经相关物。",
+          "exampleRu": "Нейробиологи спорят о нейронных коррелятах сознания с 1990-х годов.",
+          "trapEn": "Do not confuse Russian Present ('спорят с 1990-х') with English Present Simple; use have been + -ing."
+        },
+        {
+          "id": "tense-past-simple",
+          "nameEn": "Past Simple",
+          "formula": "S + V-ed / irregular",
+          "useZh": "明确过去时间点的历史事件、特定实验步骤与方法部分。",
+          "useRu": "Завершённые события в прошлом с конкретным временем; раздел Methods в статьях.",
+          "exampleEn": "Kahneman and Tversky published their seminal prospect theory paper in 1979.",
+          "exampleZh": "卡尼曼和特沃斯基在1979年发表了前景理论的奠基性论文。",
+          "exampleRu": "Канеман и Тверски опубликовали свою основополагающую статью о теории перспектив в 1979 году.",
+          "trapEn": "With 'in 1979' or 'last decade' (finished), never use Present Perfect."
+        },
+        {
+          "id": "tense-past-continuous",
+          "nameEn": "Past Continuous",
+          "formula": "S + was/were + V-ing",
+          "useZh": "过去某一背景过程被另一事件打断，或过去同时进行的趋势。",
+          "useRu": "Фоновый процесс в прошлом, прерванный другим событием.",
+          "exampleEn": "While regulators were drafting new guidelines, algorithmic trading volumes doubled.",
+          "exampleZh": "在监管机构起草新指引期间，算法交易量翻了一番。",
+          "exampleRu": "Пока регуляторы разрабатывали новые правила, объёмы алгоритмической торговли удвоились.",
+          "trapEn": "Pair background (was/were V-ing) with sudden milestone (V-ed)."
+        },
+        {
+          "id": "tense-past-perfect",
+          "nameEn": "Past Perfect",
+          "formula": "S + had + V-ed/en",
+          "useZh": "过去的过去——在另一过去节点之前已完成的前提或原因。",
+          "useRu": "Предшествование в прошлом: действие завершилось до другого прошлого события.",
+          "exampleEn": "By the time the subsidy took effect, rural enrollment had already risen by 18%.",
+          "exampleZh": "到补贴生效时，农村入学率已经上升了18%。",
+          "exampleRu": "К моменту вступления субсидии в силу охват образованием в сельской местности уже вырос на 18%.",
+          "trapEn": "Essential with 'by the time + Past Simple' and 'hardly... when'."
+        },
+        {
+          "id": "tense-past-perfect-continuous",
+          "nameEn": "Past Perfect Continuous",
+          "formula": "S + had + been + V-ing",
+          "useZh": "持续到过去某节点为止的长期积累原因。",
+          "useRu": "Длительный процесс, продолжавшийся вплоть до определённого момента в прошлом.",
+          "exampleEn": "Emissions had been climbing steadily for decades before the carbon cap was enacted.",
+          "exampleZh": "在碳排放上限颁布前，排放量数十年来一直在稳步攀升。",
+          "exampleRu": "Выбросы неуклонно росли десятилетиями до введения углеродного потолка.",
+          "trapEn": "Highlights duration ('for decades') prior to a past cutoff."
+        },
+        {
+          "id": "tense-future-simple",
+          "nameEn": "Future Simple",
+          "formula": "S + will + V",
+          "useZh": "政策预测、结论推演与未来承诺。",
+          "useRu": "Прогнозы, аналитические выводы и будущие последствия.",
+          "exampleEn": "Demographic aging will place unprecedented strain on municipal pension funds.",
+          "exampleZh": "人口老龄化将给市政养老基金带来前所未有的压力。",
+          "exampleRu": "Старение населения создаст беспрецедентную нагрузку на муниципальные пенсионные фонды.",
+          "trapEn": "Never use 'will' inside 'if/when/unless/as soon as' time/condition clauses."
+        },
+        {
+          "id": "tense-future-continuous",
+          "nameEn": "Future Continuous",
+          "formula": "S + will + be + V-ing",
+          "useZh": "未来某一特定时段正在进行的常态（SET-6口语高分句型）。",
+          "useRu": "Процесс, который будет происходить в определённый момент будущего.",
+          "exampleEn": "By 2035, autonomous shuttles will be operating across most metropolitan corridors.",
+          "exampleZh": "到2035年，自动驾驶接驳车将在大多数都市干线上运行。",
+          "exampleRu": "К 2035 году беспилотные шаттлы будут курсировать по большинству городских магистралей.",
+          "trapEn": "Sounds natural and objective for policy timelines."
+        },
+        {
+          "id": "tense-future-perfect",
+          "nameEn": "Future Perfect",
+          "formula": "S + will + have + V-ed/en",
+          "useZh": "到未来某一截止年份前“将会已经完成”的目标（CET-6作文/翻译高频）。",
+          "useRu": "Действие, которое будет завершено к конкретному сроку в будущем (маркеры by 2030, by then).",
+          "exampleEn": "By 2030, the region will have transitioned half of its grid to renewables.",
+          "exampleZh": "到2030年，该地区将把一半电网转型为可再生能源。",
+          "exampleRu": "К 2030 году регион переведёт половину своей энергосети на возобновляемые источники.",
+          "trapEn": "Marker 'by + future year' almost always calls for 'will have + V-en'."
+        },
+        {
+          "id": "tense-future-perfect-continuous",
+          "nameEn": "Future Perfect Continuous",
+          "formula": "S + will + have + been + V-ing",
+          "useZh": "截至未来某时间点已持续进行的总时长。",
+          "useRu": "Подчёркивает длительность процесса вплоть до указанного момента в будущем.",
+          "exampleEn": "Next June, the longitudinal cohort will have been tracking participants for twenty years.",
+          "exampleZh": "到明年六月，这项纵向队列研究将已追踪受试者整整二十年。",
+          "exampleRu": "В июне следующего года лонгитюдное исследование будет отслеживать участников уже двадцать лет.",
+          "trapEn": "Always pair with a duration ('for twenty years') + future anchor ('Next June')."
+        }
+      ]
+    },
+    {
+      "id": "conditionals-and-inversion",
+      "titleEn": "Conditionals (0, 1st, 2nd, 3rd, Mixed & C1 Inversion)",
+      "titleZh": "条件句全阶体系（零/一/二/三类、混合虚拟与C1倒装）",
+      "titleRu": "Условные предложения всех типов (0, 1, 2, 3, смешанные и инверсия C1)",
+      "summaryZh": "掌握真实条件、非真实虚拟及CET-6写作/翻译提分利器：省略 if 的倒装条件句（Were/Had/Should...）。",
+      "summaryRu": "От реальных условий до академической инверсии без 'if' (Were it not for..., Had they...).",
+      "lessons": [
+        {
+          "id": "cond-zero",
+          "nameEn": "Zero Conditional (Scientific Law)",
+          "formula": "If + Present Simple, Present Simple",
+          "useZh": "科学定律与必然因果。",
+          "useRu": "Научные законы и неизбежные причинно-следственные связи.",
+          "exampleEn": "If central banks raise interest rates sharply, borrowing costs rise accordingly.",
+          "exampleZh": "如果央行大幅加息，借贷成本随之上升。",
+          "exampleRu": "Если центральные банки резко повышают ставки, стоимость заимствований соответственно растёт.",
+          "trapEn": "Do not insert 'will' in either clause for universal mechanisms."
+        },
+        {
+          "id": "cond-first",
+          "nameEn": "First Conditional (Real Policy Projection)",
+          "formula": "If + Present Simple, will/can/may + V",
+          "useZh": "现实极可能发生的政策推演（主将从现）。",
+          "useRu": "Реальные условия в будущем (в условии — Present Simple, без 'will').",
+          "exampleEn": "Unless municipalities invest in transit, congestion will worsen.",
+          "exampleZh": "除非市政部门投资公共交通，否则拥堵将会恶化。",
+          "exampleRu": "Если муниципалитеты не инвестируют в общественный транспорт, пробки усилятся.",
+          "trapEn": "Russian 'Если они не инвестируют' uses future/present; English 'unless + V' never takes 'will' or 'not'."
+        },
+        {
+          "id": "cond-second",
+          "nameEn": "Second Conditional (Counterfactual Present)",
+          "formula": "If + Past Simple (were), would/could/might + V",
+          "useZh": "与现在事实相反的假设或委婉政策建议。",
+          "useRu": "Нереальное условие в настоящем или будущем.",
+          "exampleEn": "If universities prioritized interdisciplinary seminars, students would transfer knowledge more flexibly.",
+          "exampleZh": "如果大学优先开设跨学科研讨课，学生就能更灵活地迁移知识。",
+          "exampleRu": "Если бы университеты отдавали приоритет междисциплинарным семинарам, студенты гибче переносили бы знания.",
+          "trapEn": "Always use 'were' (not 'was') in formal academic writing: 'If it were feasible...'."
+        },
+        {
+          "id": "cond-third",
+          "nameEn": "Third Conditional (Counterfactual Past)",
+          "formula": "If + had + V-en, would/could + have + V-en",
+          "useZh": "对过去既成事实的复盘与反思。",
+          "useRu": "Нереальное условие в прошлом (анализ исторических решений).",
+          "exampleEn": "If the firm had hedged currency exposure earlier, it would have avoided steep losses.",
+          "exampleZh": "如果该公司早些对冲汇率风险，本可避免巨额亏损。",
+          "exampleRu": "Если бы компания раньше захеджировала валютные риски, она бы избежала крупных убытков.",
+          "trapEn": "Never put 'would have' inside the 'if' clause."
+        },
+        {
+          "id": "cond-mixed",
+          "nameEn": "Mixed Conditional (Past Cause → Present Result)",
+          "formula": "If + had + V-en, would + V (now)",
+          "useZh": "过去的选择导致当下的持续状态（C1/C2高分句型）。",
+          "useRu": "Смешанное условие: причина в прошлом → результат в настоящем.",
+          "exampleEn": "If urban planners had preserved those wetlands decades ago, the city would face fewer floods today.",
+          "exampleZh": "如果城市规划者几十年前保留了那些湿地，这座城市如今面临的洪涝就会少得多。",
+          "exampleRu": "Если бы градостроители сохранили эти водно-болотные угодья десятилетия назад, сегодня город сталкивался бы с меньшим числом наводнений.",
+          "trapEn": "Notice 'today/now' in the main clause signals Mixed Conditional."
+        },
+        {
+          "id": "cond-inversion",
+          "nameEn": "C1/C2 Inverted Conditionals (Omit 'if')",
+          "formula": "Were / Had / Should + S + ..., ...",
+          "useZh": "CET-6写作Grade A提分利器：省略 if 并前置 Were/Had/Should。",
+          "useRu": "Инверсия в условных предложениях (высший академический регистр без 'if').",
+          "exampleEn": "Were it not for targeted subsidies, rural clinics would struggle to retain specialists.",
+          "exampleZh": "若非定向补贴，乡村诊所将难以留住专科医生。",
+          "exampleRu": "Если бы не целевые субсидии, сельским клиникам было бы трудно удерживать специалистов.",
+          "trapEn": "Negative inverted form: 'Were it not for...' / 'Had it not been for...' (never 'Weren't it for')."
+        }
+      ]
+    },
+    {
+      "id": "passive-voice-academic",
+      "titleEn": "Passive Voice & Academic Impersonal Constructions",
+      "titleZh": "被动语态全时态与学术客观句式（含不及物动词陷阱）",
+      "titleRu": "Страдательный залог во всех временах и безличные академические конструкции",
+      "summaryZh": "攻克CET-6翻译“无主句/泛指主语”转被动的核心技法，并彻底杜绝 happen/occur/consist of 误用被动。",
+      "summaryRu": "Пассив для объективного научного стиля и запрет на пассив у непереходных глаголов (occur, arise, consist of).",
+      "lessons": [
+        {
+          "id": "passive-impersonal",
+          "nameEn": "Academic Impersonal Passive",
+          "formula": "It is widely contended / acknowledged / empirically demonstrated that...",
+          "useZh": "替代中式“很多人认为/众所周知”，提升客观性。",
+          "useRu": "Замена разговорного 'many people say' на научный безличный оборот.",
+          "exampleEn": "It is widely contended that early bilingualism enhances executive control.",
+          "exampleZh": "学界普遍认为早期双语能力有助于提升执行控制功能。",
+          "exampleRu": "Широко признаётся, что ранний билингвизм усиливает исполнительный контроль.",
+          "trapEn": "Avoid 'There are many people think that...'; use 'It is widely held that...'."
+        },
+        {
+          "id": "passive-progressive-perfect",
+          "nameEn": "Continuous & Perfect Passive",
+          "formula": "is being V-en / has been V-en / must be V-en",
+          "useZh": "精准表达“正在被改革”“已被证实”“亟待解决”。",
+          "useRu": "Точная передача длительного и завершённого пассива в отчётах и эссе.",
+          "exampleEn": "Legacy grids are being retrofitted while regulatory frameworks have been streamlined.",
+          "exampleZh": "老旧电网正在改造中，同时监管框架已得到精简。",
+          "exampleRu": "Устаревшие электросети модернизируются, в то время как нормативная база уже оптимизирована.",
+          "trapEn": "Do not omit 'been' or 'being': 'has implemented' (active) vs 'has been implemented' (passive)."
+        },
+        {
+          "id": "passive-active-only-traps",
+          "nameEn": "Active-Only Intransitive Traps",
+          "formula": "occur / happen / arise / emerge / consist of / belong to (NO PASSIVE)",
+          "useZh": "高频错题雷区：occur, happen, arise, consist of 绝对没有被动语态！",
+          "useRu": "Ловушка: глаголы occur, happen, arise, consist of НИКОГДА не ставятся в пассив.",
+          "exampleEn": "A sharp discrepancy arose between self-reported habits and actual screen time.",
+          "exampleZh": "自我报告习惯与实际屏幕时间之间出现了显著差异。",
+          "exampleRu": "Возникло резкое расхождение между самоотчётами и реальным экранным временем.",
+          "trapEn": "Wrong: 'was occurred / was consisted of' → Correct: 'occurred / consisted of'."
+        }
+      ]
+    },
+    {
+      "id": "zero-prep-and-fixed-prep",
+      "titleEn": "7 Zero-Prep Verbs & 9 C1 Fixed-Prep Predicates",
+      "titleZh": "七大零介词及物动词与九大C1固定介词搭配",
+      "titleRu": "7 глаголов прямого управления и 9 фиксированных предложных связок C1",
+      "summaryZh": "彻底消除中式/俄式多余介词（如 discuss about / emphasize on / marry with），精准掌握六级核心固定搭配。",
+      "summaryRu": "Устранение лишних предлогов из-за интерференции L1 и точное употребление устойчивых академических связок C1.",
+      "lessons": [
+        {
+          "id": "zp-7",
+          "nameEn": "7 Zero-Prep Transitive Verbs (+ marry/enter/serve)",
+          "formula": "emphasize / discuss / address / lack / approach / advocate / affect (+ marry, enter, serve) + Direct Object",
+          "useZh": "直接接宾语，主动语态严禁加 about / on / to / with / for / into。",
+          "useRu": "Прямое дополнение без предлогов about / on / to / with / for / into в активном залоге.",
+          "exampleEn": "Policymakers must address structural inequality and advocate evidence-based reforms.",
+          "exampleZh": "决策者必须解决结构性不平等并倡导基于证据的改革。",
+          "exampleRu": "Политики должны решать проблему структурного неравенства и продвигать реформы, основанные на данных.",
+          "trapEn": "Wrong: address to the issue / discuss about / lack of funding (verb) → Correct: address the issue / discuss / lack funding."
+        },
+        {
+          "id": "fp-9",
+          "nameEn": "9 C1 Fixed-Preposition Predicates",
+          "formula": "attribute A to B | stem from | cater to | resort to | refrain from | grapple with | conform to | deprive A of B | culminate in",
+          "useZh": "六级阅读完形与高分作文必考的精准介词锁链。",
+          "useRu": "Обязательные предложные связки уровня C1 для эссе и академического чтения.",
+          "exampleEn": "Researchers attribute the productivity rebound to investments that culminated in cleaner logistics.",
+          "exampleZh": "研究人员将生产率反弹归因于最终促成更清洁物流的投资。",
+          "exampleRu": "Исследователи связывают рост производительности с инвестициями, которые привели к более экологичной логистике.",
+          "trapEn": "Never swap prepositions: 'stem from' (not 'stem of'), 'deprive A of B' (not 'from'), 'culminate in' (not 'with')."
+        }
+      ]
+    },
+    {
+      "id": "subjunctive-and-concession",
+      "titleEn": "Subjunctive Mood & Academic Concession",
+      "titleZh": "虚拟语气（建议/命令类）与高级让步状语从句",
+      "titleRu": "Сослагательное наклонение и академические уступительные конструкции",
+      "summaryZh": "掌握 insist/recommend/vital that + (should) V 原形，以及 albeit / notwithstanding / much as 让步结构。",
+      "summaryRu": "Конструкции mandative subjunctive и уступительные обороты albeit / notwithstanding / much as для оценки Grade A.",
+      "lessons": [
+        {
+          "id": "subj-mandative",
+          "nameEn": "Mandative Subjunctive",
+          "formula": "insist / propose / demand / it is imperative that + S + (should) + V-bare",
+          "useZh": "无论主语是单数还是过去时，从句动词一律用原形（或 be + V-en）。",
+          "useRu": "После глаголов требования и прилагательных важности глагол всегда в базовой форме (без -s).",
+          "exampleEn": "The ethics board insisted that every dataset be anonymized prior to publication.",
+          "exampleZh": "伦理委员会坚持要求每份数据集在发表前必须匿名化处理。",
+          "exampleRu": "Комитет по этике настоял на том, чтобы каждый набор данных был анонимизирован до публикации.",
+          "trapEn": "Wrong: insisted that the data was anonymized → Correct: insisted that the data be anonymized."
+        },
+        {
+          "id": "conc-c1",
+          "nameEn": "C1 Concession (Albeit / Notwithstanding / Inverted 'As')",
+          "formula": "Adj/Adv + as/though + S + V | albeit + Adj/Phrase",
+          "useZh": "避免通篇只会用 but / although，展示辩证思维。",
+          "useRu": "Элегантная уступка без повторения 'although / but'.",
+          "exampleEn": "Flawed as the early prototype was, it yielded valuable insights, albeit at a steep cost.",
+          "exampleZh": "尽管早期原型存在缺陷，它仍带来了宝贵洞见，尽管代价高昂。",
+          "exampleRu": "Каким бы несовершенным ни был ранний прототип, он дал ценные выводы, хотя и дорогой ценой.",
+          "trapEn": "Do not put 'but' after 'Although / Flawed as...'."
+        }
+      ]
+    }
+  ],
+  "creativeExercises": [
+    {
+      "id": "ce-tense-1",
+      "type": "sentence_surgery",
+      "promptZh": "修正中式/俄式时态与被动语态双重错误：",
+      "promptRu": "Исправьте двойную ошибку во времени и залоге:",
+      "brokenSentence": "In recent years, a growing consensus was emerged that digital detox is helping adolescents.",
+      "correctedSentence": "In recent years, a growing consensus has emerged that digital detox helps adolescents.",
+      "explanationZh": "1) 'In recent years' 锚定到现在完成时 (has emerged)；2) 'emerge' 是不及物动词，禁止用被动 (was emerged)；3) 客观普遍规律用一般现在时 (helps)。",
+      "explanationRu": "1) Маркер 'In recent years' требует Present Perfect (has emerged); 2) 'emerge' не имеет пассива; 3) научная закономерность передаётся Present Simple (helps)."
+    },
+    {
+      "id": "ce-cond-1",
+      "type": "register_upgrade",
+      "promptZh": "将B1口语条件句升级为CET-6作文Grade A倒装条件句：",
+      "promptRu": "Повысьте регистр условного предложения с B1 до уровня Grade A (инверсия C1):",
+      "baseSentence": "If the government had not built high-speed rail, regional trade would be much slower now.",
+      "upgradedSentence": "Had the government not invested in high-speed rail, regional trade would remain considerably sluggish today.",
+      "explanationZh": "省略 'if' 并前置 'Had' 构成过去虚拟倒装，主句保留 'would + V (today)' 构成混合虚拟，词汇升级为 'invested / considerably sluggish'。",
+      "explanationRu": "Опущение 'if' с выносом 'Had' + смешанное условие (причина в прошлом → результат 'today')."
+    },
+    {
+      "id": "ce-zero-prep-1",
+      "type": "trap_hunter",
+      "promptZh": "找出并删除多余介词（7大零介词动词训练）：",
+      "promptRu": "Найдите и удалите лишний предлог (глаголы прямого управления):",
+      "brokenSentence": "Our committee must address to the housing shortage and emphasize on sustainable transit.",
+      "correctedSentence": "Our committee must address the housing shortage and emphasize sustainable transit.",
+      "explanationZh": "address（解决）与 emphasize（强调）均为及物零介词动词，直接接宾语，不加 to / on。",
+      "explanationRu": "Глаголы address и emphasize — прямопереходные и не требуют предлогов to / on."
+    },
+    {
+      "id": "ce-passive-1",
+      "type": "active_to_impersonal_passive",
+      "promptZh": "将中式“很多人认为”改写为学术无人称被动句：",
+      "promptRu": "Преобразуйте разговорный оборот в научный безличный пассив:",
+      "brokenSentence": "Many people think that sleep deprivation is bad for memory.",
+      "correctedSentence": "It is widely contended that chronic sleep deprivation impairs memory consolidation.",
+      "explanationZh": "用 'It is widely contended that...' 替代 'Many people think'，并用 'impairs memory consolidation' 替代 'is bad for'。",
+      "explanationRu": "'It is widely contended that...' задаёт академический тон, а 'impairs consolidation' заменяет базовое 'is bad for'."
+    },
+    {
+      "id": "ce-fixed-prep-1",
+      "type": "trap_hunter",
+      "promptZh": "修复C1固定介词搭配错误：",
+      "promptRu": "Исправьте ошибку в фиксированном предлоге C1:",
+      "brokenSentence": "The crisis stemmed of years of neglect and deprived residents from clean water.",
+      "correctedSentence": "The crisis stemmed from years of neglect and deprived residents of clean water.",
+      "explanationZh": "固定搭配为 stem from（源于）与 deprive A of B（剥夺A的B）。",
+      "explanationRu": "Устойчивые связки: stem from (проистекать из) и deprive A of B (лишать A чего-либо)."
+    },
+    {
+      "id": "ce-top10-trap-1",
+      "type": "sentence_surgery",
+      "promptZh": "一键清除两大高频Chinglish/Ruslish语法雷区：",
+      "promptRu": "Устраните две частые интерференционные ошибки:",
+      "brokenSentence": "Despite of the high cost, there have many students who very like this course.",
+      "correctedSentence": "Despite the high cost, there are many students who genuinely enjoy this course.",
+      "explanationZh": "1) despite 不加 of（in spite of 才加 of）；2) 存在句用 there are，禁止 there have；3) very 不直接修饰动词 like。",
+      "explanationRu": "1) despite без 'of'; 2) конструкция существования 'there are', а не 'there have'; 3) 'very' не усиливает глагол 'like'."
+    },
+    {
+      "id": "ce-subj-1",
+      "type": "trap_hunter",
+      "promptZh": "修复命令/建议类虚拟语气动词形式错误：",
+      "promptRu": "Исправьте ошибку в mandative subjunctive:",
+      "brokenSentence": "The institutional review board insisted that every participant signs a revised consent form.",
+      "correctedSentence": "The institutional review board insisted that every participant sign a revised consent form.",
+      "explanationZh": "insist/propose/demand that 从句须用动词原形 (should) sign，不加第三人称单数 -s。",
+      "explanationRu": "После 'insisted that' глагол всегда в базовой форме (sign без -s)."
+    },
+    {
+      "id": "ce-paraphrase-1",
+      "type": "paraphrase_forge",
+      "promptZh": "CET-6 听力/阅读核心同义替换训练：将口语化表述转为学术选项：",
+      "promptRu": "Тренировка перефразирования CET-6 (разговорная речь → академический вариант):",
+      "baseSentence": "Leaving your phone on the desk keeps part of your brain stuck on texts even when you don't touch it.",
+      "upgradedSentence": "The mere physical presence of a smartphone imposes residual cognitive load on working memory.",
+      "explanationZh": "把 'keeps part of your brain stuck' 精准转换为心理学高频词 'imposes residual cognitive load on working memory'。",
+      "explanationRu": "Переход от бытового описания к научному термину 'residual cognitive load on working memory'."
+    }
+  ]
+}

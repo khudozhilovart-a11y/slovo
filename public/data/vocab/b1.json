@@ -1,0 +1,1469 @@
+[
+  {
+    "id": "psy-attachment",
+    "headword": "attachment",
+    "ipa": "/əˈtætʃmənt/",
+    "pos": "n.",
+    "level": "B1",
+    "domain": "psychology",
+    "subdomain": "Developmental Psychology",
+    "meaningZh": "依恋关系（婴儿与主要照料者之间形成的情感联结模式）",
+    "meaningRu": "привязанность (устойчивая эмоциональная связь ребёнка со значимым взрослым)",
+    "registerVariants": {
+      "B1": "emotional bond",
+      "B2": "secure attachment",
+      "C1": "attachment security in early infancy",
+      "C2": "anxious-ambivalent attachment architecture"
+    },
+    "examples": [
+      {
+        "en": "Responsive caregiving in early infancy fosters secure attachment and stronger stress regulation later.",
+        "zh": "婴儿早期富有回应性的照料能够培育安全型依恋，并增强日后的压力调节能力。",
+        "ru": "Отзывчивая забота в раннем детстве формирует надёжную привязанность и устойчивую регуляцию стресса.",
+        "contextTag": "Developmental Psychology"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "secure attachment",
+        "zh": "安全型依恋",
+        "ru": "надёжная привязанность"
+      },
+      {
+        "phrase": "attachment theory",
+        "zh": "依恋理论",
+        "ru": "теория привязанности"
+      }
+    ],
+    "wordFamily": {
+      "verb": "attach",
+      "noun": "attachment",
+      "adj": "attached"
+    },
+    "audioPath": "/audio/psychology__attachment.mp3"
+  },
+  {
+    "id": "psychology::empathy",
+    "headword": "empathy",
+    "ipa": "/ˈempəθi/",
+    "pos": "n.",
+    "level": "B1",
+    "domain": "psychology",
+    "subdomain": "Psychology Major · Batch 1",
+    "meaningZh": "共情、同理心；CET-6 阅读与社会心理学常考，注意区分 sympathy（同情）",
+    "meaningRu": "эмпатия, сопереживание; в психологии отличайте от sympathy (жалость/сочувствие)",
+    "registerVariants": {
+      "B1": "understand how another person feels",
+      "B2": "show genuine empathy for struggling peers",
+      "C1": "cultivate cognitive and affective empathy across clinical contexts",
+      "C2": "operationalize empathic accuracy within dyadic interpersonal paradigms"
+    },
+    "examples": [
+      {
+        "en": "Empirical researchers frequently cultivate cognitive and affective empathy across clinical contexts.",
+        "zh": "empathy（共情、同理心；CET-6 阅读与社会心理学常考，注意区分 sympathy（同情））的学术语境示例。",
+        "ru": "Академический контекст употребления «empathy» (эмпатия, сопереживание; в психологии отличайте от sympathy (жалость/сочувствие)).",
+        "contextTag": "PSYCHOLOGY · B1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "cognitive empathy",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "empathy gap",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "have empathy to someone",
+        "correctForm": "have empathy for / with someone",
+        "explanationZh": "empathy 后接介词 for 或 with，不接 to。",
+        "explanationRu": "empathy 后接介词 for 或 with，不接 to。"
+      },
+      {
+        "language": "ruslish",
+        "wrongForm": "feel empathy towards to the patient",
+        "correctForm": "feel empathy toward / for the patient",
+        "explanationZh": "После toward не ставится предлог to; используйте empathy for/toward.",
+        "explanationRu": "После toward не ставится предлог to; используйте empathy for/toward."
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/psychology__empathy.mp3"
+  },
+  {
+    "id": "psychology::instinct",
+    "headword": "instinct",
+    "ipa": "/ˈɪnstɪŋkt/",
+    "pos": "n.",
+    "level": "B1",
+    "domain": "psychology",
+    "subdomain": "Psychology Major · Batch 1",
+    "meaningZh": "本能、直觉反应；常用于进化心理学与行为动机对比（本能 vs. 习得行为）",
+    "meaningRu": "инстинкт, врождённое побуждение; противопоставляется усвоенному поведению",
+    "registerVariants": {
+      "B1": "a natural reaction without thinking",
+      "B2": "rely on survival instinct under pressure",
+      "C1": "distinguish innate instinct from socially conditioned impulses",
+      "C2": "interrogate evolutionary instinct models against neural plasticity evidence"
+    },
+    "examples": [
+      {
+        "en": "Empirical researchers frequently distinguish innate instinct from socially conditioned impulses.",
+        "zh": "instinct（本能、直觉反应；常用于进化心理学与行为动机对比（本能 vs. 习得行为））的学术语境示例。",
+        "ru": "Академический контекст употребления «instinct» (инстинкт, врождённое побуждение; противопоставляется усвоенному поведению).",
+        "contextTag": "PSYCHOLOGY · B1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "survival instinct",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "act on instinct",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "by my instinct",
+        "correctForm": "by instinct / on instinct",
+        "explanationZh": "固定搭配为 by instinct 或 act on instinct，不加物主代词 my。",
+        "explanationRu": "固定搭配为 by instinct 或 act on instinct，不加物主代词 my。"
+      },
+      {
+        "language": "ruslish",
+        "wrongForm": "act from instinct",
+        "correctForm": "act on instinct",
+        "explanationZh": "В английском устойчивый предлог — on instinct, а не from instinct.",
+        "explanationRu": "В английском устойчивый предлог — on instinct, а не from instinct."
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/psychology__instinct.mp3"
+  },
+  {
+    "id": "psychology::anxiety",
+    "headword": "anxiety",
+    "ipa": "/æŋˈzaɪəti/",
+    "pos": "n.",
+    "level": "B1",
+    "domain": "psychology",
+    "subdomain": "Psychology Major · Batch 1",
+    "meaningZh": "焦虑、焦虑症；CET-6 心理健康话题最高频词，常用不可数名词",
+    "meaningRu": "тревога, тревожность; в клиническом контексте различают ситуативную и личностную",
+    "registerVariants": {
+      "B1": "strong worry before an exam",
+      "B2": "experience acute performance anxiety",
+      "C1": "differentiate trait anxiety from transient state anxiety",
+      "C2": "characterize anticipatory anxiety via hyperactive threat-appraisal circuits"
+    },
+    "examples": [
+      {
+        "en": "Empirical researchers frequently differentiate trait anxiety from transient state anxiety.",
+        "zh": "anxiety（焦虑、焦虑症；CET-6 心理健康话题最高频词，常用不可数名词）的学术语境示例。",
+        "ru": "Академический контекст употребления «anxiety» (тревога, тревожность; в клиническом контексте различают ситуативную и личностную).",
+        "contextTag": "PSYCHOLOGY · B1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "generalized anxiety disorder",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "alleviate anxiety",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "have many anxieties about exams",
+        "correctForm": "experience intense anxiety about exams",
+        "explanationZh": "泛指焦虑情绪时不可数，避免复数 many anxieties。",
+        "explanationRu": "泛指焦虑情绪时不可数，避免复数 many anxieties。"
+      },
+      {
+        "language": "ruslish",
+        "wrongForm": "suffer from big anxiety",
+        "correctForm": "suffer from severe / acute anxiety",
+        "explanationZh": "С anxiety сочетаются severe/acute/high, а не калька big.",
+        "explanationRu": "С anxiety сочетаются severe/acute/high, а не калька big."
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/psychology__anxiety.mp3"
+  },
+  {
+    "id": "psychology::motivate",
+    "headword": "motivate",
+    "ipa": "/ˈməʊtɪveɪt/",
+    "pos": "v.",
+    "level": "B1",
+    "domain": "psychology",
+    "subdomain": "Psychology Major · Batch 1",
+    "meaningZh": "激励、驱使；及物零介词动词，常见结构 motivate sb. to do sth.",
+    "meaningRu": "мотивировать, побуждать; переходный глагол без предлога перед объектом",
+    "registerVariants": {
+      "B1": "help students want to study",
+      "B2": "motivate learners to sustain weekly practice",
+      "C1": "motivate autonomous engagement through meaningful feedback loops",
+      "C2": "elicit self-determined behavioral persistence across longitudinal interventions"
+    },
+    "examples": [
+      {
+        "en": "Empirical researchers frequently motivate autonomous engagement through meaningful feedback loops.",
+        "zh": "motivate（激励、驱使；及物零介词动词，常见结构 motivate sb. to do sth.）的学术语境示例。",
+        "ru": "Академический контекст употребления «motivate» (мотивировать, побуждать; переходный глагол без предлога перед объектом).",
+        "contextTag": "PSYCHOLOGY · B1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "motivate learners to persist",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "intrinsically motivated",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "motivate to students for studying",
+        "correctForm": "motivate students to study",
+        "explanationZh": "motivate 为零介词及物动词，直接接宾语加不定式 to do。",
+        "explanationRu": "motivate 为零介词及物动词，直接接宾语加不定式 to do。"
+      },
+      {
+        "language": "ruslish",
+        "wrongForm": "motivate students on higher results",
+        "correctForm": "motivate students to achieve higher results",
+        "explanationZh": "Калька «мотивировать на» неверна; используйте motivate + объект + to + инфинитив.",
+        "explanationRu": "Калька «мотивировать на» неверна; используйте motivate + объект + to + инфинитив."
+      }
+    ],
+    "zeroPrepFlag": true,
+    "audioPath": "/audio/psychology__motivate.mp3"
+  },
+  {
+    "id": "psychology::adolescence",
+    "headword": "adolescence",
+    "ipa": "/ˌædəˈlesns/",
+    "pos": "n.",
+    "level": "B1",
+    "domain": "psychology",
+    "subdomain": "Psychology Major · Batch 1",
+    "meaningZh": "青春期、青少年时期；发展心理学核心术语，注意区分名词 adolescent（青少年）",
+    "meaningRu": "подростковый возраст, отрочество; абстрактное существительное (не путать с adolescent)",
+    "registerVariants": {
+      "B1": "the teenage years",
+      "B2": "undergo rapid identity formation during adolescence",
+      "C1": "examine prefrontal maturation across early and late adolescence",
+      "C2": "chart neurodevelopmental vulnerability windows throughout transitional adolescence"
+    },
+    "examples": [
+      {
+        "en": "Empirical researchers frequently examine prefrontal maturation across early and late adolescence.",
+        "zh": "adolescence（青春期、青少年时期；发展心理学核心术语，注意区分名词 adolescent（青少年））的学术语境示例。",
+        "ru": "Академический контекст употребления «adolescence» (подростковый возраст, отрочество; абстрактное существительное (не путать с adolescent)).",
+        "contextTag": "PSYCHOLOGY · B1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "during early adolescence",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "onset in adolescence",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "many adolescences use social media",
+        "correctForm": "many adolescents use social media",
+        "explanationZh": "adolescence 指“青春期”阶段，指“青少年”人时必须用 adolescent(s)。",
+        "explanationRu": "adolescence 指“青春期”阶段，指“青少年”人时必须用 adolescent(s)。"
+      },
+      {
+        "language": "ruslish",
+        "wrongForm": "in the adolescence period of life",
+        "correctForm": "during adolescence",
+        "explanationZh": "Слово adolescence уже означает период, повтор period избыточен.",
+        "explanationRu": "Слово adolescence уже означает период, повтор period избыточен."
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/psychology__adolescence.mp3"
+  },
+  {
+    "id": "psychology::trauma",
+    "headword": "trauma",
+    "ipa": "/ˈtrɔːmə/",
+    "pos": "n.",
+    "level": "B1",
+    "domain": "psychology",
+    "subdomain": "Psychology Major · Batch 1",
+    "meaningZh": "心理创伤、外伤；临床心理学高频词，常与 cope with / recover from 搭配",
+    "meaningRu": "психическая травма; в клинической психологии сочетается с childhood / psychological",
+    "registerVariants": {
+      "B1": "a deeply upsetting life event",
+      "B2": "recover from unresolved childhood trauma",
+      "C1": "assess post-traumatic symptomatology following interpersonal trauma",
+      "C2": "trace transgenerational transmission of cumulative developmental trauma"
+    },
+    "examples": [
+      {
+        "en": "Empirical researchers frequently assess post-traumatic symptomatology following interpersonal trauma.",
+        "zh": "trauma（心理创伤、外伤；临床心理学高频词，常与 cope with / recover from 搭配）的学术语境示例。",
+        "ru": "Академический контекст употребления «trauma» (психическая травма; в клинической психологии сочетается с childhood / psychological).",
+        "contextTag": "PSYCHOLOGY · B1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "childhood trauma",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "trauma-informed care",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "receive a heavy psychological trauma",
+        "correctForm": "suffer / experience severe psychological trauma",
+        "explanationZh": "英语中不说 receive trauma，常用 suffer / experience / endure severe trauma。",
+        "explanationRu": "英语中不说 receive trauma，常用 suffer / experience / endure severe trauma。"
+      },
+      {
+        "language": "ruslish",
+        "wrongForm": "get a mental trauma",
+        "correctForm": "suffer psychological trauma",
+        "explanationZh": "Калька «получить травму» (get a trauma) неестественна; верно suffer/experience trauma.",
+        "explanationRu": "Калька «получить травму» (get a trauma) неестественна; верно suffer/experience trauma."
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/psychology__trauma.mp3"
+  },
+  {
+    "id": "psychology::addiction",
+    "headword": "addiction",
+    "ipa": "/əˈdɪkʃn/",
+    "pos": "n.",
+    "level": "B1",
+    "domain": "psychology",
+    "subdomain": "Psychology Major · Batch 1",
+    "meaningZh": "成瘾、上瘾；CET-6 数字成瘾与神经奖赏机制高频词，后接固定介词 to",
+    "meaningRu": "зависимость, аддикция; требует строгого предлога to (addiction to)",
+    "registerVariants": {
+      "B1": "not being able to stop a habit",
+      "B2": "tackle behavioral addiction to short-form video",
+      "C1": "investigate dopaminergic reward circuitry underlying substance addiction",
+      "C2": "reconceptualize compulsive digital engagement within nosological addiction frameworks"
+    },
+    "examples": [
+      {
+        "en": "Empirical researchers frequently investigate dopaminergic reward circuitry underlying substance addiction.",
+        "zh": "addiction（成瘾、上瘾；CET-6 数字成瘾与神经奖赏机制高频词，后接固定介词 to）的学术语境示例。",
+        "ru": "Академический контекст употребления «addiction» (зависимость, аддикция; требует строгого предлога to (addiction to)).",
+        "contextTag": "PSYCHOLOGY · B1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "behavioral addiction",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "overcome an addiction to",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "addiction of smartphones",
+        "correctForm": "addiction to smartphones",
+        "explanationZh": "addiction 后固定接介词 to，不可误用 of 或 for。",
+        "explanationRu": "addiction 后固定接介词 to，不可误用 of 或 for。"
+      },
+      {
+        "language": "ruslish",
+        "wrongForm": "addiction from social media",
+        "correctForm": "addiction to social media",
+        "explanationZh": "Калька «зависимость от» (from) ошибочна; всегда используйте addiction to.",
+        "explanationRu": "Калька «зависимость от» (from) ошибочна; всегда используйте addiction to."
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/psychology__addiction.mp3"
+  },
+  {
+    "id": "psychology::phobia",
+    "headword": "phobia",
+    "ipa": "/ˈfəʊbiə/",
+    "pos": "n.",
+    "level": "B1",
+    "domain": "psychology",
+    "subdomain": "Psychology Major · Batch 1",
+    "meaningZh": "恐惧症、非理性强烈恐惧；临床异常心理学基础词，固定搭配 phobia of",
+    "meaningRu": "фобия, иррациональный навязчивый страх; сочетается с предлогом of",
+    "registerVariants": {
+      "B1": "an extreme fear of something specific",
+      "B2": "treat social phobia with structured exposure",
+      "C1": "differentiate specific phobia from generalized anticipatory distress",
+      "C2": "extinguish conditioned fear responses in refractory clinical phobias"
+    },
+    "examples": [
+      {
+        "en": "Empirical researchers frequently differentiate specific phobia from generalized anticipatory distress.",
+        "zh": "phobia（恐惧症、非理性强烈恐惧；临床异常心理学基础词，固定搭配 phobia of）的学术语境示例。",
+        "ru": "Академический контекст употребления «phobia» (фобия, иррациональный навязчивый страх; сочетается с предлогом of).",
+        "contextTag": "PSYCHOLOGY · B1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "specific phobia",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "develop a phobia of",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "have a phobia to heights",
+        "correctForm": "have a phobia of heights",
+        "explanationZh": "phobia 后固定搭配介词 of，不用 to 或 for。",
+        "explanationRu": "phobia 后固定搭配介词 of，不用 to 或 for。"
+      },
+      {
+        "language": "ruslish",
+        "wrongForm": "phobia before public speaking",
+        "correctForm": "phobia of public speaking",
+        "explanationZh": "Русская калька «страх перед» (before) неверна; правильно phobia of.",
+        "explanationRu": "Русская калька «страх перед» (before) неверна; правильно phobia of."
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/psychology__phobia.mp3"
+  },
+  {
+    "id": "psychology::personality",
+    "headword": "personality",
+    "ipa": "/ˌpɜːsəˈnæləti/",
+    "pos": "n.",
+    "level": "B1",
+    "domain": "psychology",
+    "subdomain": "Psychology Major · Batch 1",
+    "meaningZh": "人格、性格特质；人格心理学核心词，常考大五人格（Big Five personality traits）",
+    "meaningRu": "личность, склад характера; ключевой термин дифференциальной психологии",
+    "registerVariants": {
+      "B1": "what someone is usually like",
+      "B2": "measure stable personality traits across adulthood",
+      "C1": "evaluate five-factor personality dimensions as predictors of well-being",
+      "C2": "disentangle heritable personality architecture from situational behavioral variance"
+    },
+    "examples": [
+      {
+        "en": "Empirical researchers frequently evaluate five-factor personality dimensions as predictors of well-being.",
+        "zh": "personality（人格、性格特质；人格心理学核心词，常考大五人格（Big Five personality traits））的学术语境示例。",
+        "ru": "Академический контекст употребления «personality» (личность, склад характера; ключевой термин дифференциальной психологии).",
+        "contextTag": "PSYCHOLOGY · B1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "personality trait",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "personality assessment",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "a very good personality person",
+        "correctForm": "a person with an agreeable personality",
+        "explanationZh": "不可将 personality 直接堆叠作前置定语修饰 person。",
+        "explanationRu": "不可将 personality 直接堆叠作前置定语修饰 person。"
+      },
+      {
+        "language": "ruslish",
+        "wrongForm": "strong personality character",
+        "correctForm": "distinctive personality / strong character",
+        "explanationZh": "Избегайте плеоназма personality character; в психологии используйте personality traits.",
+        "explanationRu": "Избегайте плеоназма personality character; в психологии используйте personality traits."
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/psychology__personality.mp3"
+  },
+  {
+    "id": "psychology::therapy",
+    "headword": "therapy",
+    "ipa": "/ˈθerəpi/",
+    "pos": "n.",
+    "level": "B1",
+    "domain": "psychology",
+    "subdomain": "Psychology Major · Batch 1",
+    "meaningZh": "心理治疗、疗法；临床与咨询心理学核心词，注意动词搭配 undergo / attend therapy",
+    "meaningRu": "психотерапия, терапия; сочетается с глаголами undergo / attend / receive",
+    "registerVariants": {
+      "B1": "talking to a trained counselor for help",
+      "B2": "attend weekly cognitive behavioral therapy",
+      "C1": "compare efficacy rates across evidence-based psychotherapy modalities",
+      "C2": "evaluate therapeutic alliance as a pan-theoretical mediator of clinical remission"
+    },
+    "examples": [
+      {
+        "en": "Empirical researchers frequently compare efficacy rates across evidence-based psychotherapy modalities.",
+        "zh": "therapy（心理治疗、疗法；临床与咨询心理学核心词，注意动词搭配 undergo / attend therapy）的学术语境示例。",
+        "ru": "Академический контекст употребления «therapy» (психотерапия, терапия; сочетается с глаголами undergo / attend / receive).",
+        "contextTag": "PSYCHOLOGY · B1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "cognitive behavioral therapy",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "undergo therapy",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "do therapy with a doctor",
+        "correctForm": "undergo / attend therapy with a clinician",
+        "explanationZh": "病人接受治疗用 undergo / attend / receive therapy，不用 do therapy。",
+        "explanationRu": "病人接受治疗用 undergo / attend / receive therapy，不用 do therapy。"
+      },
+      {
+        "language": "ruslish",
+        "wrongForm": "make a therapy for depression",
+        "correctForm": "receive therapy for depression",
+        "explanationZh": "Не переводите буквально «делать терапию» (make therapy); верно undergo/receive therapy.",
+        "explanationRu": "Не переводите буквально «делать терапию» (make therapy); верно undergo/receive therapy."
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/psychology__therapy.mp3"
+  },
+  {
+    "id": "psychology::subconscious",
+    "headword": "subconscious",
+    "ipa": "/ˌsʌbˈkɒnʃəs/",
+    "pos": "adj.",
+    "level": "B1",
+    "domain": "psychology",
+    "subdomain": "Psychology Major · Batch 1",
+    "meaningZh": "潜意识的、下意识的；认知与精神分析常考词，学术文献中也常与 unconscious 区分",
+    "meaningRu": "подсознательный; в академической когнитивистике часто уточняется как implicit/unconscious",
+    "registerVariants": {
+      "B1": "happening without realizing it",
+      "B2": "influence decisions through subconscious cues",
+      "C1": "detect subconscious affective processing beneath explicit awareness",
+      "C2": "isolate pre-attentive subconscious appraisal from deliberative executive override"
+    },
+    "examples": [
+      {
+        "en": "Empirical researchers frequently detect subconscious affective processing beneath explicit awareness.",
+        "zh": "subconscious（潜意识的、下意识的；认知与精神分析常考词，学术文献中也常与 unconscious 区分）的学术语境示例。",
+        "ru": "Академический контекст употребления «subconscious» (подсознательный; в академической когнитивистике часто уточняется как implicit/unconscious).",
+        "contextTag": "PSYCHOLOGY · B1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "subconscious bias",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "subconscious association",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "in my subconscious mind thinks so",
+        "correctForm": "subconsciously, I tend to assume so",
+        "explanationZh": "避免把 in + 名词短语直接当主语，应改为副词或完整主谓结构。",
+        "explanationRu": "避免把 in + 名词短语直接当主语，应改为副词或完整主谓结构。"
+      },
+      {
+        "language": "ruslish",
+        "wrongForm": "on a subconscious level of brain",
+        "correctForm": "at a subconscious level",
+        "explanationZh": "Устойчивый предлог — at a subconscious level (или on a subconscious level без of brain).",
+        "explanationRu": "Устойчивый предлог — at a subconscious level (или on a subconscious level без of brain)."
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/psychology__subconscious.mp3"
+  },
+  {
+    "id": "psychology::cue",
+    "headword": "cue",
+    "ipa": "/kjuː/",
+    "pos": "n.",
+    "level": "B1",
+    "domain": "psychology",
+    "subdomain": "Psychology Major · Batch 1",
+    "meaningZh": "线索、提示信号；记忆提取与行为习惯心理学高频词（retrieval cue / social cue）",
+    "meaningRu": "сигнал, подсказка, ключевой стимул (в памяти и социальной перцепции)",
+    "registerVariants": {
+      "B1": "a small hint that reminds you",
+      "B2": "rely on contextual cues during recall",
+      "C1": "encode environmental retrieval cues to facilitate episodic access",
+      "C2": "integrate multimodal perceptual cues under Bayesian uncertainty constraints"
+    },
+    "examples": [
+      {
+        "en": "Empirical researchers frequently encode environmental retrieval cues to facilitate episodic access.",
+        "zh": "cue（线索、提示信号；记忆提取与行为习惯心理学高频词（retrieval cue / social cue））的学术语境示例。",
+        "ru": "Академический контекст употребления «cue» (сигнал, подсказка, ключевой стимул (в памяти и социальной перцепции)).",
+        "contextTag": "PSYCHOLOGY · B1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "retrieval cue",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "nonverbal social cues",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "give a cue word to remember",
+        "correctForm": "provide a retrieval cue",
+        "explanationZh": "心理学专业表达为 retrieval cue / contextual cue，而非直译 cue word。",
+        "explanationRu": "心理学专业表达为 retrieval cue / contextual cue，而非直译 cue word。"
+      },
+      {
+        "language": "ruslish",
+        "wrongForm": "catch the social cue of people",
+        "correctForm": "pick up on social cues",
+        "explanationZh": "Идиоматичный глагол — pick up on / read social cues, а не catch.",
+        "explanationRu": "Идиоматичный глагол — pick up on / read social cues, а не catch."
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/psychology__cue.mp3"
+  },
+  {
+    "id": "psychology::self-esteem",
+    "headword": "self-esteem",
+    "ipa": "/ˌself ɪˈstiːm/",
+    "pos": "n.",
+    "level": "B1",
+    "domain": "psychology",
+    "subdomain": "Psychology Major · Batch 1",
+    "meaningZh": "自尊、自我价值感；发展与社会心理学高频词，不可数，搭配 boost / erode",
+    "meaningRu": "самооценка, самоуважение; неисчисляемое существительное (high/low self-esteem)",
+    "registerVariants": {
+      "B1": "how good you feel about yourself",
+      "B2": "protect adolescent self-esteem from social comparison",
+      "C1": "distinguish contingent self-esteem from unconditional self-worth",
+      "C2": "differentiate fragile implicit self-esteem from inflated explicit self-regard"
+    },
+    "examples": [
+      {
+        "en": "Empirical researchers frequently distinguish contingent self-esteem from unconditional self-worth.",
+        "zh": "self-esteem（自尊、自我价值感；发展与社会心理学高频词，不可数，搭配 boost / erode）的学术语境示例。",
+        "ru": "Академический контекст употребления «self-esteem» (самооценка, самоуважение; неисчисляемое существительное (high/low self-esteem)).",
+        "contextTag": "PSYCHOLOGY · B1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "boost self-esteem",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "contingent self-esteem",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "have a high self-esteem heart",
+        "correctForm": "have high self-esteem",
+        "explanationZh": "self-esteem 不可数，不加不定冠词 a，也无需赘加 heart。",
+        "explanationRu": "self-esteem 不可数，不加不定冠词 a，也无需赘加 heart。"
+      },
+      {
+        "language": "ruslish",
+        "wrongForm": "big self-esteem",
+        "correctForm": "high self-esteem",
+        "explanationZh": "В английском самооценка бывает high/low или inflated, но не big.",
+        "explanationRu": "В английском самооценка бывает high/low или inflated, но не big."
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/psychology__self-esteem.mp3"
+  },
+  {
+    "id": "psychology::counseling",
+    "headword": "counseling",
+    "ipa": "/ˈkaʊnsəlɪŋ/",
+    "pos": "n.",
+    "level": "B1",
+    "domain": "psychology",
+    "subdomain": "Psychology Major · Batch 1",
+    "meaningZh": "心理咨询、专业辅导；高校心理服务与 CET-6 校园话题高频词（不可数）",
+    "meaningRu": "психологическое консультирование; неисчисляемое существительное (BrE: counselling)",
+    "registerVariants": {
+      "B1": "professional advice for personal stress",
+      "B2": "seek campus counseling during exam periods",
+      "C1": "expand accessible preventive counseling across university cohorts",
+      "C2": "integrate stepped-care counseling protocols into institutional mental-health triage"
+    },
+    "examples": [
+      {
+        "en": "Empirical researchers frequently expand accessible preventive counseling across university cohorts.",
+        "zh": "counseling（心理咨询、专业辅导；高校心理服务与 CET-6 校园话题高频词（不可数））的学术语境示例。",
+        "ru": "Академический контекст употребления «counseling» (психологическое консультирование; неисчисляемое существительное (BrE: counselling)).",
+        "contextTag": "PSYCHOLOGY · B1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "psychological counseling",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "seek professional counseling",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "take a counseling from teacher",
+        "correctForm": "seek counseling from a professional",
+        "explanationZh": "counseling 为不可数名词，不可加 a，常与 seek / receive 搭配。",
+        "explanationRu": "counseling 为不可数名词，不可加 a，常与 seek / receive 搭配。"
+      },
+      {
+        "language": "ruslish",
+        "wrongForm": "go on counseling",
+        "correctForm": "attend / go to counseling",
+        "explanationZh": "Не используйте go on counseling; правильно attend/seek/go to counseling.",
+        "explanationRu": "Не используйте go on counseling; правильно attend/seek/go to counseling."
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/psychology__counseling.mp3"
+  },
+  {
+    "id": "psychology::cope",
+    "headword": "cope",
+    "ipa": "/kəʊp/",
+    "pos": "v.",
+    "level": "B1",
+    "domain": "psychology",
+    "subdomain": "Psychology Major · Batch 1",
+    "meaningZh": "应对、妥善处理困境；CET-6 核心不及物动词，必须搭配介词 with",
+    "meaningRu": "справляться, совладать со стрессом; непереходный глагол, строго требует with",
+    "registerVariants": {
+      "B1": "handle stress in a healthy way",
+      "B2": "cope with academic pressure through planning",
+      "C1": "deploy problem-focused strategies to cope with chronic adversity",
+      "C2": "calibrate adaptive coping repertoires across uncontrollable psychosocial stressors"
+    },
+    "examples": [
+      {
+        "en": "Empirical researchers frequently deploy problem-focused strategies to cope with chronic adversity.",
+        "zh": "cope（应对、妥善处理困境；CET-6 核心不及物动词，必须搭配介词 with）的学术语境示例。",
+        "ru": "Академический контекст употребления «cope» (справляться, совладать со стрессом; непереходный глагол, строго требует with).",
+        "contextTag": "PSYCHOLOGY · B1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "cope with chronic stress",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "coping mechanism",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "cope the heavy workload alone",
+        "correctForm": "cope with the heavy workload alone",
+        "explanationZh": "cope 为不及物动词，后面绝不可省去介词 with。",
+        "explanationRu": "cope 为不及物动词，后面绝不可省去介词 with。"
+      },
+      {
+        "language": "ruslish",
+        "wrongForm": "cope against emotional exhaustion",
+        "correctForm": "cope with emotional exhaustion",
+        "explanationZh": "Не путайте с fight against; глагол cope сочетается исключительно с with.",
+        "explanationRu": "Не путайте с fight against; глагол cope сочетается исключительно с with."
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/psychology__cope.mp3"
+  },
+  {
+    "id": "b1::complete",
+    "headword": "complete",
+    "ipa": "/kəmˈpliːt/",
+    "pos": "v.",
+    "level": "B1",
+    "domain": "cet6",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "完成、使完整",
+    "meaningRu": "завершать, доводить до конца",
+    "registerVariants": {
+      "B1": "finish all parts",
+      "B2": "complete the assignment",
+      "C1": "bring the longitudinal protocol to completion",
+      "C2": "culminate the empirical phase"
+    },
+    "examples": [
+      {
+        "en": "Empirical researchers frequently complete the assignment.",
+        "zh": "complete（完成、使完整）的学术语境示例。",
+        "ru": "Академический контекст употребления «complete» (завершать, доводить до конца).",
+        "contextTag": "CET6 · B1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "complete a clinical trial",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/cet6__complete.mp3"
+  },
+  {
+    "id": "cet6::marry",
+    "headword": "marry",
+    "ipa": "/ˈmæri/",
+    "pos": "v.",
+    "level": "B1",
+    "domain": "cet6",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "嫁；娶；与……结婚",
+    "meaningRu": "жениться на; выходить замуж за",
+    "registerVariants": {
+      "B1": "marry",
+      "B2": "get married to",
+      "C1": "wed",
+      "C2": "enter into matrimony with"
+    },
+    "examples": [
+      {
+        "en": "In longitudinal studies, researchers routinely marry key variables to strengthen validity.",
+        "zh": "核心语境：嫁；娶；与……结婚",
+        "ru": "Контекст: жениться на; выходить замуж за",
+        "contextTag": "CET6 · B1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "marry young",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "be married to",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "marry tradition with innovation",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "She decided to marry with her college classmate.",
+        "correctForm": "She decided to marry her college classmate.",
+        "explanationZh": "Chinese joint-action prepositions '跟/和' ('跟……结婚') lead learners to insert 'with' after 'marry'.",
+        "explanationRu": "Chinese joint-action prepositions '跟/和' ('跟……结婚') lead learners to insert 'with' after 'marry'."
+      },
+      {
+        "language": "ruslish",
+        "wrongForm": "He has been married with a violinist for ten years.",
+        "correctForm": "He has been married to a violinist for ten years.",
+        "explanationZh": "ESL teacher guides flag 'married with' as a recurrent Russian-speaker error; English 'married' takes 'to'.",
+        "explanationRu": "ESL teacher guides flag 'married with' as a recurrent Russian-speaker error; English 'married' takes 'to'."
+      }
+    ],
+    "zeroPrepFlag": true,
+    "fixedPrepRule": "Active verb 'marry' takes a direct object (no preposition); participial 'be married' requires 'to'.",
+    "audioPath": "/audio/cet6__marry.mp3"
+  },
+  {
+    "id": "cet6::enter",
+    "headword": "enter",
+    "ipa": "/ˈen.tər/",
+    "pos": "v.",
+    "level": "B1",
+    "domain": "cet6",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "进入（场所/行业/市场，零介词动词，不加 into）",
+    "meaningRu": "входить, выходить на рынок (без лишнего into для пространств и рынков)",
+    "registerVariants": {
+      "B1": "go into a room",
+      "B2": "enter the semiconductor market",
+      "C1": "penetrate capital-intensive markets",
+      "C2": "overcome incumbent barriers to market entry"
+    },
+    "examples": [
+      {
+        "en": "Empirical researchers frequently enter the semiconductor market.",
+        "zh": "enter（进入（场所/行业/市场，零介词动词，不加 into））的学术语境示例。",
+        "ru": "Академический контекст употребления «enter» (входить, выходить на рынок (без лишнего into для пространств и рынков)).",
+        "contextTag": "CET6 · B1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "enter the labor market",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "New firms entered into the EV market.",
+        "correctForm": "New firms entered the EV market.",
+        "explanationZh": "Zero-prep verb for spaces and markets; reserve 'enter into' strictly for formal treaties/contracts.",
+        "explanationRu": "Zero-prep verb for spaces and markets; reserve 'enter into' strictly for formal treaties/contracts."
+      }
+    ],
+    "zeroPrepFlag": true,
+    "audioPath": "/audio/cet6__enter.mp3"
+  },
+  {
+    "id": "b1::enthusiasm",
+    "headword": "enthusiasm",
+    "ipa": "/ɪnˈθjuːziæzəm/",
+    "pos": "n.",
+    "level": "B1",
+    "domain": "cet6",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "热情，热忱",
+    "meaningRu": "энтузиазм",
+    "registerVariants": {
+      "B1": "Strong excitement and interest.",
+      "B2": "In everyday use, it describes strong excitement and interest.",
+      "C1": "In academic cet6 contexts, it denotes strong excitement and interest.",
+      "C2": "Within cet6 discourse, it refers precisely to strong excitement and interest."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines enthusiasm as a central construct across empirical investigations.",
+        "zh": "核心语境：热情，热忱",
+        "ru": "Контекст: энтузиазм",
+        "contextTag": "CET6 · B1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "great enthusiasm",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "enthusiasm for learning",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "with enthusiasm",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "The situation is more and more enthusiasm.",
+        "correctForm": "The situation is becoming increasingly enthusiasm.",
+        "explanationZh": "比较级渐进变化用 becoming increasingly，不用 more and more",
+        "explanationRu": "比较级渐进变化用 becoming increasingly，不用 more and more"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/cet6__enthusiasm.mp3"
+  },
+  {
+    "id": "b1::generous",
+    "headword": "generous",
+    "ipa": "/ˈdʒenərəs/",
+    "pos": "n.",
+    "level": "B1",
+    "domain": "cet6",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "慷慨的；丰富的",
+    "meaningRu": "щедрый; обильный",
+    "registerVariants": {
+      "B1": "Willing to give; plentiful.",
+      "B2": "In everyday use, it describes willing to give; plentiful.",
+      "C1": "In academic cet6 contexts, it denotes willing to give; plentiful.",
+      "C2": "Within cet6 discourse, it refers precisely to willing to give; plentiful."
+    },
+    "examples": [
+      {
+        "en": "Contemporary scholarship examines generous as a central construct across empirical investigations.",
+        "zh": "核心语境：慷慨的；丰富的",
+        "ru": "Контекст: щедрый; обильный",
+        "contextTag": "CET6 · B1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "generous donation",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "generous support",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "generous amount",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "He is a generous man.",
+        "correctForm": "The data show a generous pattern.",
+        "explanationZh": "generous 为抽象概念，不可直接修饰人",
+        "explanationRu": "generous 为抽象概念，不可直接修饰人"
+      }
+    ],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/cet6__generous.mp3"
+  },
+  {
+    "id": "cet6::discuss",
+    "headword": "discuss",
+    "ipa": "/dɪˈskʌs/",
+    "pos": "v.",
+    "level": "B1",
+    "domain": "cet6",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "讨论；商议（及物动词，直接接宾语）",
+    "meaningRu": "обсуждать (переходный глагол, без предлога)",
+    "registerVariants": {
+      "B1": "talk about",
+      "B2": "discuss",
+      "C1": "deliberate on",
+      "C2": "interrogate"
+    },
+    "examples": [
+      {
+        "en": "Empirical researchers frequently discuss.",
+        "zh": "discuss（讨论；商议（及物动词，直接接宾语））的学术语境示例。",
+        "ru": "Академический контекст употребления «discuss» (обсуждать (переходный глагол, без предлога)).",
+        "contextTag": "CET6 · B1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "discuss the proposal",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "discuss an issue in depth",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "widely discussed",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "chinglish",
+        "wrongForm": "We need to discuss about the digital divide.",
+        "correctForm": "We need to discuss the digital divide.",
+        "explanationZh": "Chinese learners apply L1 coverb patterns ('关于……讨论') directly to English verbs and insert 'about' after transitive 'discuss'.",
+        "explanationRu": "Chinese learners apply L1 coverb patterns ('关于……讨论') directly to English verbs and insert 'about' after transitive 'discuss'."
+      },
+      {
+        "language": "ruslish",
+        "wrongForm": "Scholars discussed about this policy.",
+        "correctForm": "Scholars discussed this policy.",
+        "explanationZh": "Russian learners often confuse transitive verbs with prepositional frames ('говорить о') and insert unnecessary prepositions.",
+        "explanationRu": "Russian learners often confuse transitive verbs with prepositional frames ('говорить о') and insert unnecessary prepositions."
+      }
+    ],
+    "zeroPrepFlag": true,
+    "fixedPrepRule": "Transitive zero-preposition verb: takes a direct object with NO 'about' or 'on'.",
+    "audioPath": "/audio/cet6__discuss.mp3"
+  },
+  {
+    "id": "cet6::refuse",
+    "headword": "refuse",
+    "ipa": "/rɪˈfjuːz/",
+    "pos": "v.",
+    "level": "B1",
+    "domain": "cet6",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "拒绝；回绝",
+    "meaningRu": "отказываться от; отвергать",
+    "registerVariants": {
+      "B1": "say no to",
+      "B2": "refuse",
+      "C1": "decline",
+      "C2": "repudiate"
+    },
+    "examples": [
+      {
+        "en": "Empirical researchers frequently refuse.",
+        "zh": "refuse（拒绝；回绝）的学术语境示例。",
+        "ru": "Академический контекст употребления «refuse» (отказываться от; отвергать).",
+        "contextTag": "CET6 · B1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "refuse an invitation",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "flatly refuse",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "refuse to compromise",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "ruslish",
+        "wrongForm": "Many elders refuse from digital banking services.",
+        "correctForm": "Many elders refuse digital banking services.",
+        "explanationZh": "Russian 'отказаться от' uses 'от', leading learners to insert 'from' after 'refuse'.",
+        "explanationRu": "Russian 'отказаться от' uses 'от', leading learners to insert 'from' after 'refuse'."
+      }
+    ],
+    "zeroPrepFlag": true,
+    "fixedPrepRule": "Takes a direct noun object or 'to + infinitive'; never 'refuse from'.",
+    "audioPath": "/audio/cet6__refuse.mp3"
+  },
+  {
+    "id": "cet6::depend",
+    "headword": "depend",
+    "ipa": "/dɪˈpend/",
+    "pos": "v.",
+    "level": "B1",
+    "domain": "cet6",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "取决于；依赖",
+    "meaningRu": "зависеть от",
+    "registerVariants": {
+      "B1": "depend on",
+      "B2": "rely on",
+      "C1": "be contingent upon",
+      "C2": "hinge on"
+    },
+    "examples": [
+      {
+        "en": "In longitudinal studies, researchers routinely depend key variables to strengthen validity.",
+        "zh": "核心语境：取决于；依赖",
+        "ru": "Контекст: зависеть от",
+        "contextTag": "CET6 · B1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "depend heavily on",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "depend on local funding",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "it depends",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "ruslish",
+        "wrongForm": "Heritage preservation depends from community participation.",
+        "correctForm": "Heritage preservation depends on community participation.",
+        "explanationZh": "Russian 'зависеть от' maps literally to 'from', producing the pervasive Ruslish error 'depend from'.",
+        "explanationRu": "Russian 'зависеть от' maps literally to 'from', producing the pervasive Ruslish error 'depend from'."
+      }
+    ],
+    "zeroPrepFlag": false,
+    "fixedPrepRule": "Always takes 'on' or 'upon' before a noun or gerund (never 'from').",
+    "audioPath": "/audio/cet6__depend.mp3"
+  },
+  {
+    "id": "cet6::interested",
+    "headword": "interested",
+    "ipa": "/ˈɪntrəstɪd/",
+    "pos": "adj.",
+    "level": "B1",
+    "domain": "cet6",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "感兴趣的；关心的",
+    "meaningRu": "заинтересованный в",
+    "registerVariants": {
+      "B1": "interested in",
+      "B2": "curious about",
+      "C1": "invested in",
+      "C2": "absorbed by"
+    },
+    "examples": [
+      {
+        "en": "Recent peer-reviewed findings emphasize the interested dimension of contemporary academic inquiry.",
+        "zh": "核心语境：感兴趣的；关心的",
+        "ru": "Контекст: заинтересованный в",
+        "contextTag": "CET6 · B1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "keenly interested in",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "express interest in",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "interested in pursuing",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "ruslish",
+        "wrongForm": "Young artisans are interested by digital storytelling.",
+        "correctForm": "Young artisans are interested in digital storytelling.",
+        "explanationZh": "Russian learners frequently substitute 'by' for 'in' ('interested by' instead of 'interested in').",
+        "explanationRu": "Russian learners frequently substitute 'by' for 'in' ('interested by' instead of 'interested in')."
+      },
+      {
+        "language": "chinglish",
+        "wrongForm": "I am very interest in this topic.",
+        "correctForm": "I am very interested in this topic.",
+        "explanationZh": "Chinese lacks morphological suffixes separating verbs, nouns, and participial adjectives, causing base-form substitution.",
+        "explanationRu": "Chinese lacks morphological suffixes separating verbs, nouns, and participial adjectives, causing base-form substitution."
+      }
+    ],
+    "zeroPrepFlag": false,
+    "fixedPrepRule": "Requires 'in' before nouns/gerunds ('interested in doing'), never 'by'.",
+    "audioPath": "/audio/cet6__interested.mp3"
+  },
+  {
+    "id": "cet6::listen",
+    "headword": "listen",
+    "ipa": "/ˈlɪsn/",
+    "pos": "v.",
+    "level": "B1",
+    "domain": "cet6",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "倾听；听取",
+    "meaningRu": "слушать (кого-то / что-то)",
+    "registerVariants": {
+      "B1": "listen to",
+      "B2": "pay attention to",
+      "C1": "heed",
+      "C2": "attend closely to"
+    },
+    "examples": [
+      {
+        "en": "In longitudinal studies, researchers routinely listen key variables to strengthen validity.",
+        "zh": "核心语境：倾听；听取",
+        "ru": "Контекст: слушать (кого-то / что-то)",
+        "contextTag": "CET6 · B1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "listen attentively to",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "listen to stakeholders",
+        "zh": "",
+        "ru": ""
+      },
+      {
+        "phrase": "listen for subtle cues",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [
+      {
+        "language": "ruslish",
+        "wrongForm": "Candidates must listen the recording carefully.",
+        "correctForm": "Candidates must listen to the recording carefully.",
+        "explanationZh": "Russian 'слушать' governs the accusative case directly without a preposition, so Russian speakers often drop 'to'.",
+        "explanationRu": "Russian 'слушать' governs the accusative case directly without a preposition, so Russian speakers often drop 'to'."
+      }
+    ],
+    "zeroPrepFlag": false,
+    "fixedPrepRule": "Intransitive verb requiring 'to' before any auditory target (or 'for' when listening out for a cue).",
+    "audioPath": "/audio/cet6__listen.mp3"
+  },
+  {
+    "id": "b1::debt",
+    "headword": "debt",
+    "ipa": "/det/",
+    "pos": "n.",
+    "level": "B1",
+    "domain": "economics",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "债务、负债（注意字母 b 不发音）",
+    "meaningRu": "долг, долговое обязательство (буква b немая)",
+    "registerVariants": {
+      "B1": "money you owe",
+      "B2": "public debt burden",
+      "C1": "sovereign debt sustainability",
+      "C2": "intergenerational fiscal overhang"
+    },
+    "examples": [
+      {
+        "en": "Empirical researchers frequently sovereign debt sustainability.",
+        "zh": "debt（债务、负债（注意字母 b 不发音））的学术语境示例。",
+        "ru": "Академический контекст употребления «debt» (долг, долговое обязательство (буква b немая)).",
+        "contextTag": "ECONOMICS · B1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "sovereign debt crisis",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/economics__debt.mp3"
+  },
+  {
+    "id": "b1::discover",
+    "headword": "discover",
+    "ipa": "/dɪˈskʌv.ər/",
+    "pos": "v.",
+    "level": "B1",
+    "domain": "physics",
+    "subdomain": "Academic Core Bank",
+    "meaningZh": "发现（客观存在但此前未知的规律或现象）",
+    "meaningRu": "обнаруживать, делать научное открытие",
+    "registerVariants": {
+      "B1": "find something new",
+      "B2": "discover an unexpected pattern",
+      "C1": "uncover an underlying regularity",
+      "C2": "elucidate a previously unobserved mechanism"
+    },
+    "examples": [
+      {
+        "en": "Empirical researchers frequently discover an unexpected pattern.",
+        "zh": "discover（发现（客观存在但此前未知的规律或现象））的学术语境示例。",
+        "ru": "Академический контекст употребления «discover» (обнаруживать, делать научное открытие).",
+        "contextTag": "PHYSICS · B1"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "discover a causal link",
+        "zh": "",
+        "ru": ""
+      }
+    ],
+    "l1Trap": [],
+    "zeroPrepFlag": false,
+    "audioPath": "/audio/physics__discover.mp3"
+  }
+]
